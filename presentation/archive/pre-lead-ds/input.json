@@ -1,0 +1,116 @@
+{
+  "rows": [
+    {
+      "model": "bge-base",
+      "p95_ms": 42.92867499999999,
+      "jev_frozen_ndcg": 0.8001124314965704,
+      "secondary_llm_ndcg": 0.8166252415363712,
+      "jev_frozen_recall": 0.753921568627451,
+      "secondary_llm_recall": 0.8583333333333333
+    },
+    {
+      "model": "bge-small",
+      "p95_ms": 17.0603454,
+      "jev_frozen_ndcg": 0.7847048584035051,
+      "secondary_llm_ndcg": 0.809497169968967,
+      "jev_frozen_recall": 0.7877450980392158,
+      "secondary_llm_recall": 0.8773809523809524
+    },
+    {
+      "model": "bm25",
+      "p95_ms": 0.0526545999999999,
+      "jev_frozen_ndcg": 0.7061861016462614,
+      "secondary_llm_ndcg": 0.7371231059480317,
+      "jev_frozen_recall": 0.7639705882352941,
+      "secondary_llm_recall": 0.8142857142857143
+    },
+    {
+      "model": "hybrid",
+      "p95_ms": 38.5325876,
+      "jev_frozen_ndcg": 0.7965206525951495,
+      "secondary_llm_ndcg": 0.8232632313662714,
+      "jev_frozen_recall": 0.7963235294117648,
+      "secondary_llm_recall": 0.8666666666666666
+    },
+    {
+      "model": "minilm",
+      "p95_ms": 8.543325000000001,
+      "jev_frozen_ndcg": 0.7524468543395784,
+      "secondary_llm_ndcg": 0.7890807465817363,
+      "jev_frozen_recall": 0.7870098039215686,
+      "secondary_llm_recall": 0.8845238095238095
+    },
+    {
+      "model": "qwen",
+      "p95_ms": 270.8195088,
+      "jev_frozen_ndcg": 0.8259639255591804,
+      "secondary_llm_ndcg": 0.850736641408236,
+      "jev_frozen_recall": 0.7980392156862745,
+      "secondary_llm_recall": 0.8845238095238095
+    },
+    {
+      "model": "starter",
+      "p95_ms": 17.502995699999996,
+      "jev_frozen_ndcg": 0.7922959112137715,
+      "secondary_llm_ndcg": 0.8172260735422515,
+      "jev_frozen_recall": 0.7975490196078431,
+      "secondary_llm_recall": 0.8869047619047619
+    },
+    {
+      "model": "starter_int8",
+      "p95_ms": 13.6122957,
+      "jev_frozen_ndcg": 0.7874333030315043,
+      "secondary_llm_ndcg": 0.8182064277906772,
+      "jev_frozen_recall": 0.7975490196078432,
+      "secondary_llm_recall": 0.8892857142857142
+    },
+    {
+      "model": "jina5_mps",
+      "p95_ms": 124.42579139999998,
+      "jev_frozen_ndcg": 0.8392809350130497,
+      "secondary_llm_ndcg": 0.8513022353732805,
+      "jev_frozen_recall": 0.825,
+      "secondary_llm_recall": 0.8892857142857142
+    },
+    {
+      "model": "qwen06_mps",
+      "p95_ms": 85.14601679999998,
+      "jev_frozen_ndcg": 0.8259639255591804,
+      "secondary_llm_ndcg": 0.850736641408236,
+      "jev_frozen_recall": 0.7980392156862745,
+      "secondary_llm_recall": 0.8845238095238095
+    },
+    {
+      "model": "qwen06_reranker",
+      "p95_ms": 2488.0176794,
+      "jev_frozen_ndcg": 0.8775481412105135,
+      "secondary_llm_ndcg": 0.9008360760926384,
+      "jev_frozen_recall": 0.8850490196078431,
+      "secondary_llm_recall": 0.9345238095238094
+    },
+    {
+      "model": "qwen4_mps",
+      "p95_ms": 180.71911239999997,
+      "jev_frozen_ndcg": 0.8568804192160216,
+      "secondary_llm_ndcg": 0.8551654239238425,
+      "jev_frozen_recall": 0.8254901960784312,
+      "secondary_llm_recall": 0.8833333333333333
+    },
+    {
+      "model": "qwen8_q4_metal",
+      "p95_ms": 222.5298417,
+      "jev_frozen_ndcg": 0.8716750412277284,
+      "secondary_llm_ndcg": 0.878600190505209,
+      "jev_frozen_recall": 0.8360294117647058,
+      "secondary_llm_recall": 0.9047619047619048
+    }
+  ],
+  "headline": "Reranking barely clears 0.90 under GPT",
+  "subtitle": "The mean reaches the target under GPT; Jev remains below 0.90 and reranking costs seconds.",
+  "gptMetric": "0.9008 · GPT-5.5",
+  "gptDetail": "Qwen3 reranker 0.6B · BF16\n95% intent-bootstrap CI: 0.847–0.941",
+  "jevDetail": "Jev best: 0.8775 nDCG@5\nQwen3 reranker 0.6B · BF16",
+  "runtimeDetail": "GPT leader: 2,488 ms p95\n8B embedding: 223 ms p95",
+  "nextStep": "Calibration favored the 8B embedding without reranking. Validate its GPU path with human review and fresh queries before deployment.",
+  "notes": "Sources: results/integrated/model_summary.csv, all_scope_metrics.csv, paired_vs_qwen06.csv, and comparison/integrated_strong_models/. Both judges use 76 original test queries, including 74 eligible for nDCG. Recall eligibility is 68 Jev and 70 GPT. Scores remain separate. The threshold is strict mean nDCG@5 >0.90. Intervals are exploratory, conditional on the small corpus and fixed judgments. A narrow mean exceedance is not evidence of a population quality guarantee. Original Jev full-test results use 89 queries, 87 with positive ideal gain. Reranker latency includes scoring all 20 articles; BF16 backbone with FP32 yes/no head, right padding and last-valid-token pooling. Invalid FP16 and BF16-left-padding attempts are excluded. The 0.6B GPU control preserves all 89 top-five rankings while reducing p95 from 270.8 to 85.1 ms. Jina is CC-BY-NC-4.0. The stronger shortlist was explored after initial held-out results were inspected. The candidate reranking shortlist sizes 0/5/10/20 were compared using only 36 Jev calibration queries; calibration preferred no reranking. No test performance is claimed for the unselected shortlist strategies."
+}

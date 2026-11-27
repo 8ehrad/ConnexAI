@@ -1,0 +1,760 @@
+{
+  "batch": 10,
+  "request_hash": "3cdc1e5cbdc549d9c03d78696ce81aee35f819eb440512e8ee01bc343ea88024",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q081",
+        "intent": "Customer has a PAC/transfer code from their old provider and wants to know where/how to give it to Lumen to move their number.",
+        "documents": [
+          {
+            "document_id": "d013",
+            "grade": 3,
+            "reason": "Directly explains what to do with a PAC when switching to Lumen.",
+            "evidence": "Once you have your PAC, contact Lumen and provide it during your new account setup or by calling customer service.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 1,
+            "reason": "Mentions requesting a PAC when switching, but is about cancelling/switching away and does not say where to enter it with Lumen.",
+            "evidence": "you may want to request a PAC (Porting Authorisation Code) before cancelling",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing article does not discuss PACs, transfers, or number porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal troubleshooting do not address entering a transfer code.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Opening hours do not explain how to provide a PAC or transfer number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost/stolen device support is unrelated to number porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Temporary service suspension is unrelated to transfer codes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints process does not address porting a number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not mention PAC entry or porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair use policy is unrelated to transferring a number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming outside Europe does not discuss PACs or joining Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "It explains reaching an agent but not that or where a PAC can be submitted.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not cover number transfer codes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans are unrelated to porting a number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not discuss PACs or number porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address transfer codes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to number porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy is unrelated to PAC entry.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data boosters do not address transferring a number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account PIN and password guidance is unrelated to PAC submission.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q034",
+        "intent": "Customer asks whether long-standing/loyal customers receive a discount.",
+        "documents": [
+          {
+            "document_id": "d017",
+            "grade": 1,
+            "reason": "Discusses discounts, but only for extra lines, not tenure or loyalty.",
+            "evidence": "Lumen offers a 15% discount on the second line",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Mentions lower prices for longer contracts, but not discounts for years as a customer.",
+            "evidence": "Longer contracts come with lower monthly prices.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation fees do not address loyalty discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address customer-tenure discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Bill explanation does not mention discounts for long-standing customers.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal support are unrelated to loyalty pricing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not address discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance pricing is unrelated to tenure discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not discuss loyalty discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint handling does not state any discount policy for long-term customers.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG rates and bundles do not discuss discounts for years with Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use is unrelated to discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Roaming passes are unrelated to loyalty discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent contact options do not establish whether loyalty discounts exist.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan changes may affect pricing but do not mention tenure-based discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address loyalty discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy is unrelated to long-term customer discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-on prices do not discuss loyalty discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security guidance is unrelated to discounts.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q074",
+        "intent": "Customer asks in Spanish whether they can use their UK plan/tariff in Spain without paying extra.",
+        "documents": [
+          {
+            "document_id": "d007",
+            "grade": 3,
+            "reason": "Directly answers EU roaming at no extra cost, with fair-use and plan-specific caveats; Spain is an EU member state.",
+            "evidence": "you can use your UK plan's minutes, texts, and data in 47 European destinations, including all EU member states",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 2,
+            "reason": "Gives important partial answer that EU roaming is included on most plans, but defers details and does not name Spain.",
+            "evidence": "EU roaming is included on most plans up to a fair-use limit",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 2,
+            "reason": "Shows EU roaming is included for some listed plans, but does not fully cover all plans or Spain-specific conditions.",
+            "evidence": "EU roaming is included up to plan allowances.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 1,
+            "reason": "Related roaming article, but it is about outside Europe rather than Spain/EU roaming.",
+            "evidence": "Using your Lumen service outside the UK and Europe is possible in over 200 destinations",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 1,
+            "reason": "Mentions using the phone abroad and points to roaming guides, but does not answer whether Spain costs extra.",
+            "evidence": "you may be better served by our roaming bundles",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Mentions roaming add-ons for abroad, but not EU/Spain no-extra-cost policy.",
+            "evidence": "our roaming-specific add-ons (see International Roaming guides) cover both data and calls when abroad",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation is unrelated to using a UK plan in Spain.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address roaming charges in Spain.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Bill breakdown does not explain EU roaming in Spain.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "UK coverage and signal troubleshooting do not address roaming in Spain.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support hours are unrelated to Spain roaming charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost/stolen device cover abroad does not answer roaming cost policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints process is unrelated to EU roaming costs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG bundles and top-ups do not address using a UK plan in Spain.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use does not discuss EU roaming in Spain.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent contact options do not provide roaming policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching conditions do not answer Spain roaming charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans do not address roaming in Spain.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to using a UK tariff in Spain.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to roaming costs.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q000",
+        "intent": "Customer wants Lumen customer service opening hours.",
+        "documents": [
+          {
+            "document_id": "d000",
+            "grade": 3,
+            "reason": "Directly provides customer service phone, live chat, and out-of-hours availability.",
+            "evidence": "Phone lines are open Monday to Friday from 8:00 AM to 9:00 PM, Saturdays from 9:00 AM to 6:00 PM, and Sundays from 10:00 AM to 4:00 PM.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Related to contacting an agent and wait times, but does not state full opening hours.",
+            "evidence": "For shorter wait times, we recommend calling Tuesday through Thursday between 10:00 AM and 12:00 PM",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 1,
+            "reason": "Mentions complaint support during opening hours but does not say what those hours are.",
+            "evidence": "during opening hours",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 1,
+            "reason": "Gives 24-hour emergency line availability for lost/stolen phones, not general customer service hours.",
+            "evidence": "contact us immediately on our 24-hour emergency line",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation process does not list customer service opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Porting instructions mention customer service but not its hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not provide support opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage troubleshooting does not state opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause instructions do not list customer service hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-up information does not address support hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair use policy is unrelated to customer service opening times.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Roaming article does not provide general customer service opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching article does not state support opening times.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan article does not provide customer service hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview is unrelated to opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not mention customer service hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to customer service hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not state customer service hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data booster article does not give support opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security does not address opening hours.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q039",
+        "intent": "Customer asks whether they can keep/use their Lumen contract if they move abroad, likely needing policy for extended or permanent overseas use.",
+        "documents": [
+          {
+            "document_id": "d009",
+            "grade": 2,
+            "reason": "Addresses going abroad for an extended period and keeping the contract active, but only as a temporary pause up to three months.",
+            "evidence": "you can pause your Lumen contract under our Holiday Pause scheme",
+            "uncertain": true
+          },
+          {
+            "document_id": "d004",
+            "grade": 2,
+            "reason": "Summarizes plan use inside and outside the EU, but does not address moving abroad permanently or keeping the contract long-term.",
+            "evidence": "Outside the EU, roaming is charged per usage unless you've added an international roaming bundle.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d007",
+            "grade": 2,
+            "reason": "Explains EU roaming use of a UK plan, but only for EU roaming conditions and not permanent relocation.",
+            "evidence": "you can use your UK plan's minutes, texts, and data in 47 European destinations",
+            "uncertain": true
+          },
+          {
+            "document_id": "d008",
+            "grade": 2,
+            "reason": "Explains service use outside the UK/Europe with roaming charges and bundles, but not whether a contract can be moved abroad permanently.",
+            "evidence": "Using your Lumen service outside the UK and Europe is possible in over 200 destinations",
+            "uncertain": true
+          },
+          {
+            "document_id": "d002",
+            "grade": 1,
+            "reason": "Related to contract options if moving requires cancellation, but does not say whether the contract can be taken abroad.",
+            "evidence": "You can cancel your Lumen contract at any time",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Mentions some roaming benefits in plans, but does not address moving abroad with a contract.",
+            "evidence": "plus the World Day Pass for free on up to 10 days per year",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Mentions roaming add-ons for frequent travellers, but not relocating abroad with the contract.",
+            "evidence": "For frequent travellers, our roaming-specific add-ons",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not answer whether a Lumen contract can be used or kept after moving abroad.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Monthly bill explanation is unrelated to taking a contract abroad.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "UK coverage and signal issues do not explain contract use after moving abroad.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not address moving abroad with a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost/stolen device cover abroad does not address keeping or using a contract after moving abroad.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints process is unrelated to moving abroad with a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address taking an existing contract abroad.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited fair use policy does not discuss international relocation or roaming.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Speaking to an agent does not establish the policy for taking a contract abroad.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Switching plans does not address moving abroad with the contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts do not address using a contract abroad.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to taking a contract abroad.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to moving abroad with a contract.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 1,
+  "cost_estimate_usd": 0.20481,
+  "seconds": 59.02072124998085,
+  "usage": [
+    {
+      "input_tokens": 5994,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 5828,
+      "output_tokens_details": {
+        "reasoning_tokens": 2007
+      },
+      "total_tokens": 11822
+    }
+  ]
+}

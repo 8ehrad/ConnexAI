@@ -1,0 +1,776 @@
+{
+  "batch": 15,
+  "request_hash": "644fb08c44dd39b6227ba48538244ef4fbf4381057de0f18a9959fdd9de6f008",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q117",
+        "intent": "Find the nearest physical Lumen shop to Bristol Temple Meads station.",
+        "documents": [
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation guidance does not mention shop locations or a store finder.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting guidance does not mention shop locations or Bristol.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not help locate a Lumen shop.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal tools are not shop-location information.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours are not evidence of the closest physical shop.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost-device insurance guidance does not mention shops or Bristol.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause is unrelated to finding a shop.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint channels do not provide shop-location information.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-up information does not identify Lumen shops near Bristol Temple Meads.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair-use policy is unrelated to shop locations.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming information does not mention shops or Bristol.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent-contact instructions do not identify the closest shop.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan-switching guidance is unrelated to shop locations.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family-plan guidance does not mention physical shop locations.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not help find a nearby shop.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions are unrelated to finding a shop.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to shop locations.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not mention shops or Bristol.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data booster information does not identify Lumen shop locations.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security guidance is unrelated to finding a shop.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q076",
+        "intent": "Determine the data allowance included with the World Day Pass.",
+        "documents": [
+          {
+            "document_id": "d008",
+            "grade": 3,
+            "reason": "Directly states the World Day Pass data allowance.",
+            "evidence": "the World Day Pass at £6 per day, which gives you 500MB of data, 100 minutes of calls, and unlimited texts",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Mentions World Day Pass as a plan benefit but not its data allowance.",
+            "evidence": "plus the World Day Pass for free on up to 10 days per year",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Mentions roaming add-ons covering data but not the World Day Pass allowance.",
+            "evidence": "our roaming-specific add-ons (see International Roaming guides) cover both data and calls when abroad.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Mentions international roaming bundles generally but not the World Day Pass data amount.",
+            "evidence": "Outside the EU, roaming is charged per usage unless you've added an international roaming bundle.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 1,
+            "reason": "Points to outside-Europe roaming guidance but gives no World Day Pass allowance.",
+            "evidence": "For roaming outside Europe, see our International Roaming Outside the EU guide.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation policy does not mention World Day Pass data.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not mention World Day Pass data.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing breakdown does not state World Day Pass allowances.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal guidance is unrelated to roaming pass data.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support hours do not answer the roaming pass allowance question.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance guidance does not mention World Day Pass data.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not state roaming pass allowances.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint handling is unrelated to World Day Pass data.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG bundles are separate from the World Day Pass.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited fair-use limits do not state the World Day Pass allowance.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent contact instructions do not provide the pass data allowance.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not mention World Day Pass data.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family-plan discounts do not mention World Day Pass data.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to roaming pass data.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to the World Day Pass allowance.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q084",
+        "intent": "Block or suspend the SIM because the phone was stolen, without making an insurance claim now.",
+        "documents": [
+          {
+            "document_id": "d010",
+            "grade": 3,
+            "reason": "Directly tells stolen-phone customers to contact the emergency line and says the SIM will be suspended.",
+            "evidence": "If your phone is lost or stolen, contact us immediately on our 24-hour emergency line. We will suspend your SIM to prevent unauthorised use.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 2,
+            "reason": "Gives the round-the-clock emergency line for lost or stolen handsets, but does not explicitly mention SIM blocking.",
+            "evidence": "For urgent issues that occur outside opening hours — such as a lost or stolen handset — please use the emergency line, which is staffed round the clock.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 2,
+            "reason": "States how to suspend a SIM for a stolen phone, but only in the abroad context.",
+            "evidence": "If your phone is lost or stolen abroad, contact our 24-hour emergency line immediately to suspend the SIM.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Agent-contact advice may help reach support but does not address stolen-phone SIM blocking.",
+            "evidence": "During the automated phone menu, you can say \"speak to an agent\" or press 0 at any point to request a human representative.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 1,
+            "reason": "Account-security advice is adjacent to theft concerns but does not cover blocking a stolen-phone SIM.",
+            "evidence": "If you suspect your account has been accessed without your permission, contact customer service immediately.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation guidance does not help block a stolen-phone SIM.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting is unrelated to suspending a SIM after theft.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not address stolen-phone SIM suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Signal troubleshooting is unrelated to blocking a SIM.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause is a planned temporary service pause, not theft-related SIM blocking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint procedures do not explain how to block a stolen SIM.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles are unrelated to stolen-device SIM suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair-use policy does not address stolen phones or SIM blocking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching is unrelated to blocking a stolen SIM.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family-plan guidance does not address stolen-phone SIM suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not help block a SIM after theft.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions are unrelated to stolen-phone SIM blocking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to suspending a stolen SIM.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not address stolen-phone SIM blocking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons are unrelated to blocking a stolen SIM.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q122",
+        "intent": "Ask whether an unspecified item or service can be switched; with no history, the referent of “it” is unclear.",
+        "documents": [
+          {
+            "document_id": "d012",
+            "grade": 2,
+            "reason": "Answers the likely plan-switching interpretation, but the query lacks enough context to confirm “it” means a plan.",
+            "evidence": "You can change your Lumen plan at any time during your contract, subject to certain conditions.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d013",
+            "grade": 1,
+            "reason": "Relevant if the user means switching provider or moving a number, but the referent is unclear.",
+            "evidence": "If you're switching to Lumen from another provider, you can keep your existing phone number through a process called number porting.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d002",
+            "grade": 1,
+            "reason": "Relevant only if the intended switch is to another provider; it does not resolve what “it” means.",
+            "evidence": "If you're switching to another provider, you may want to request a PAC (Porting Authorisation Code) before cancelling",
+            "uncertain": true
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Gives available plan tiers, which is related if switching plans is intended, but gives no switching rules.",
+            "evidence": "Lumen offers four core plan tiers, each available on 12-month, 18-month, and 24-month contracts.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Plan details could be relevant if switching plans is intended, but it does not explain whether switching is possible.",
+            "evidence": "The exact amounts depend on which plan you've chosen",
+            "uncertain": true
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Contacting an agent does not explain whether an unspecified thing can be switched.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing breakdown does not address switching an unspecified item or service.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage troubleshooting is unrelated to switching without more context.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support hours do not answer whether anything can be switched.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Insurance and stolen-device cover do not address switching an unspecified item.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause is about temporary suspension, not switching, unless unsupported context is added.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint procedures do not answer whether an unspecified thing can be switched.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG information is not enough to answer a vague switching request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair-use policy is unrelated to switching.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming passes do not address switching an unspecified item.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family-plan line additions are not evidence about switching an unspecified thing.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to switching.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not answer a vague switching request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not explain whether an unspecified item can be switched.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security guidance is unrelated to switching.",
+            "evidence": "",
+            "uncertain": true
+          }
+        ]
+      },
+      {
+        "query_id": "q115",
+        "intent": "Request a real-time lookup of the tracking location for private replacement order LM-83910.",
+        "documents": [
+          {
+            "document_id": "d001",
+            "grade": 2,
+            "reason": "Provides a route and preparation for account-specific help, but cannot establish the order’s live tracking location.",
+            "evidence": "For account-specific issues, please have your account number, registered phone number, and security PIN ready before connecting with an agent.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Gives support-channel availability, but not replacement-order tracking or private order status.",
+            "evidence": "Live chat support is available through the Lumen app from 8:00 AM to 10:00 PM every day.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 1,
+            "reason": "Mentions replacement-device delivery timing, but not tracking location or the specific order.",
+            "evidence": "replacement devices are typically delivered within three working days.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 1,
+            "reason": "Complaint channels may help if there is a delivery problem, but do not provide tracking lookup.",
+            "evidence": "You can also call customer service or write to us at our registered address.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation policy is unrelated to replacement-order tracking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not help track a replacement order.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not provide replacement-order tracking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal troubleshooting are unrelated to order tracking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause is unrelated to replacement-order location.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address replacement-order tracking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair-use policy is unrelated to replacement orders.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming guidance does not provide replacement-order tracking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not help locate a replacement order.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family-plan guidance is unrelated to order tracking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not address replacement-order status.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions are unrelated to tracking a replacement order.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to order tracking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not help track a replacement order.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons are unrelated to replacement-order tracking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security does not provide order tracking information.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 2,
+  "cost_estimate_usd": 0.393465,
+  "seconds": 101.61177270801272,
+  "usage": [
+    {
+      "input_tokens": 5992,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 5261,
+      "output_tokens_details": {
+        "reasoning_tokens": 1552
+      },
+      "total_tokens": 11253
+    },
+    {
+      "input_tokens": 6005,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 5855,
+      "output_tokens_details": {
+        "reasoning_tokens": 2070
+      },
+      "total_tokens": 11860
+    }
+  ]
+}

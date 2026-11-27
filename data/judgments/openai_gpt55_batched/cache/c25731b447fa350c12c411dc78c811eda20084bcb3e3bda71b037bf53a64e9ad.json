@@ -1,0 +1,776 @@
+{
+  "batch": 18,
+  "request_hash": "c25731b447fa350c12c411dc78c811eda20084bcb3e3bda71b037bf53a64e9ad",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q060",
+        "intent": "The customer wants to know how long they can temporarily suspend or pause their mobile service/contract.",
+        "documents": [
+          {
+            "document_id": "d009",
+            "grade": 3,
+            "reason": "Directly explains temporary suspension and gives the allowed duration.",
+            "evidence": "Holiday Pause can be activated for a minimum of one month and a maximum of three months in any 12-month period.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 1,
+            "reason": "Related to stopping service, but it covers cancellation rather than temporary pausing.",
+            "evidence": "You can cancel your Lumen contract at any time, but fees may apply depending on how far you are into your minimum term.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 1,
+            "reason": "Mentions longer-term travel and points to Holiday Pause, but does not state the pause duration.",
+            "evidence": "For roaming outside Europe, see our International Roaming Outside the EU guide. For longer-term travel, see our Holiday Pause policy.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not temporarily suspending service.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Explains bill sections and charges, not pausing service.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers coverage and signal issues, not temporary suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Gives support opening hours, not how long service can be paused.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers phone insurance and lost/stolen devices, not pausing a mobile contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Explains complaints, not temporary service suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups and bundles, not pausing a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not suspending service.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers roaming outside Europe, not putting the service on hold.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Explains how to reach an agent, not the duration of a mobile pause.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers changing plans, not suspending service temporarily.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family and multi-line plans, not service suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plan tiers, not pause rules.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Explains plan inclusions, not putting service on hold.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not mobile service suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data boosters, not pausing a phone contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not temporary suspension.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q015",
+        "intent": "The customer only says something is not working; without context, the likely need is general troubleshooting or a route to support.",
+        "documents": [
+          {
+            "document_id": "d014",
+            "grade": 2,
+            "reason": "Gives concrete troubleshooting steps for signal/service problems, but the customer's issue is unspecified.",
+            "evidence": "If you're experiencing signal issues, first check whether the issue is widespread by visiting our service status page.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Provides general support availability and mentions basic technical troubleshooting, but does not diagnose the issue.",
+            "evidence": "Outside of these hours, our automated assistant is available 24/7 and can help with most common queries including bill payments, plan changes, voicemail setup, and basic technical troubleshooting.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Helps reach a human for an unspecified problem, but gives no troubleshooting evidence.",
+            "evidence": "During the automated phone menu, you can say \"speak to an agent\" or press 0 at any point to request a human representative.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d006",
+            "grade": 1,
+            "reason": "Useful only if the unspecified problem is voicemail-related.",
+            "evidence": "To turn voicemail off completely, dial ##002# from your handset.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d019",
+            "grade": 1,
+            "reason": "Useful only if the unspecified problem is account access or security-related.",
+            "evidence": "If you suspect your account has been accessed without your permission, contact customer service immediately.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers lost or stolen devices, not a general unspecified malfunction.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation information does not help identify what is not working.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address an unspecified failure.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing explanation is not useful unless the missing context is a bill issue.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause rules do not help with an unspecified thing not working.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint procedures do not troubleshoot the unspecified problem.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-up information does not address a vague service or device failure.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair use restrictions are too specific and unsupported by the vague request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming outside the EU only helps if the unspecified issue is roaming-related, which is not stated.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not address a vague malfunction.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan details do not help with an unspecified problem.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan listings do not troubleshoot something not working.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not identify or fix the unspecified issue.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming is only relevant if the unstated issue is roaming in Europe.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons only help if the problem is running out of data, which is not stated.",
+            "evidence": "",
+            "uncertain": true
+          }
+        ]
+      },
+      {
+        "query_id": "q102",
+        "intent": "The customer wants an explanation for a specific £9.28 bill adjustment from yesterday and where to view itemised charges.",
+        "documents": [
+          {
+            "document_id": "d003",
+            "grade": 2,
+            "reason": "Explains possible pro-rata adjustment causes and where to view itemised billing, but cannot establish the customer's actual £9.28 charge.",
+            "evidence": "You can view detailed itemised billing through the Lumen app or website.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 1,
+            "reason": "Explains that plan changes are pro-rated, a possible adjustment cause, but not the actual bill or itemised-charge location.",
+            "evidence": "The new plan takes effect immediately, and your bill is pro-rated for the remainder of the current billing cycle.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Related to billable services outside plan allowances, but does not explain this specific adjustment or itemised bills.",
+            "evidence": "International calls, premium-rate numbers (such as those starting 09), and directory enquiries are charged separately unless you've added an international bundle.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 1,
+            "reason": "Gives a next step if the billing issue becomes a complaint, but does not explain the charge or itemisation.",
+            "evidence": "For complaints relating to billing, please continue to pay any undisputed amounts on your bill while the complaint is being investigated, to avoid service interruption.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Can help with account-specific follow-up, but gives no billing explanation itself.",
+            "evidence": "For account-specific issues, please have your account number, registered phone number, and security PIN ready before connecting with an agent.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Mentions add-ons being added to allowances, but does not address the specific adjustment or itemised charges.",
+            "evidence": "Add-ons activate immediately and are added to your inclusive allowance.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation fees are not evidence for the stated bill adjustment or itemised charge lookup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Porting information does not explain a bill adjustment or itemised charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Network troubleshooting is unrelated to bill adjustments.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Opening hours do not explain the charge or where to view itemisation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Insurance and lost-device cover do not explain the specific bill adjustment.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause fees are not tied to the stated £9.28 adjustment or itemised billing access.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles are not evidence for a monthly bill adjustment.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair use policy does not explain billing adjustments or itemisation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Roaming bundles and charges are not enough to explain this specific bill adjustment.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts do not address the stated adjustment or itemised-charge lookup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan prices and allowances do not explain a specific adjustment or itemised bill access.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to bill adjustments.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming charges are not sufficient evidence for the customer's specific bill adjustment.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account PIN and password guidance does not explain billing adjustments.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q088",
+        "intent": "The customer asks whether they can still add Lumen Protect insurance after buying their phone two months ago.",
+        "documents": [
+          {
+            "document_id": "d010",
+            "grade": 3,
+            "reason": "Directly states the eligibility window, which makes two months too late if the phone was bought through Lumen.",
+            "evidence": "Insurance must be added within 30 days of purchasing a new device through Lumen.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support hours do not answer insurance eligibility timing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent contact information does not state whether Lumen Protect can be added after two months.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation terms are unrelated to adding phone insurance.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting is unrelated to Lumen Protect eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing breakdowns do not cover insurance sign-up deadlines.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal support is unrelated to insurance eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not address phone insurance.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint procedures do not answer the insurance deadline question.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG bundles are unrelated to Lumen Protect.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair use policy is unrelated to phone insurance.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming is unrelated to adding Lumen Protect.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not cover insurance add-on eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts are unrelated to Lumen Protect timing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan tier information does not address insurance enrollment deadlines.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not discuss Lumen Protect enrollment.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to insurance eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy is unrelated to Lumen Protect.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data boosters are unrelated to phone insurance.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to adding Lumen Protect.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q109",
+        "intent": "The customer wants to know how to raise an official complaint and the Sunday phone support hours.",
+        "documents": [
+          {
+            "document_id": "d018",
+            "grade": 2,
+            "reason": "Directly explains how to raise a complaint, but does not give Sunday phone hours.",
+            "evidence": "The fastest way to raise a complaint is through live chat in the Lumen app, where you'll be connected to a customer service agent within minutes during opening hours.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 2,
+            "reason": "Directly gives Sunday phone hours, but does not explain the official complaint process.",
+            "evidence": "Phone lines are open Monday to Friday from 8:00 AM to 9:00 PM, Saturdays from 9:00 AM to 6:00 PM, and Sundays from 10:00 AM to 4:00 PM.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Explains how to reach an agent by phone, but not complaint filing or Sunday hours.",
+            "evidence": "During the automated phone menu, you can say \"speak to an agent\" or press 0 at any point to request a human representative.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation process does not cover official complaints or Sunday phone hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address complaints or opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not explain complaint submission or Sunday hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Network issue troubleshooting does not answer complaint process or Sunday hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost/stolen device support is not the complaint process or Sunday phone schedule.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause rules do not cover complaints or phone hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-up information does not answer the complaint or Sunday-hours question.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair use policy is unrelated to raising complaints or opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Roaming outside the EU is unrelated to complaints or Sunday phone hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not address complaints or support hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan details do not address complaint filing or Sunday hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview is unrelated to the complaint process and opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not cover complaints or phone-line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup does not address complaints or customer service hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not cover complaint submission or Sunday phone hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data booster information does not answer complaint or opening-hours questions.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security guidance is unrelated to complaints and Sunday phone hours.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 2,
+  "cost_estimate_usd": 0.400295,
+  "seconds": 113.36440820794087,
+  "usage": [
+    {
+      "input_tokens": 5997,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 6457,
+      "output_tokens_details": {
+        "reasoning_tokens": 2774
+      },
+      "total_tokens": 12454
+    },
+    {
+      "input_tokens": 6010,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4885,
+      "output_tokens_details": {
+        "reasoning_tokens": 940
+      },
+      "total_tokens": 10895
+    }
+  ]
+}

@@ -1,0 +1,776 @@
+{
+  "batch": 5,
+  "request_hash": "9da17b14bdc5eee5761372063ff1928c8759e0a2aac716032e25b9d5e2041b87",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q066",
+        "intent": "Find the monthly fair-use data threshold for Lumen Unlimited mobile data plans.",
+        "documents": [
+          {
+            "document_id": "d005",
+            "grade": 3,
+            "reason": "Directly states the Unlimited data fair-use threshold and monthly condition.",
+            "evidence": "typically more than 650GB in a single month",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 2,
+            "reason": "Confirms the Unlimited plan is subject to fair use, but gives no threshold.",
+            "evidence": "unlimited minutes, texts, and data, subject to fair use.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 1,
+            "reason": "Discusses a fair-use data limit, but only for EU roaming, not Unlimited data.",
+            "evidence": "A fair use limit of 25GB of data per month applies",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Discusses plan data allowances generally, but not the Unlimited fair-use threshold.",
+            "evidence": "Mobile data is included up to your plan's allowance.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers cancellation fees, not Unlimited data fair use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not data fair-use limits.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Explains bill sections and charges, not Unlimited fair-use thresholds.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers coverage and signal issues, not Unlimited data fair use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Gives support opening hours, not data thresholds.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers phone insurance and lost devices, not data usage limits.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers temporary service suspension, not Unlimited data.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not data fair-use policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups and bundles, not Unlimited plan fair use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers international roaming outside Europe, not domestic Unlimited fair use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Explains how to reach an agent, not the fair-use threshold.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers switching plans, not Unlimited fair-use thresholds.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plan discounts, not data fair use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not data allowances.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data add-ons, not Unlimited fair-use thresholds.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not data fair-use policy.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q037",
+        "intent": "Determine whether 5G access is included on the Lumen Lite plan.",
+        "documents": [
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Lists what Lite includes, but does not say whether 5G is included.",
+            "evidence": "Lumen Lite (£12/month) includes 500 minutes, unlimited texts, and 5GB of data.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 1,
+            "reason": "Confirms Lumen has 5G coverage, but not whether Lite includes 5G.",
+            "evidence": "5G coverage in over 200 towns and cities.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Describes general plan inclusions, but not 5G access on Lite.",
+            "evidence": "Every Lumen plan comes with a set of inclusive allowances: minutes, texts, and mobile data.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers cancellation, not Lite plan features or 5G.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not 5G plan inclusion.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Explains billing, not 5G availability by plan.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Gives customer service hours, not plan network access.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers insurance, not 5G or Lite plan inclusions.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers pausing service, not 5G plan access.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not plan features.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG bundles, not the Lite contract plan or 5G.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers Unlimited data fair use, not Lite or 5G.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers roaming outside Europe, not 5G inclusion on Lite.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Explains contacting an agent, not whether Lite includes 5G.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers switching plans, not 5G features.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plans, not 5G access.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not 5G.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not 5G inclusion on Lite.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data boosters, not 5G plan access.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not Lite plan features.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q006",
+        "intent": "The customer wants to cancel their contract and asks in Swahili whether they will pay an extra fee.",
+        "documents": [
+          {
+            "document_id": "d002",
+            "grade": 3,
+            "reason": "Directly explains when cancellation is free and when early termination fees apply.",
+            "evidence": "If you cancel before the end of your minimum term, an early termination fee will apply.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 2,
+            "reason": "Useful if cancelling by switching provider because it explains PACs and fee information, but not Lumen cancellation fees in full.",
+            "evidence": "Your current provider will send you the PAC within one minute, along with details of any early termination fees and any remaining balance owed.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Helps reach a human agent to cancel, but does not explain whether a fee applies.",
+            "evidence": "During the automated phone menu, you can say \"speak to an agent\" or press 0 at any point to request a human representative.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Provides support availability for cancelling, but no cancellation-fee policy.",
+            "evidence": "Phone lines are open Monday to Friday from 8:00 AM to 9:00 PM",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 1,
+            "reason": "Offers a temporary pause alternative, but does not answer cancellation-fee liability.",
+            "evidence": "you can pause your Lumen contract under our Holiday Pause scheme.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 1,
+            "reason": "Mentions minimum contract term conditions for plan changes, but not cancellation fees.",
+            "evidence": "Downgrades to a less expensive plan are also possible, but only at the end of your minimum contract term",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Shows contracts have fixed lengths, but gives no cancellation-fee rules.",
+            "evidence": "available on 12-month, 18-month, and 24-month contracts.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Explains bills and charges, not contract cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers coverage and signal issues, not cancellation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers lost-device insurance, not cancelling a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not contract termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG service, not cancelling a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers Unlimited data fair use, not cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers international roaming, not contract cancellation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plan discounts, not cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Describes plan inclusions, not ending a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not cancellation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not cancelling a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data boosters, not cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not contract cancellation.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q107",
+        "intent": "The customer has received a deadlock letter and wants to know who can independently review the complaint now.",
+        "documents": [
+          {
+            "document_id": "d018",
+            "grade": 3,
+            "reason": "Directly names the external reviewer after deadlock/escalation.",
+            "evidence": "you can refer the matter to the Communications Ombudsman",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers cancellation, not complaint escalation after deadlock.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not complaint review.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Covers bill structure, not ombudsman escalation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers network issues, not complaint escalation bodies.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Gives support hours, not who reviews a deadlocked complaint.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers insurance and lost devices, not complaints escalation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers service pausing, not complaint review.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG bundles, not deadlock letters.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers fair use, not complaint escalation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers roaming, not complaint review.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Explains contacting an agent, not independent review after deadlock.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers plan switching, not complaints escalation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plans, not complaints.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plans, not complaint escalation routes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Covers plan inclusions, not deadlock letters.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not complaint review.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not complaint escalation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data add-ons, not complaints.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not deadlock escalation.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q008",
+        "intent": "Ask whether an unspecified item or service is included in the customer's plan; the referent and plan are missing from context.",
+        "documents": [
+          {
+            "document_id": "d004",
+            "grade": 2,
+            "reason": "Gives general plan-inclusion rules and where to check allowances, but cannot identify the unspecified item or customer plan.",
+            "evidence": "The exact amounts depend on which plan you've chosen — these are listed on your account summary page in the app.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d011",
+            "grade": 2,
+            "reason": "Lists inclusions for core plans, but the question lacks the item and specific plan to compare.",
+            "evidence": "Lumen offers four core plan tiers, each available on 12-month, 18-month, and 24-month contracts.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d001",
+            "grade": 2,
+            "reason": "Guides an account-specific next step, but cannot determine the unspecified plan inclusion itself.",
+            "evidence": "For account-specific issues, please have your account number, registered phone number, and security PIN ready before connecting with an agent.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d003",
+            "grade": 1,
+            "reason": "Related to included versus out-of-plan charges, but does not identify what 'that' is.",
+            "evidence": "additional charges for services used outside your plan's allowance.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d007",
+            "grade": 1,
+            "reason": "Could help if the missing item is EU roaming, but the query gives no such context.",
+            "evidence": "Lumen continues to include EU roaming on most plans at no additional cost",
+            "uncertain": true
+          },
+          {
+            "document_id": "d008",
+            "grade": 1,
+            "reason": "Could help if asking about non-Europe roaming, but the unspecified referent is missing.",
+            "evidence": "Without a roaming bundle, calls, texts, and data are charged on a per-use basis",
+            "uncertain": true
+          },
+          {
+            "document_id": "d005",
+            "grade": 1,
+            "reason": "Could help if asking about tethering or Unlimited data, but the item and plan are unspecified.",
+            "evidence": "Tethering (using your phone as a hotspot for other devices) is permitted on Unlimited plans up to 50GB per month.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d014",
+            "grade": 1,
+            "reason": "Could help if asking about Wi-Fi Calling, but the query lacks that context.",
+            "evidence": "Wi-Fi Calling is free to set up and uses your standard plan minutes.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers cancellation and does not establish whether an unspecified item is plan-included.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers porting numbers, not general inclusion of an unspecified item in a plan.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Provides support hours, not plan inclusions for an unspecified item.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers optional insurance, but the query does not indicate insurance is the item.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers holiday pause, not whether an unspecified service is included in the plan.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not plan inclusions.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG bundles, not the customer's unspecified plan inclusion.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers switching plans, not whether an unspecified item is included.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers adding family lines and discounts, not the unspecified inclusion question.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, but the query does not specify voicemail as 'that'.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers purchasing data add-ons, not whether an unspecified item is included.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account PINs and passwords, not plan inclusions.",
+            "evidence": "",
+            "uncertain": true
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 2,
+  "cost_estimate_usd": 0.430255,
+  "seconds": 120.33449691697024,
+  "usage": [
+    {
+      "input_tokens": 5987,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 5644,
+      "output_tokens_details": {
+        "reasoning_tokens": 1956
+      },
+      "total_tokens": 11631
+    },
+    {
+      "input_tokens": 6000,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 6700,
+      "output_tokens_details": {
+        "reasoning_tokens": 2835
+      },
+      "total_tokens": 12700
+    }
+  ]
+}

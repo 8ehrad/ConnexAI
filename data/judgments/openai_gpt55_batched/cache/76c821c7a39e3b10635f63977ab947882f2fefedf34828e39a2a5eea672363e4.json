@@ -1,0 +1,776 @@
+{
+  "batch": 7,
+  "request_hash": "76c821c7a39e3b10635f63977ab947882f2fefedf34828e39a2a5eea672363e4",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q105",
+        "intent": "Customer has weak/no indoor mobile signal and asks whether they can make calls over Wi‑Fi instead.",
+        "documents": [
+          {
+            "document_id": "d014",
+            "grade": 3,
+            "reason": "Directly explains indoor signal issues and Wi‑Fi Calling as the alternative.",
+            "evidence": "Indoor signal can be weaker than outdoor, particularly in older buildings with thick walls or metal-framed windows.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support hours and contact channels do not answer whether Wi‑Fi calling is available for indoor signal loss.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Explains how to reach an agent, not Wi‑Fi calling or indoor signal.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation is unrelated to indoor signal or Wi‑Fi calling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information is unrelated to indoor signal or Wi‑Fi calling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not discuss indoor coverage or Wi‑Fi calling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use is unrelated to making calls over Wi‑Fi indoors.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to Wi‑Fi calling or weak indoor signal.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy is unrelated to indoor signal and Wi‑Fi calls.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming outside the EU does not address indoor coverage or Wi‑Fi calling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Temporary service suspension is unrelated to indoor signal or Wi‑Fi calling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost/stolen device insurance is unrelated to Wi‑Fi calling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan tiers do not mention Wi‑Fi calling or indoor signal problems.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching is unrelated to making calls over Wi‑Fi.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting is unrelated to indoor signal or Wi‑Fi calls.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles are unrelated to Wi‑Fi calling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data boosters do not answer whether calls can be made over Wi‑Fi.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans are unrelated to indoor signal or Wi‑Fi calling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints process is not useful for answering the Wi‑Fi calling question.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security information is unrelated to Wi‑Fi calling.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q071",
+        "intent": "Customer asks the monthly data usage threshold at which an Unlimited plan may be slowed under fair use.",
+        "documents": [
+          {
+            "document_id": "d005",
+            "grade": 3,
+            "reason": "Directly gives the Unlimited fair-use slowing threshold and condition.",
+            "evidence": "Under the fair use policy, customers using extremely high amounts of data — typically more than 650GB in a single month — may experience reduced speeds during peak hours (5:00 PM to 10:00 PM).",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Confirms Unlimited is subject to fair use, but gives no slowing threshold.",
+            "evidence": "Lumen Unlimited (£40/month) includes unlimited minutes, texts, and data, subject to fair use.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Discusses data limits and reduced speed generally, but not the Unlimited fair-use threshold.",
+            "evidence": "Once you reach this limit, your speed will be reduced rather than your service cut off, unless you've opted into hard caps.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not provide the Unlimited fair-use data level.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent contact instructions do not answer the data threshold question.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation fees are unrelated to Unlimited data slowing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Monthly bill details do not state Unlimited fair-use slowing thresholds.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to Unlimited data speeds.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming fair use is not the Unlimited plan monthly slowing threshold asked for.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Roaming outside the EU does not answer the Unlimited domestic fair-use threshold.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause is unrelated to data fair-use slowing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance does not address mobile data thresholds.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching conditions do not provide the Unlimited fair-use level.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting is unrelated to Unlimited data usage thresholds.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage troubleshooting does not state Unlimited data fair-use slowing levels.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG bundle allowances are unrelated to Unlimited plan fair use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons and checking remaining data do not provide the Unlimited slowing threshold.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts are unrelated to data fair-use slowing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint handling does not answer the Unlimited fair-use threshold.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to Unlimited data speeds.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q069",
+        "intent": "Customer asks what the fair-use cap or threshold is for an Unlimited plan.",
+        "documents": [
+          {
+            "document_id": "d005",
+            "grade": 3,
+            "reason": "Directly states Unlimited fair-use thresholds, including general data and tethering.",
+            "evidence": "Our Unlimited plans give you unlimited mobile data for everyday use, but as with most \"unlimited\" plans in the UK mobile market, a fair use policy applies.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Mentions Unlimited is subject to fair use but does not state the cap.",
+            "evidence": "Lumen Unlimited (£40/month) includes unlimited minutes, texts, and data, subject to fair use.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Related to plan data allowances, but not the Unlimited fair-use cap.",
+            "evidence": "Mobile data is included up to your plan's allowance.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support availability does not address Unlimited fair-use caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Speaking to an agent is not evidence of the Unlimited fair-use cap.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation is unrelated to Unlimited fair use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing explanations do not state Unlimited fair-use limits.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to Unlimited fair use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming fair use is a different policy, not the Unlimited plan cap requested.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming bundles are unrelated to Unlimited plan fair-use caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause is unrelated to Unlimited data caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Device insurance is unrelated to Unlimited fair use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not state Unlimited fair-use caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting is unrelated to Unlimited fair use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal troubleshooting do not address Unlimited fair-use caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG bundles are not the Unlimited plan fair-use policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not state the Unlimited fair-use cap.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts do not address Unlimited fair use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints information is unrelated to Unlimited fair-use caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to Unlimited data fair use.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q035",
+        "intent": "Customer asks whether they can change their plan mid-month and what conditions apply.",
+        "documents": [
+          {
+            "document_id": "d012",
+            "grade": 3,
+            "reason": "Directly explains mid-contract plan changes, immediate upgrades, downgrade limits, and pro-rating.",
+            "evidence": "You can change your Lumen plan at any time during your contract, subject to certain conditions.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 1,
+            "reason": "Explains billing treatment for mid-month plan changes, but not whether the change is allowed.",
+            "evidence": "If you've made changes to your plan mid-month, your bill will include pro-rata adjustments.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Mentions support can help with plan changes, but gives no mid-month policy.",
+            "evidence": "Outside of these hours, our automated assistant is available 24/7 and can help with most common queries including bill payments, plan changes, voicemail setup, and basic technical troubleshooting.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Lists available plan tiers but does not say whether mid-month changes are allowed.",
+            "evidence": "Lumen offers four core plan tiers, each available on 12-month, 18-month, and 24-month contracts.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Suggests switching to a higher-tier plan as an option, but not mid-month change rules.",
+            "evidence": "If you regularly use data add-ons, switching to a higher-tier plan may save you money in the long run.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent contact guidance does not specifically address changing plans mid-month.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation terms are not plan-change rules.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions and allowances do not answer whether a plan can be changed mid-month.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use is unrelated to plan-change timing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to changing plans.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not address changing plans mid-month.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming options are unrelated to changing plans mid-month.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause suspends service temporarily, not changing plans mid-month.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance does not discuss plan changes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address changing plans.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage troubleshooting is unrelated to changing plans mid-month.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG bundles are not monthly contract plan-change policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Multi-line account details do not answer mid-month plan-change rules.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint procedures are unrelated to changing plans mid-month.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to plan-change timing.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q013",
+        "intent": "Customer asks how to set up voicemail on a new handset.",
+        "documents": [
+          {
+            "document_id": "d006",
+            "grade": 3,
+            "reason": "Directly gives the voicemail activation steps for a handset.",
+            "evidence": "To activate voicemail on your Lumen handset, dial 121 from your phone.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 2,
+            "reason": "Provides an important setup detail about the voicemail PIN, but not the activation number or full process.",
+            "evidence": "For voicemail, a separate PIN is set up the first time you access voicemail (see Setting Up Your Voicemail).",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Says automated support can help with voicemail setup, but gives no setup steps.",
+            "evidence": "Outside of these hours, our automated assistant is available 24/7 and can help with most common queries including bill payments, plan changes, voicemail setup, and basic technical troubleshooting.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Mentions voicemail is included, but not how to set it up.",
+            "evidence": "Visual voicemail, caller display, and call divert are included on all plans.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "General agent contact instructions do not explain voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation is unrelated to voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not help set up voicemail.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use is unrelated to voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming does not explain voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming does not explain setting up voicemail.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause is unrelated to voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost/stolen device cover is unrelated to setting up voicemail.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan tiers do not explain voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching is unrelated to voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting is unrelated to voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage troubleshooting does not explain voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles are unrelated to voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data boosters are unrelated to voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans are unrelated to voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints process does not explain voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 2,
+  "cost_estimate_usd": 0.34291499999999997,
+  "seconds": 89.19388849998359,
+  "usage": [
+    {
+      "input_tokens": 6001,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4670,
+      "output_tokens_details": {
+        "reasoning_tokens": 1034
+      },
+      "total_tokens": 10671
+    },
+    {
+      "input_tokens": 6014,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4758,
+      "output_tokens_details": {
+        "reasoning_tokens": 1000
+      },
+      "total_tokens": 10772
+    }
+  ]
+}

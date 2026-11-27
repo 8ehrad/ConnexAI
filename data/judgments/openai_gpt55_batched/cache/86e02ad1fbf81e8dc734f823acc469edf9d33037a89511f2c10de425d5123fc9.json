@@ -1,0 +1,776 @@
+{
+  "batch": 3,
+  "request_hash": "86e02ad1fbf81e8dc734f823acc469edf9d33037a89511f2c10de425d5123fc9",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q049",
+        "intent": "Customer wants to change the voicemail PIN used when calling 121, explicitly not the main Lumen account PIN.",
+        "documents": [
+          {
+            "document_id": "d006",
+            "grade": 2,
+            "reason": "Identifies 121 voicemail and that a voicemail PIN is set up there, but does not explain how to change it later.",
+            "evidence": "The first time you call, you'll be prompted to set up a security PIN and record your personal greeting.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 2,
+            "reason": "Clarifies the voicemail PIN is separate from the account PIN, but gives no change procedure.",
+            "evidence": "For voicemail, a separate PIN is set up the first time you access voicemail (see Setting Up Your Voicemail).",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation does not address voicemail or PIN changes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address voicemail or PIN changes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not address voicemail or PIN changes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage troubleshooting does not address voicemail PINs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support hours mention voicemail setup only as an automated-assistant topic, not changing the 121 PIN.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost or stolen device cover does not address voicemail PINs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not address voicemail PINs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints process does not address voicemail PINs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address voicemail PINs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use does not address voicemail PINs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming outside Europe does not address voicemail PINs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Speaking to an agent mentions account PIN for verification, not the voicemail PIN used with 121.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not address voicemail PINs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans do not address voicemail PINs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan tiers do not address voicemail PINs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions mention visual voicemail but not changing the 121 PIN.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming does not address voicemail PINs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not address voicemail PINs.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q065",
+        "intent": "Customer has been with Lumen for two months and asks whether they can start a Holiday Pause now.",
+        "documents": [
+          {
+            "document_id": "d009",
+            "grade": 3,
+            "reason": "Directly answers eligibility: Holiday Pause is unavailable during the first three months.",
+            "evidence": "Holiday Pause is not available during the first three months of a new contract.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation terms do not address temporary Holiday Pause eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address Holiday Pause eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing breakdown does not address Holiday Pause eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal issues do not address Holiday Pause.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support hours do not address Holiday Pause eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Insurance and stolen-device cover do not address Holiday Pause.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints process does not address Holiday Pause.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address contract Holiday Pause.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use does not address Holiday Pause.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming passes do not address pausing service after two months.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent contact instructions do not state Holiday Pause eligibility rules.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Switching plans does not address Holiday Pause eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans do not address Holiday Pause eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not address Holiday Pause eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address Holiday Pause.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup does not address Holiday Pause.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming mentions longer-term travel but gives no two-month Holiday Pause eligibility rule.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data boosters do not address Holiday Pause.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security does not address Holiday Pause.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q077",
+        "intent": "Customer wants details of the World Week Pass for roaming outside Europe, not the World Day Pass.",
+        "documents": [
+          {
+            "document_id": "d008",
+            "grade": 3,
+            "reason": "Directly describes the outside-Europe World Week Pass, including price, duration, and allowances.",
+            "evidence": "the World Week Pass at £30 for seven consecutive days, which includes 2GB of data, 250 minutes, and unlimited texts.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Confirms outside-EU roaming needs per-usage charges or an international bundle, but gives no World Week Pass details.",
+            "evidence": "Outside the EU, roaming is charged per usage unless you've added an international roaming bundle.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 1,
+            "reason": "Points to outside-Europe roaming information but does not describe the week pass.",
+            "evidence": "For roaming outside Europe, see our International Roaming Outside the EU guide.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Mentions roaming-specific add-ons generally but not the World Week Pass terms.",
+            "evidence": "our roaming-specific add-ons (see International Roaming guides) cover both data and calls when abroad.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Mentions the World Day Pass as a plan benefit, but the customer asked for the week pass, not the day one.",
+            "evidence": "Includes both Lumen Music and Lumen Stream subscriptions, plus the World Day Pass for free on up to 10 days per year.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation does not address roaming passes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address roaming passes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing explanation does not describe roaming pass options.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal troubleshooting do not address international roaming passes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support hours do not address roaming pass details.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance and lost-device cover do not describe roaming passes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause is an alternative to using phone normally, not World Week Pass details.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints process does not address roaming passes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG domestic bundles do not address international roaming week passes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use does not address roaming pass products.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent contact instructions do not provide World Week Pass details.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not address roaming pass details.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans do not address roaming pass details.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup does not address roaming passes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security does not address roaming passes.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q018",
+        "intent": "Customer asks whether they are covered if their phone is stolen while abroad, likely referring to insurance or lost/stolen-device protection.",
+        "documents": [
+          {
+            "document_id": "d010",
+            "grade": 2,
+            "reason": "Explains theft cover and abroad procedure, but cannot confirm whether this customer has the optional insurance add-on.",
+            "evidence": "Lumen offers an optional phone insurance add-on, Lumen Protect, which covers loss, theft, and accidental damage.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 1,
+            "reason": "Gives the immediate action for a lost or stolen phone abroad, but not whether theft is insured.",
+            "evidence": "If your phone is lost or stolen abroad, contact our 24-hour emergency line immediately to suspend the SIM.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Mentions the emergency line for lost or stolen handsets, but not insurance coverage abroad.",
+            "evidence": "For urgent issues that occur outside opening hours — such as a lost or stolen handset — please use the emergency line, which is staffed round the clock.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation does not address stolen-phone cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address stolen-phone cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not address stolen-phone insurance.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal issues do not address stolen-phone cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not address stolen-phone cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints process does not address stolen-phone cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups do not address stolen-phone cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use does not address stolen-phone cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Speaking to an agent does not state stolen-phone coverage.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not address stolen-phone insurance.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans do not address stolen-phone cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not address phone insurance or theft cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address stolen-handset cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup does not address stolen-phone cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not address stolen-phone cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not address stolen-phone cover.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security does not address handset theft insurance or abroad cover.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q042",
+        "intent": "Customer asks what number to dial to activate voicemail for the first time.",
+        "documents": [
+          {
+            "document_id": "d006",
+            "grade": 3,
+            "reason": "Directly gives the number to dial to activate voicemail and describes first-time setup.",
+            "evidence": "To activate voicemail on your Lumen handset, dial 121 from your phone.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Mentions voicemail setup can be helped by the automated assistant, but not the dial number.",
+            "evidence": "Outside of these hours, our automated assistant is available 24/7 and can help with most common queries including bill payments, plan changes, voicemail setup, and basic technical troubleshooting.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 1,
+            "reason": "Mentions first-time voicemail PIN setup, but not the activation number.",
+            "evidence": "For voicemail, a separate PIN is set up the first time you access voicemail (see Setting Up Your Voicemail).",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage troubleshooting does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints process does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming does not give the first-time voicemail activation number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Speaking to an agent does not provide the voicemail activation number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans do not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions mention visual voicemail but not the activation number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data boosters do not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 2,
+  "cost_estimate_usd": 0.331785,
+  "seconds": 79.98374200100079,
+  "usage": [
+    {
+      "input_tokens": 6010,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4621,
+      "output_tokens_details": {
+        "reasoning_tokens": 1028
+      },
+      "total_tokens": 10631
+    },
+    {
+      "input_tokens": 6023,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4433,
+      "output_tokens_details": {
+        "reasoning_tokens": 797
+      },
+      "total_tokens": 10456
+    }
+  ]
+}

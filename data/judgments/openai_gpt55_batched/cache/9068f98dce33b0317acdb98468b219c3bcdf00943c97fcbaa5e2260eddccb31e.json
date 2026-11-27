@@ -1,0 +1,776 @@
+{
+  "batch": 0,
+  "request_hash": "9068f98dce33b0317acdb98468b219c3bcdf00943c97fcbaa5e2260eddccb31e",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q067",
+        "intent": "Find when an Unlimited plan may have speeds slowed under fair-use rules.",
+        "documents": [
+          {
+            "document_id": "d005",
+            "grade": 3,
+            "reason": "Directly states the Unlimited fair-use slowdown thresholds and timing.",
+            "evidence": "customers using extremely high amounts of data — typically more than 650GB in a single month — may experience reduced speeds during peak hours (5:00 PM to 10:00 PM).",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Mentions Unlimited data is subject to fair use, but gives no slowdown point.",
+            "evidence": "Lumen Unlimited (£40/month) includes unlimited minutes, texts, and data, subject to fair use.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Discusses data speed reduction generally, but not Unlimited fair-use thresholds.",
+            "evidence": "Once you reach this limit, your speed will be reduced rather than your service cut off, unless you've opted into hard caps.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation fees do not address Unlimited data slowdowns.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address Unlimited data slowdowns.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing breakdowns do not explain Unlimited fair-use slowdown points.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal troubleshooting do not state fair-use speed thresholds.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support opening hours do not answer data slowdown rules.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance and lost device cover are unrelated to data speed limits.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not address Unlimited plan speed management.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint handling does not explain Unlimited data throttling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not answer Unlimited fair-use slowdowns.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming passes do not state Unlimited domestic slowdown thresholds.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent contact instructions do not address data speed restrictions.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching rules do not explain when Unlimited speeds slow.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts do not address Unlimited fair use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to data slowdown rules.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming data caps are not the Unlimited fair-use slowdown point asked for.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data boosters do not state Unlimited plan fair-use throttling thresholds.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security guidance is unrelated to Unlimited data speeds.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q091",
+        "intent": "Learn how to top up a Lumen Pay-As-You-Go balance.",
+        "documents": [
+          {
+            "document_id": "d015",
+            "grade": 3,
+            "reason": "Directly explains where PAYG top-ups can be made.",
+            "evidence": "You can top up your PAYG balance through the app, online, or at any newsagent or supermarket displaying the Lumen logo.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Mentions PAYG exists but does not explain how to top up.",
+            "evidence": "Pay-as-you-go and SIM-only options are also available — see separate guides for these.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 1,
+            "reason": "Mentions PAYG credit in porting, but not topping up.",
+            "evidence": "If you're porting a number from a pay-as-you-go account with credit on it, that credit cannot be transferred to Lumen and will be lost.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation does not address PAYG top-ups.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Monthly bills are unrelated to PAYG top-up methods.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage troubleshooting does not help with PAYG top-ups.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support hours do not explain PAYG top-up methods.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Insurance and lost device cover do not address PAYG top-ups.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause is unrelated to topping up PAYG credit.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints guidance does not explain how to top up PAYG.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited fair use is unrelated to PAYG top-ups.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Roaming bundles are not PAYG top-up instructions.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent contact options do not provide PAYG top-up methods.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Switching plans does not explain PAYG top-ups.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts are unrelated to PAYG top-ups.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not explain topping up PAYG.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to PAYG top-ups.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not explain PAYG top-ups.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons are not general PAYG balance top-up instructions.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account PIN and password guidance does not address PAYG top-ups.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q021",
+        "intent": "Identify the cheapest suitable Lumen plan for a very light data user who mainly uses WhatsApp and email.",
+        "documents": [
+          {
+            "document_id": "d011",
+            "grade": 3,
+            "reason": "Lists plan prices and identifies the cheapest core plan as suitable for very light users.",
+            "evidence": "Lumen Lite (£12/month) includes 500 minutes, unlimited texts, and 5GB of data.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 2,
+            "reason": "Provides cheaper PAYG bundle options, but does not directly recommend them for WhatsApp/email use.",
+            "evidence": "Bundle Lite at £5 for 100 minutes, 100 texts, and 1GB of data, valid for 30 days",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Explains plan allowances generally, but gives no prices or cheapest recommendation.",
+            "evidence": "Every Lumen plan comes with a set of inclusive allowances: minutes, texts, and mobile data.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 1,
+            "reason": "Related to changing plans, but does not identify the cheapest plan.",
+            "evidence": "You can change your Lumen plan at any time during your contract, subject to certain conditions.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 1,
+            "reason": "Mentions discounts on additional lines, but not the cheapest individual plan for light use.",
+            "evidence": "Lumen offers a 15% discount on the second line, 20% on the third, and 25% on each additional line beyond that",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Data add-ons may relate to low data needs, but do not identify a cheapest plan.",
+            "evidence": "If you regularly use data add-ons, switching to a higher-tier plan may save you money in the long run.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation terms do not help choose a cheap light-use plan.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address plan selection or prices.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing explanations do not list suitable cheap plans.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage information is unrelated to choosing the cheapest plan.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not identify plan options.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Insurance cover is unrelated to choosing a cheap plan.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Temporary service suspension does not help choose a plan.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints procedure is unrelated to plan pricing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited fair-use policy does not help identify the cheapest light-use plan.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming passes do not answer cheapest domestic plan choice.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Speaking to an agent does not provide plan prices or suitability.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to plan choice.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming caps do not identify a cheap light-use plan.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to selecting a plan.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q114",
+        "intent": "Find weekday phone-line opening hours for reaching a human customer service person, with possible callback later.",
+        "documents": [
+          {
+            "document_id": "d000",
+            "grade": 3,
+            "reason": "Directly states weekday phone-line hours.",
+            "evidence": "Phone lines are open Monday to Friday from 8:00 AM to 9:00 PM",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 2,
+            "reason": "Explains how to reach a human agent and request a callback, but lacks full opening hours.",
+            "evidence": "During the automated phone menu, you can say \"speak to an agent\" or press 0 at any point to request a human representative.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 1,
+            "reason": "Mentions phone customer service for complaints, but not phone-line hours.",
+            "evidence": "You can also call customer service or write to us at our registered address.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation contact options do not give weekday phone-line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting contact instructions do not state opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not provide phone-line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Signal troubleshooting does not state support phone opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost phone emergency support is not the general weekday phone-line hours asked for.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause instructions do not provide phone-line opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-up information is unrelated to phone-line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair-use policy does not address customer service phone hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Roaming pass information does not state phone-line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan-switching options do not give weekday phone-line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan guidance does not provide support opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not mention customer service phone hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address support availability.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to customer service phone hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not provide phone-line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-on instructions do not state customer service phone hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security guidance does not provide phone-line hours.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q078",
+        "intent": "Ask for two facts: the EU roaming data cap and the cost of a World Day Pass for roaming outside Europe.",
+        "documents": [
+          {
+            "document_id": "d007",
+            "grade": 2,
+            "reason": "Answers the EU data cap, but not the World Day Pass cost outside Europe.",
+            "evidence": "A fair use limit of 25GB of data per month applies",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 2,
+            "reason": "Answers the World Day Pass cost outside Europe, but not the EU data cap.",
+            "evidence": "the World Day Pass at £6 per day",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Mentions EU and outside-EU roaming generally, but gives neither requested figure.",
+            "evidence": "EU roaming is included on most plans up to a fair-use limit",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Mentions EU roaming and World Day Pass benefits, but not the requested cap or outside-Europe price.",
+            "evidence": "Lumen Unlimited (£40/month) includes unlimited minutes, texts, and data, subject to fair use.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Mentions roaming-specific add-ons, but not the EU cap or World Day Pass cost.",
+            "evidence": "For frequent travellers, our roaming-specific add-ons (see International Roaming guides) cover both data and calls when abroad.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation fees do not address roaming caps or World Day Pass pricing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not answer roaming data caps or pass costs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Monthly billing explanation does not provide roaming cap or pass price.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal information is unrelated to roaming pricing/caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support hours do not answer roaming cap or pass cost.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost-device cover abroad does not state roaming cap or World Day Pass price.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause references roaming guides but gives no requested figures.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint handling is unrelated to roaming caps and pass costs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not provide EU cap or World Day Pass cost.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited domestic fair-use policy is not the EU roaming cap or World Day Pass price.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent contact instructions do not answer roaming cap or pass cost.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not provide roaming cap or pass price.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts are unrelated to roaming caps and pass prices.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup does not answer roaming pricing or caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security does not address roaming caps or passes.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 2,
+  "cost_estimate_usd": 0.356565,
+  "seconds": 96.33007975004148,
+  "usage": [
+    {
+      "input_tokens": 6010,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 5012,
+      "output_tokens_details": {
+        "reasoning_tokens": 1230
+      },
+      "total_tokens": 11022
+    },
+    {
+      "input_tokens": 6023,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4868,
+      "output_tokens_details": {
+        "reasoning_tokens": 1034
+      },
+      "total_tokens": 10891
+    }
+  ]
+}

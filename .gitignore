@@ -1,0 +1,8 @@
+.env
+.venv/
+.cache/
+__pycache__/
+.ruff_cache/
+.DS_Store
+data/judgments/cache/
+data/judgments/local_cache/

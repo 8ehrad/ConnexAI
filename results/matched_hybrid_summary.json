@@ -1,0 +1,6 @@
+{
+  "samples_per_arm": 267,
+  "dense_p95_ms": 39.905525,
+  "hybrid_p95_ms": 41.089820499999995,
+  "median_paired_ms": 0.12958400000000125
+}

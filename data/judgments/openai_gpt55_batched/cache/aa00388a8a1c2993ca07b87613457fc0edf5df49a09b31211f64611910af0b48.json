@@ -1,0 +1,792 @@
+{
+  "batch": 20,
+  "request_hash": "aa00388a8a1c2993ca07b87613457fc0edf5df49a09b31211f64611910af0b48",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q016",
+        "intent": "Customer asks whether Lumen offers a temporary contract/service pause while they are abroad for a few months.",
+        "documents": [
+          {
+            "document_id": "d009",
+            "grade": 3,
+            "reason": "Directly describes temporary pausing while abroad, duration, cost, and activation steps.",
+            "evidence": "If you're going abroad for an extended period, or you simply won't be using your phone for a while, you can pause your Lumen contract under our Holiday Pause scheme.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 1,
+            "reason": "Related to ending a contract, but cancellation is not a temporary pause.",
+            "evidence": "You can cancel your Lumen contract at any time, but fees may apply depending on how far you are into your minimum term.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 1,
+            "reason": "Related to travel/roaming and points to Holiday Pause, but does not explain pausing.",
+            "evidence": "For longer-term travel, see our Holiday Pause policy.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 1,
+            "reason": "Related to using service abroad, but covers roaming bundles rather than pausing a contract.",
+            "evidence": "To make international roaming more predictable, we offer two roaming bundles for use outside Europe: the World Day Pass at £6 per day, which gives you 500MB of data, 100 minutes of calls, and unlimited texts; and the World Week Pass at £30 for seven consecutive days, which includes 2GB of data, 250 minutes, and unlimited texts.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Explains how to reach an agent, but not whether contract pausing exists.",
+            "evidence": "If you'd prefer to speak with a human agent rather than our automated assistant, you have several options.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Gives customer service availability, but not Holiday Pause policy.",
+            "evidence": "Our customer service team is available to help you seven days a week.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Explains bills, not pausing service while abroad.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers coverage and signal issues, not temporary contract suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers insurance and lost/stolen phones, not pausing a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not Holiday Pause or contract suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups and bundles, not contract pausing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not suspending service.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers changing plans, not pausing a contract temporarily.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plans and extra lines, not temporary suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plan tiers, not contract pause options.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Explains plan inclusions and roaming, not pausing service.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not contract suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not pausing a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data add-ons, not temporary service suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not contract pausing.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q100",
+        "intent": "Customer wants a breakdown or explanation of their bill.",
+        "documents": [
+          {
+            "document_id": "d003",
+            "grade": 3,
+            "reason": "Directly explains bill sections, extra charges, pro-rata adjustments, VAT, add-ons, and itemised billing.",
+            "evidence": "Your monthly bill includes your plan's line rental, plus any additional charges for services used outside your plan's allowance.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 2,
+            "reason": "Explains what is included in plans versus separately charged items, but not the full bill layout.",
+            "evidence": "International calls, premium-rate numbers (such as those starting 09), and directory enquiries are charged separately unless you've added an international bundle.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 1,
+            "reason": "Mentions bill pro-rating after plan changes, but only one possible bill-breakdown issue.",
+            "evidence": "The new plan takes effect immediately, and your bill is pro-rated for the remainder of the current billing cycle.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 1,
+            "reason": "Explains multi-line billing, useful only if the bill involves family lines.",
+            "evidence": "All lines on a multi-line account are billed together on a single monthly invoice.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 1,
+            "reason": "Related to disputed billing complaints, but not a bill breakdown explanation.",
+            "evidence": "For complaints relating to billing, please continue to pay any undisputed amounts on your bill while the complaint is being investigated, to avoid service interruption.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Mentions data add-on charges that may appear on a bill, but not overall bill structure.",
+            "evidence": "Data add-ons come in three sizes: 1GB Boost at £3, valid for 24 hours; 5GB Boost at £8, valid until the end of your current billing cycle; and Unlimited Day Boost at £6 for unlimited high-speed data for 24 hours.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Lists plan prices and allowances, which may explain the base fee but not the bill breakdown.",
+            "evidence": "Lumen offers four core plan tiers, each available on 12-month, 18-month, and 24-month contracts.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 1,
+            "reason": "PAYG has no monthly bills, so it is only tangentially related to billing.",
+            "evidence": "There's no minimum term, no monthly bills, and you only pay for what you use.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers cancellation fees, not understanding a bill breakdown.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not bill details.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers coverage and signal issues, not billing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Covers support opening hours, not bill breakdown content.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers phone insurance and lost devices, not monthly bill breakdown.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers Holiday Pause fees, not explaining a bill breakdown.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not billing layout.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers international roaming charges, not general bill breakdown.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Covers reaching an agent, not explaining bill sections.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail, not bills.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not bill breakdown.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not billing.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q079",
+        "intent": "Customer wants to provide a PAC to Lumen so their existing number can be ported in.",
+        "documents": [
+          {
+            "document_id": "d013",
+            "grade": 3,
+            "reason": "Directly explains getting a PAC and giving it to Lumen during setup or via customer service.",
+            "evidence": "Once you have your PAC, contact Lumen and provide it during your new account setup or by calling customer service.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Explains how to reach a human agent, but does not mention PAC submission or porting.",
+            "evidence": "During the automated phone menu, you can say \"speak to an agent\" or press 0 at any point to request a human representative.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Gives support contact availability, but not PAC or number-porting steps.",
+            "evidence": "Live chat support is available through the Lumen app from 8:00 AM to 10:00 PM every day.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 1,
+            "reason": "Mentions PACs when switching away, but not how to give Lumen a PAC to join.",
+            "evidence": "If you're switching to another provider, you may want to request a PAC (Porting Authorisation Code) before cancelling, so your number can be transferred.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Covers bill breakdowns, not PAC submission or porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers network coverage, not number transfer.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers lost or stolen devices, not porting numbers.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers temporary service pause, not PAC use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not porting a number to Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups and bundles, not PAC transfer.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers roaming outside Europe, not PAC submission.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers switching plans, not switching providers or porting a number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers multi-line accounts, not PACs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plans, not how to submit a PAC.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Explains plan inclusions, not number porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not PACs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data add-ons, not PAC submission.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not porting numbers.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q075",
+        "intent": "Customer asks whether their plan includes EU roaming while in France; the exact plan is unknown.",
+        "documents": [
+          {
+            "document_id": "d007",
+            "grade": 2,
+            "reason": "Gives the EU roaming policy and cautions to check specific plan terms, but cannot confirm the customer’s own plan.",
+            "evidence": "Lumen continues to include EU roaming on most plans at no additional cost, subject to a fair use policy.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d004",
+            "grade": 2,
+            "reason": "States most plans include EU roaming and notes plan-specific details, but does not identify the customer's plan.",
+            "evidence": "EU roaming is included on most plans up to a fair-use limit (see our EU Roaming guide for details).",
+            "uncertain": true
+          },
+          {
+            "document_id": "d011",
+            "grade": 2,
+            "reason": "Shows EU roaming is included on some named plans, but does not establish which plan the customer has.",
+            "evidence": "EU roaming is included up to plan allowances.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d008",
+            "grade": 1,
+            "reason": "Related to roaming, but it concerns travel outside Europe rather than France/EU roaming.",
+            "evidence": "Using your Lumen service outside the UK and Europe is possible in over 200 destinations, but charges and arrangements vary by country.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 1,
+            "reason": "Related to being abroad, but covers pausing service rather than EU roaming coverage.",
+            "evidence": "If you're going abroad for an extended period, or you simply won't be using your phone for a while, you can pause your Lumen contract under our Holiday Pause scheme.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Mentions roaming add-ons generally, but does not answer EU roaming in France.",
+            "evidence": "For frequent travellers, our roaming-specific add-ons (see International Roaming guides) cover both data and calls when abroad.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 1,
+            "reason": "Explains unlimited data fair use, but not EU roaming availability in France.",
+            "evidence": "Our Unlimited plans give you unlimited mobile data for everyday use, but as with most \"unlimited\" plans in the UK mobile market, a fair use policy applies.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers cancelling contracts, not roaming in France.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not roaming coverage.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Covers bill breakdowns, not whether roaming is included.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers UK coverage and signal issues, not roaming in France.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Covers support hours, not roaming policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers lost/stolen phone insurance, not roaming inclusion.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not EU roaming.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups and bundles, not contract-plan roaming in France.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Covers speaking to an agent, not EU roaming policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers switching plans, not roaming inclusion in France.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plans, not roaming in France.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail, not roaming inclusion.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not roaming policy.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q119",
+        "intent": "Customer asks whether an unspecified action can still be done after an unspecified date; no history identifies the action or date.",
+        "documents": [
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Mentions contract dates and cooling-off, but the query lacks the action and date needed to match it.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Mentions PAC validity, but the query does not specify PACs or a date.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Mentions billing periods, but the unspecified action/date cannot be linked to this article.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "No identifiable connection to an unspecified action after an unspecified date.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Mentions support hours, but not a recoverable action after a date without more context.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Mentions claim processing and delivery timing, but the query gives no lost-device context.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Mentions start/end dates for Holiday Pause, but the query does not identify that service.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Mentions complaint timelines, but the query does not specify a complaint or deadline.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Mentions bundle expiry and inactivity, but the query does not specify PAYG or the relevant date.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Mentions billing cycle restrictions, but no matching action/date is specified.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Mentions seven-day passes, but the query does not identify roaming or a pass date.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Mentions callback scheduling, but the query lacks context tying 'it' to a callback.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Mentions contract term timing, but the query does not specify plan switching.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "No identifiable link to an unspecified action after an unspecified date.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plans and prices, but no action/date in the query can be resolved.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Mentions plan details, but cannot answer an unspecified after-date question.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, but the query gives no voicemail action or date.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Mentions policy changes, but not an identifiable action after a specific date.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Mentions add-on validity periods, but the query does not specify add-ons or a date.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers PINs and passwords, but no action/date is identifiable.",
+            "evidence": "",
+            "uncertain": true
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 3,
+  "cost_estimate_usd": 0.619705,
+  "seconds": 173.80869425006676,
+  "usage": [
+    {
+      "input_tokens": 5983,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 5667,
+      "output_tokens_details": {
+        "reasoning_tokens": 1953
+      },
+      "total_tokens": 11650
+    },
+    {
+      "input_tokens": 5996,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 6392,
+      "output_tokens_details": {
+        "reasoning_tokens": 2343
+      },
+      "total_tokens": 12388
+    },
+    {
+      "input_tokens": 5996,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 5602,
+      "output_tokens_details": {
+        "reasoning_tokens": 1392
+      },
+      "total_tokens": 11598
+    }
+  ]
+}

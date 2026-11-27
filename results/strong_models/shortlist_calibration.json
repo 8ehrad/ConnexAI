@@ -1,0 +1,68 @@
+{
+  "scope": "original 36 Jev calibration queries only",
+  "query_ids": [
+    "q000",
+    "q002",
+    "q004",
+    "q007",
+    "q008",
+    "q011",
+    "q015",
+    "q017",
+    "q019",
+    "q020",
+    "q022",
+    "q029",
+    "q032",
+    "q033",
+    "q035",
+    "q038",
+    "q049",
+    "q065",
+    "q076",
+    "q077",
+    "q082",
+    "q087",
+    "q089",
+    "q090",
+    "q095",
+    "q096",
+    "q099",
+    "q100",
+    "q101",
+    "q102",
+    "q113",
+    "q114",
+    "q115",
+    "q117",
+    "q119",
+    "q120"
+  ],
+  "baseline": "qwen8_q4_metal",
+  "reranker": "qwen06_reranker",
+  "candidates": [
+    {
+      "candidate_k": 0,
+      "jev_calibration_ndcg5": 0.878124363853795,
+      "queries": 36
+    },
+    {
+      "candidate_k": 5,
+      "jev_calibration_ndcg5": 0.8676562572631312,
+      "queries": 36
+    },
+    {
+      "candidate_k": 10,
+      "jev_calibration_ndcg5": 0.863010307210915,
+      "queries": 36
+    },
+    {
+      "candidate_k": 20,
+      "jev_calibration_ndcg5": 0.8520665701157633,
+      "queries": 36
+    }
+  ],
+  "selected_k": 0,
+  "selection_policy": "maximum mean Jev calibration nDCG@5; smaller K breaks ties",
+  "classification": "exploratory follow-up; test labels not used in selection"
+}

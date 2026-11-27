@@ -1,0 +1,760 @@
+{
+  "batch": 4,
+  "request_hash": "f25bc6b5c0516abdb44ad73e985eea5c461150d8b1af03b6d713eeeff2430a90",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q022",
+        "intent": "Customer asks what time Lumen customer service closes on Sundays.",
+        "documents": [
+          {
+            "document_id": "d000",
+            "grade": 3,
+            "reason": "Directly states Sunday phone-line hours and closing time.",
+            "evidence": "Sundays from 10:00 AM to 4:00 PM",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Related to reaching an agent, but gives no Sunday closing time.",
+            "evidence": "If you'd prefer to speak with a human agent rather than our automated assistant, you have several options.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation information does not address Sunday closing hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting information does not address customer service opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing explanation does not address Sunday closing hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage troubleshooting does not state Sunday closing hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost or stolen phone emergency support does not answer normal Sunday closing time.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause information does not address opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint process mentions opening hours but gives no Sunday closing time.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-up information does not address customer service hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair use policy does not address opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming information does not address Sunday closing hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching conditions do not address opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan information does not address Sunday closing time.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not address customer service hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup information does not address Sunday closing hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not address customer service hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-on information does not address Sunday closing hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security information does not address opening hours.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q110",
+        "intent": "Customer wants instructions to block/suspend the SIM for a stolen phone and wants to know whether downgrading a plan mid-contract is allowed.",
+        "documents": [
+          {
+            "document_id": "d010",
+            "grade": 2,
+            "reason": "Fully addresses suspending the SIM after theft, but not plan downgrades.",
+            "evidence": "If your phone is lost or stolen, contact us immediately on our 24-hour emergency line. We will suspend your SIM",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 2,
+            "reason": "Directly explains mid-contract downgrade limits, but not stolen-phone SIM blocking.",
+            "evidence": "Downgrades to a less expensive plan are also possible, but only at the end of your minimum contract term unless your plan specifically allows mid-contract downgrades.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 2,
+            "reason": "Gives the urgent contact route for a lost or stolen handset, but not downgrade policy and not explicit SIM suspension.",
+            "evidence": "For urgent issues that occur outside opening hours — such as a lost or stolen handset — please use the emergency line",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 2,
+            "reason": "Explains SIM suspension for a lost or stolen phone abroad, but does not cover downgrades and is conditional on being abroad.",
+            "evidence": "If your phone is lost or stolen abroad, contact our 24-hour emergency line immediately to suspend the SIM.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Related because it explains how to reach an agent for account changes, but it does not answer either policy point.",
+            "evidence": "During the automated phone menu, you can say \"speak to an agent\" or press 0",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 1,
+            "reason": "Related to contract changes and fees, but about cancellation rather than downgrading or SIM blocking.",
+            "evidence": "You can cancel your Lumen contract at any time, but fees may apply",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 1,
+            "reason": "Related to account security and contacting customer service, but not stolen-device SIM blocking or downgrade eligibility.",
+            "evidence": "If you suspect your account has been accessed without your permission, contact customer service immediately.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address stolen-phone SIM blocking or plan downgrades.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing breakdown does not address SIM blocking or plan downgrade rules.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Signal troubleshooting does not address stolen-device SIM suspension or plan downgrades.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Temporary service pause is not SIM blocking for theft or plan downgrading.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint handling does not answer how to block a stolen SIM or downgrade mid-contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address stolen SIM blocking or contract downgrades.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use does not address SIM blocking or plan downgrades.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts and spending caps do not address stolen SIM blocking or downgrade policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan tier overview does not state whether mid-contract downgrades are allowed or how to block a SIM.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address stolen SIM suspension or downgrade rules.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup does not address SIM blocking or plan downgrading.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not address stolen-phone SIM blocking or downgrades.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not address SIM blocking or plan downgrading.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q106",
+        "intent": "Customer asks what troubleshooting steps to try when the service status page shows no outage but their phone has no signal.",
+        "documents": [
+          {
+            "document_id": "d014",
+            "grade": 3,
+            "reason": "Directly gives steps for signal issues when there is no reported outage.",
+            "evidence": "If there's no reported outage, try the standard troubleshooting steps: switch your phone off and on, toggle airplane mode, or remove and reinsert your SIM card.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Related because it mentions basic technical troubleshooting support, but gives no no-signal steps.",
+            "evidence": "our automated assistant is available 24/7 and can help with most common queries including bill payments, plan changes, voicemail setup, and basic technical troubleshooting.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Related only as a way to reach support if help is needed; it does not give signal troubleshooting steps.",
+            "evidence": "You'll be placed in the queue for the next available agent.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation does not address signal troubleshooting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address no-signal troubleshooting after checking outage status.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not address signal troubleshooting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost or stolen device cover does not address no-signal troubleshooting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause service suspension is unrelated to troubleshooting no signal.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint procedure does not provide signal troubleshooting steps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address no-signal troubleshooting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use does not address phone signal troubleshooting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming charges do not address domestic no-signal troubleshooting after no outage.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not address no-signal troubleshooting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan information does not address signal troubleshooting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not address no-signal troubleshooting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address troubleshooting no signal.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup does not address phone signal troubleshooting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not address no-signal troubleshooting after checking status.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not address no-signal troubleshooting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account PINs and passwords do not address phone signal troubleshooting.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q045",
+        "intent": "Customer wants to know how to activate voicemail.",
+        "documents": [
+          {
+            "document_id": "d006",
+            "grade": 3,
+            "reason": "Directly provides the activation method and first-time setup steps.",
+            "evidence": "To activate voicemail on your Lumen handset, dial 121 from your phone.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 2,
+            "reason": "Gives a support route that can help with voicemail setup, but not the actual activation steps.",
+            "evidence": "our automated assistant is available 24/7 and can help with most common queries including bill payments, plan changes, voicemail setup",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Related because it says voicemail is included, but does not explain activation.",
+            "evidence": "Visual voicemail, caller display, and call divert are included on all plans.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 1,
+            "reason": "Related to voicemail PIN setup, but does not explain how to activate voicemail.",
+            "evidence": "For voicemail, a separate PIN is set up the first time you access voicemail",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Related as a way to contact an agent, but it gives no voicemail activation instructions.",
+            "evidence": "you can say \"speak to an agent\" or press 0 at any point",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Signal troubleshooting does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance and stolen device cover do not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint process does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-up information does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming does not address activating voicemail.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan information does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not address voicemail activation.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q047",
+        "intent": "Customer has a new phone working for calls and asks how to set up voicemail on it.",
+        "documents": [
+          {
+            "document_id": "d006",
+            "grade": 3,
+            "reason": "Directly explains how to set up voicemail on a handset.",
+            "evidence": "The first time you call, you'll be prompted to set up a security PIN and record your personal greeting.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 2,
+            "reason": "Provides a support channel for voicemail setup, but not the setup instructions themselves.",
+            "evidence": "our automated assistant is available 24/7 and can help with most common queries including bill payments, plan changes, voicemail setup",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Related because it notes voicemail features are included, but not how to set them up on the new phone.",
+            "evidence": "Visual voicemail, caller display, and call divert are included on all plans.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 1,
+            "reason": "Related because it mentions voicemail PIN setup, but lacks the full setup procedure.",
+            "evidence": "For voicemail, a separate PIN is set up the first time you access voicemail",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Related as a route to a human agent, but it does not provide voicemail setup steps.",
+            "evidence": "If you'd prefer to speak with a human agent rather than our automated assistant, you have several options.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation does not address setting up voicemail on a new phone.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not address voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal troubleshooting do not address voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Insurance and replacement device information does not explain voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not address setting up voicemail.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint process does not address voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use does not address voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming does not address setting up voicemail on a new phone.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not address voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans do not address voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not address voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not address voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not address voicemail setup.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 1,
+  "cost_estimate_usd": 0.17652,
+  "seconds": 43.4163253341103,
+  "usage": [
+    {
+      "input_tokens": 6006,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4883,
+      "output_tokens_details": {
+        "reasoning_tokens": 1034
+      },
+      "total_tokens": 10889
+    }
+  ]
+}

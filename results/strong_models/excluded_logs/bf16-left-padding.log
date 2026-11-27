@@ -1,0 +1,11 @@
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/behrad/Documents/Codex/2026-11-26/referenced-chatgpt-conversation-this-is-an/outputs/retrieval-evaluation-rebuild/evaluation/reranker_benchmark.py", line 180, in <module>
+    run(a.model_path, a.batch_size, a.pilot)
+  File "/Users/behrad/Documents/Codex/2026-11-26/referenced-chatgpt-conversation-this-is-an/outputs/retrieval-evaluation-rebuild/evaluation/reranker_benchmark.py", line 106, in run
+    request(q["query"])
+  File "/Users/behrad/Documents/Codex/2026-11-26/referenced-chatgpt-conversation-this-is-an/outputs/retrieval-evaluation-rebuild/evaluation/reranker_benchmark.py", line 82, in request
+    raise ValueError("Reranker produced non-finite scores; run excluded")
+ValueError: Reranker produced non-finite scores; run excluded

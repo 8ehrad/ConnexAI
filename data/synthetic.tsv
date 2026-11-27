@@ -1,0 +1,84 @@
+intent_id	answerability	categories	text
+voicemail	full	direct,canonical	What number do I dial to activate voicemail for the first time?
+voicemail	full	paraphrase	How can I let callers leave recorded messages on my new mobile?
+voicemail	full	colloquial	How d'you get the answerphone going on this thing?
+voicemail	full	short	Activate voicemail?
+voicemail	full	typo	How do I set up voicmeail on my new moblie?
+voicemail	full	verbose	My new phone finally arrived, I moved everything over last night and the calls work now. How do I get voicemail set up on it?
+voicemail	full	asr	I need to set up voice male. What do I dial first?
+voicemail_pin	full	negation,hard_negative,exact_identifier	I don't mean my Lumen account PIN. How do I change the PIN I use when calling 121?
+account_pin	full	negation,hard_negative	My bill says I need a security PIN. I mean the one that lets me change my account, not my voicemail code. How many digits is it?
+cancel_fee	full	direct,canonical	How is the early termination fee worked out if I cancel before my minimum term ends?
+cancel_fee	full	paraphrase	If I leave before the deal runs out, how do you figure out what I owe?
+cancel_fee	full	colloquial	What's the damage if I jack in my contract early?
+cancel_fee	full	short	Leaving early charge?
+cancel_fee	full	typo	How much is the early termiantion fee if I cancle?
+cancel_fee	full	verbose	I signed up a few months back, my circumstances have changed, and I'm having a look at other providers. How do you calculate what I'd pay to leave early?
+cancel_fee	full	complex	I'm six months from the end of my minimum term. How do you calculate the fee to leave now?
+pause	full	direct,canonical	What is the maximum length of a Holiday Pause?
+pause	full	paraphrase	For how long can I put my subscription on hold while keeping my number?
+pause	full	colloquial	How long can I put my mobile on ice?
+pause	full	short	Maximum Holiday Pause?
+pause	full	typo	How long can my Holidy Paus last?
+pause	full	verbose	I'm arranging travel and won't be using my UK phone. I had a chat with my family and want to keep the number. What's the longest I can suspend service?
+pause	full	negation,hard_negative	I'm not leaving Lumen permanently. What's the longest I can pause the contract and keep my number?
+pause_eligibility	full	complex,exact_identifier	I've been with Lumen for two months. Can I start a Holiday Pause now?
+fair_use	full	direct,canonical	What is the monthly fair use threshold on Unlimited data?
+fair_use	full	paraphrase	At what point could you slow down my unlimited connection?
+fair_use	full	colloquial	How much can I hammer the data before you put the brakes on?
+fair_use	full	short	Unlimited fair use cap?
+fair_use	full	typo	Does unlimted data have a far use limt?
+fair_use	full	verbose	I do a lot of work over my mobile connection and have been seeing slow video. Can you tell me the monthly data usage level at which Unlimited may be slowed?
+fair_use	full	hard_negative,negation	I mean my Unlimited allowance at home, not the cap when roaming. What's the fair use threshold?
+eu_roam	full	complex,hard_negative	Switzerland isn't in the EU. Is it covered by your European roaming allowance anyway?
+eu_roam	full	multilingual	¿Puedo usar mi tarifa del Reino Unido en España sin pagar un extra?
+eu_roam	full	asr	Does my plan cover you ee roaming when I'm in France?
+world_pass	full	exact_identifier,hard_negative	How much data comes with the World Day Pass?
+world_pass	full	hard_negative,negation	I need the roaming pass for a week outside Europe. What's the World Week Pass, not the day one?
+eu_and_world	full	multi_intent,complex	What is the EU data cap, and how much does a World Day Pass cost outside Europe?
+port_in	full	acronym,canonical	How do I give Lumen my PAC to bring my number across?
+port_in	full	asr	My old lot texted me a pack. How do I pass it to you to keep my mobile number?
+port_in	full	paraphrase	I've got the transfer code from the provider I'm leaving. Where do I enter it with you?
+port_out	full	negation,hard_negative	I'm going away from Lumen, not joining it. How do I keep my number?
+port_in	full	distractor,exact_identifier	The 121 mailbox works now, thanks. I also got a PAC by texting 65075. Where do I give that code to Lumen?
+lost_phone	full	negation,hard_negative	I'm not making an insurance claim right now. My phone was nicked and I need the SIM blocked.
+lost_phone	full	multilingual	Nimepoteza simu yangu. Naomba mniambie jinsi ya kuzuia SIM isipigiwe au kutumika.
+insurance_abroad	full	complex	My phone went missing overseas and I have Lumen Protect. Can I still suspend it from abroad?
+insurance_price	full	exact_identifier,short	Lumen Protect starting price?
+insurance_window	full	complex,exact_identifier	Is it too late to add Lumen Protect if I bought my phone two months ago?
+data_addon	full	exact_identifier,hard_negative	How long does the 5GB Boost last after I text BOOST to 150?
+data_addon	full	typo,hard_negative	My 5GB bost hasn't expired yet. When does the bundle run out?
+payg_topup	full	acronym,short	How do I top up PAYG?
+payg_topup	full	negation,hard_negative	I have a pay-as-you-go SIM, not a monthly contract. Where do I add credit?
+payg_bundle	full	exact_identifier,hard_negative	What comes with the £5 Bundle Lite on PAYG?
+plan_cheapest	full	exact_identifier,hard_negative	Is Lumen Lite the cheapest monthly contract you offer?
+switch_plan	full	complex,negation	I want a cheaper plan, not an upgrade. Can I move down before my minimum term ends?
+switch_plan	full	paraphrase,complex	If I go up a tier today, when does the price change kick in?
+family	full	complex	Can two people on the same family account be on different tiers?
+family	full	short	Third line discount?
+family_payg	unanswerable	complex,hard_negative,unanswerable	Does adding a standalone PAYG SIM earn the same multi-line discount as another contract?
+billing_help	full	short	Bill breakdown?
+billing_help	full	colloquial	My bill's all over the place. Where can I see what the extra bits are?
+bill_specific	partial	exact_identifier,partial	What caused the £9.28 adjustment on my actual bill yesterday, and where can I check itemised charges?
+data_remaining	partial	partial,complex	How much data is left on my line this minute, and where can I check it myself?
+signal_address	partial	partial,distractor	My neighbour says the mast's fine. Can you tell me the exact indoor signal at my flat?
+signal_fix	full	acronym,asr	The bars disappear indoors. Can I make calls over why fi instead?
+signal_fix	full	complex	What should I try if the service status page shows no outage but my phone has no signal?
+complaint	full	exact_identifier	I've received a deadlock letter. Who can review my complaint now?
+complaint	full	paraphrase	How do I formally tell you I'm unhappy with the service?
+complaint_hours	full	multi_intent	How do I raise an official complaint, and what are your Sunday phone hours?
+theft_and_switch	full	multi_intent,complex	Please tell me how to block the SIM on a stolen phone and whether I can downgrade my plan mid-contract.
+agent	full	colloquial,asr	Can you put me through to a real person? The bot keeps looping.
+wait	full	complex,short	Can I keep my place on hold and get a callback?
+hours_sunday	full	direct,short	When do your phone lines shut on a Sunday?
+hours_general	full	verbose	The automated menu answered earlier, but I need an actual person and can call back later. What hours are your phone lines open during the week?
+delivery	unanswerable	unanswerable,exact_identifier	Can you look up the tracking location of replacement order LM-83910 right now?
+esim	unanswerable	unanswerable,hard_negative	Does Lumen support transferring an eSIM straight from my old watch to my new watch?
+stores	unanswerable	unanswerable	Where is the closest Lumen shop to Bristol Temple Meads?
+voucher	unanswerable	unanswerable,exact_identifier	Can you tell me if voucher LUM-742 is still active?
+context	context	context,short	Can I still do it after that date?
+context	context	context,short	And does she need one too?
+ambiguous	ambiguous	ambiguous,short	Can I change my code?
+ambiguous	ambiguous	ambiguous,short	Can I switch it?
+partial_mixed	partial	multi_intent,partial	What are your Saturday phone hours, and can I collect a replacement SIM in the Manchester store today?
+move_abroad	unanswerable	unanswerable,hard_negative	Can I transfer my UK mobile contract to a new permanent billing address in Canada?

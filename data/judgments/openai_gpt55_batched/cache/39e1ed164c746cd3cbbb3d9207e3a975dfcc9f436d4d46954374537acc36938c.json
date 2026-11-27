@@ -1,0 +1,760 @@
+{
+  "batch": 16,
+  "request_hash": "39e1ed164c746cd3cbbb3d9207e3a975dfcc9f436d4d46954374537acc36938c",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q123",
+        "intent": "Find Saturday customer service phone hours and whether a replacement SIM can be collected from the Manchester store today.",
+        "documents": [
+          {
+            "document_id": "d000",
+            "grade": 2,
+            "reason": "Answers Saturday phone hours, but not Manchester store SIM collection or today’s stock/availability.",
+            "evidence": "Phone lines are open Monday to Friday from 8:00 AM to 9:00 PM, Saturdays from 9:00 AM to 6:00 PM",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 1,
+            "reason": "Mentions SIM replacement generally, but not store collection, Manchester, or same-day availability.",
+            "evidence": "we can still help with SIM replacement (£10) and number recovery",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Related to contacting an agent by phone, but gives no Saturday opening hours or SIM collection details.",
+            "evidence": "During the automated phone menu, you can say \"speak to an agent\" or press 0",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation does not address Saturday phone hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address support hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing information does not address support hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Signal troubleshooting does not address Saturday phone hours or store SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not address support hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint handling does not provide Saturday phone hours or SIM collection information.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address support hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair use policy is unrelated to phone support hours or replacement SIMs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming does not address Saturday phone hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not address support hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts do not address support hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not address support hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address support hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup does not address support hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming does not address support hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data boosters do not address support hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security does not address support hours or replacement SIM collection.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q032",
+        "intent": "Determine whether a customer can keep their phone number when leaving Lumen for another provider, and how to do it.",
+        "documents": [
+          {
+            "document_id": "d013",
+            "grade": 3,
+            "reason": "Directly explains porting a number away from Lumen and the PAC process.",
+            "evidence": "To port your number away from Lumen to another provider, the process is the same in reverse: text \"PAC\" to 65075",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 2,
+            "reason": "Confirms a PAC may be needed before cancelling to transfer the number, but refers out for the full porting process.",
+            "evidence": "you may want to request a PAC (Porting Authorisation Code) before cancelling, so your number can be transferred",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not explain keeping a number when leaving Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Monthly bill information does not address keeping a number when leaving.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal information does not address number transfer away from Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost-device and insurance cover does not address porting a number to another provider.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Temporary service suspension does not address keeping a number when switching providers.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint procedures do not explain number porting away from Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address porting out from Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use is unrelated to keeping a number when leaving.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming does not address number porting away from Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Speaking to an agent may be generally useful but does not answer whether or how to keep the number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Switching plans is unrelated to switching providers while keeping a number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans and discounts do not address number porting away.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not address keeping a number when leaving Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address number porting away.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to keeping a number when leaving.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not address number porting away.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not address keeping a number when leaving Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account PIN and password security do not explain number porting away.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q098",
+        "intent": "Find the discount applied to the third line on a multi-line or family plan.",
+        "documents": [
+          {
+            "document_id": "d017",
+            "grade": 3,
+            "reason": "Directly states the third-line discount amount.",
+            "evidence": "Lumen offers a 15% discount on the second line, 20% on the third",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Mentions multi-line discounts exist but gives no third-line percentage.",
+            "evidence": "For multi-line discounts and family plans, see our Multi-line and Family Plans guide.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation does not address third-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address family-plan line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing breakdown does not state multi-line discount rates.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal information is unrelated to third-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not answer the third-line discount.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance does not address multi-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not address family-plan discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint handling does not address third-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address multi-line contract discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use does not address line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming does not address multi-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent-contact instructions do not state third-line discount rates.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Switching plans does not address adding a third line discount.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not state family-plan discount amounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to third-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy is unrelated to third-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons are unrelated to third-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to third-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q082",
+        "intent": "Keep an existing number while moving away from Lumen to another provider, not porting into Lumen.",
+        "documents": [
+          {
+            "document_id": "d013",
+            "grade": 3,
+            "reason": "Directly covers porting a number away from Lumen and gives the PAC instruction.",
+            "evidence": "To port your number away from Lumen to another provider, the process is the same in reverse: text \"PAC\" to 65075",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 2,
+            "reason": "Advises requesting a PAC before cancelling so the number can be transferred, but lacks detailed port-out steps.",
+            "evidence": "request a PAC (Porting Authorisation Code) before cancelling, so your number can be transferred",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not explain keeping a number when leaving Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Monthly bill information does not address porting a number away.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Network coverage information does not address number porting away.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost or stolen phone support does not explain transferring a number to another provider.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause keeps a contract active temporarily, not porting a number away.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint procedures do not address keeping a number when switching providers.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG bundles and top-ups do not explain porting out from Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair use policy is unrelated to keeping a number when leaving.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming does not address porting a number away.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent-contact instructions do not answer how to keep a number when leaving.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Changing Lumen plans is not the same as leaving Lumen while keeping a number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans do not address porting a number away from Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not address keeping a number when leaving Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not explain number transfer to another provider.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to number porting away.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not address porting a number away.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not address keeping a number when leaving Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security does not explain porting a number away.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q124",
+        "intent": "Determine whether a UK Lumen mobile contract can be transferred to a permanent billing address in Canada.",
+        "documents": [
+          {
+            "document_id": "d008",
+            "grade": 1,
+            "reason": "Related to using Lumen outside the UK/Europe, but does not address billing address changes or permanent contract transfer to Canada.",
+            "evidence": "Using your Lumen service outside the UK and Europe is possible in over 200 destinations",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Mentions outside-EU roaming charges, but not whether a Canadian permanent billing address is allowed.",
+            "evidence": "Outside the EU, roaming is charged per usage unless you've added an international roaming bundle.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 1,
+            "reason": "Related to going abroad, but only covers temporary service pause, not a permanent billing address in Canada.",
+            "evidence": "If you're going abroad for an extended period",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 1,
+            "reason": "Related to contract options if leaving or moving, but does not address transferring the contract billing address to Canada.",
+            "evidence": "You can cancel your Lumen contract at any time, but fees may apply",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 1,
+            "reason": "Refers to roaming and longer-term travel resources, but does not answer permanent Canadian billing address transfer.",
+            "evidence": "For roaming outside Europe, see our International Roaming Outside the EU guide. For longer-term travel, see our Holiday Pause policy.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not address billing address eligibility or contract transfer to Canada.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address transferring a contract to a Canadian billing address.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Bill composition does not address changing to a permanent overseas billing address.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal information does not address billing address or contract transfer.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance and SIM suspension do not address billing address changes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint handling does not answer whether a Canadian billing address is permitted.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address a UK contract billing address in Canada.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use does not address billing address or contract transfer.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Speaking to an agent does not provide policy on Canadian billing addresses.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Switching between plans is different from transferring a contract to an overseas billing address.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Multi-line plans do not address overseas billing address eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan tiers and prices do not address contract transfer to Canada.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup does not address billing address changes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not address transferring a contract or billing address to Canada.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account PIN and password security do not state billing address rules.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 1,
+  "cost_estimate_usd": 0.175385,
+  "seconds": 42.39616016601212,
+  "usage": [
+    {
+      "input_tokens": 5995,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4847,
+      "output_tokens_details": {
+        "reasoning_tokens": 1034
+      },
+      "total_tokens": 10842
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+reranker pass 1: 25/125
+reranker pass 1: 50/125
+reranker pass 1: 75/125
+reranker pass 1: 100/125
+reranker pass 1: 125/125
+reranker pass 1
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/behrad/Documents/Codex/2026-11-26/referenced-chatgpt-conversation-this-is-an/outputs/retrieval-evaluation-rebuild/evaluation/reranker_benchmark.py", line 172, in <module>
+    if __name__ == "__main__":
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/behrad/Documents/Codex/2026-11-26/referenced-chatgpt-conversation-this-is-an/outputs/retrieval-evaluation-rebuild/evaluation/reranker_benchmark.py", line 140, in run
+    write(
+    ^^^^^^^
+  File "/Users/behrad/Documents/Codex/2026-11-26/referenced-chatgpt-conversation-this-is-an/outputs/retrieval-evaluation-rebuild/evaluation/io.py", line 28, in write
+    json.dump(value, f, ensure_ascii=False, allow_nan=False, indent=2)
+  File "/opt/anaconda3/envs/llms/lib/python3.11/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/opt/anaconda3/envs/llms/lib/python3.11/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/anaconda3/envs/llms/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/anaconda3/envs/llms/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/anaconda3/envs/llms/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/anaconda3/envs/llms/lib/python3.11/json/encoder.py", line 317, in _iterencode_list
+    yield buf + _floatstr(value)
+                ^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/llms/lib/python3.11/json/encoder.py", line 240, in floatstr
+    raise ValueError(
+ValueError: Out of range float values are not JSON compliant: nan

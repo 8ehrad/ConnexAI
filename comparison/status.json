@@ -1,0 +1,27 @@
+{
+  "status": "complete_for_authorized_subset",
+  "reason": "User chose analysis of cached labels with no further API spending",
+  "model": "gpt-5.5-2026-04-23",
+  "annotated_queries": 110,
+  "planned_queries": 125,
+  "validated_pairs": 2200,
+  "held_out_queries": 76,
+  "unannotated_queries": [
+    "q009",
+    "q014",
+    "q023",
+    "q026",
+    "q033",
+    "q038",
+    "q040",
+    "q051",
+    "q057",
+    "q086",
+    "q092",
+    "q094",
+    "q108",
+    "q111",
+    "q121"
+  ],
+  "comparison": "comparison/jev_vs_gpt55_110_queries/REPORT.md"
+}

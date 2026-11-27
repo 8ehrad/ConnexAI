@@ -1,0 +1,776 @@
+{
+  "batch": 1,
+  "request_hash": "40769a61a3d6914b239027acf956b6ca8f1c182f478ca06c2f9ea60f01c1c39f",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q085",
+        "intent": "Customer has lost their phone and wants to know how to block/suspend the SIM so it cannot be used.",
+        "documents": [
+          {
+            "document_id": "d010",
+            "grade": 3,
+            "reason": "Directly says to contact Lumen immediately and that the SIM will be suspended after a lost/stolen phone report.",
+            "evidence": "If your phone is lost or stolen, contact us immediately on our 24-hour emergency line. We will suspend your SIM",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 2,
+            "reason": "Gives the urgent 24/7 route for lost or stolen handset issues, but does not itself state SIM suspension.",
+            "evidence": "For urgent issues that occur outside opening hours — such as a lost or stolen handset — please use the emergency line",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 2,
+            "reason": "Explains SIM suspension for lost/stolen phones abroad; useful only if the loss happened abroad.",
+            "evidence": "If your phone is lost or stolen abroad, contact our 24-hour emergency line immediately to suspend the SIM.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Explains how to reach a human agent, which could help, but gives no lost-phone or SIM-blocking procedure.",
+            "evidence": "you can say \"speak to an agent\" or press 0 at any point to request a human representative",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers cancelling contracts and fees, not blocking a SIM for a lost phone.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not suspending a SIM after loss.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Covers bill contents and disputed charges, not lost-phone SIM blocking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers coverage and signal troubleshooting, not lost devices or SIM suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers voluntary temporary service pause, not emergency SIM blocking for a lost phone.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not how to suspend a SIM.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups and bundles, not lost-phone action.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not lost devices or SIM blocking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers changing plans, not suspending a lost SIM.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plans, not lost-phone SIM blocking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plans and allowances, not lost-phone procedures.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Explains plan inclusions, not SIM suspension after loss.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not blocking a SIM.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not lost-phone SIM blocking.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data boosters, not SIM suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account PINs and passwords, not suspending a SIM for a lost phone.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q073",
+        "intent": "Customer asks whether Switzerland is included in Lumen’s European/EU roaming allowance despite not being in the EU.",
+        "documents": [
+          {
+            "document_id": "d007",
+            "grade": 3,
+            "reason": "Directly states the European roaming allowance includes Switzerland.",
+            "evidence": "47 European destinations, including all EU member states plus Iceland, Norway, Liechtenstein, and Switzerland",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Mentions EU roaming is included on most plans but does not say whether Switzerland is included.",
+            "evidence": "EU roaming is included on most plans up to a fair-use limit",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Mentions EU roaming on plan tiers but gives no country list or Switzerland answer.",
+            "evidence": "EU roaming is included up to plan allowances.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers cancellation fees, not roaming country coverage.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not European roaming allowances.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Covers bill structure, not roaming destinations.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers UK coverage and signal issues, not roaming in Switzerland.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Covers support hours, not roaming coverage.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers phone insurance and lost/stolen devices, not roaming allowances.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers holiday service pause, not Switzerland roaming inclusion.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not roaming policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG bundles, not European roaming destinations.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not EU/European roaming countries.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers roaming outside Europe; it does not answer whether Switzerland is in the European allowance.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Covers speaking to an agent, not roaming country coverage.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers switching plans, not roaming destinations.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plans, not Switzerland roaming.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail, not roaming country coverage.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data boosters, not EU roaming destination lists.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not roaming policy.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q028",
+        "intent": "Customer wants the steps to take if their phone is stolen.",
+        "documents": [
+          {
+            "document_id": "d010",
+            "grade": 3,
+            "reason": "Directly gives the stolen-phone procedure: emergency contact, SIM suspension, insurance claim and replacements.",
+            "evidence": "If your phone is lost or stolen, contact us immediately on our 24-hour emergency line. We will suspend your SIM",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 2,
+            "reason": "Identifies the emergency line for a lost or stolen handset, but lacks the full stolen-phone procedure.",
+            "evidence": "For urgent issues that occur outside opening hours — such as a lost or stolen handset — please use the emergency line",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 2,
+            "reason": "Gives the action if the phone is stolen abroad, but only covers that condition.",
+            "evidence": "If your phone is lost or stolen abroad, contact our 24-hour emergency line immediately to suspend the SIM.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Can help reach a human agent, but does not specify stolen-phone steps.",
+            "evidence": "press 0 at any point to request a human representative",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 1,
+            "reason": "Relevant only if account access is suspected; it does not address a stolen handset procedure.",
+            "evidence": "If you suspect your account has been accessed without your permission, contact customer service immediately.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers contract cancellation, not stolen-phone actions.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not what to do after theft.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Covers billing, not stolen devices.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers coverage issues, not phone theft.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers holiday service pause, not stolen-phone response.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not immediate stolen-phone procedures.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups and bundles, not stolen devices.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers data fair use, not phone theft.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers plan switching, not stolen-phone steps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers multi-line plans, not stolen devices.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plans, not theft response.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Covers plan inclusions, not stolen-handset procedures.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not phone theft.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not stolen-phone actions.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data add-ons, not stolen devices.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q113",
+        "intent": "Customer asks what time Lumen phone lines close on Sundays.",
+        "documents": [
+          {
+            "document_id": "d000",
+            "grade": 3,
+            "reason": "Directly gives Sunday phone-line opening hours, implying they close at 4:00 PM.",
+            "evidence": "Sundays from 10:00 AM to 4:00 PM",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "About speaking to agents by phone, but does not provide Sunday closing time.",
+            "evidence": "During the automated phone menu, you can say \"speak to an agent\"",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers cancellation processes, not phone-line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not support opening hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Covers billing, not customer service phone hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers coverage and signal issues, not Sunday phone-line closure.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Mentions an emergency line but not normal Sunday phone-line closing time.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers temporary service suspension, not support hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints channels, not Sunday phone-line closing time.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups, not phone support hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not service line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers international roaming, not Sunday phone-line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers plan switching, not support opening times.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plans, not phone-line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plans, not customer service hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Covers plan inclusions, not Sunday phone-line closure.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not phone support hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not support line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data boosters, not phone-line hours.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not customer service opening hours.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q052",
+        "intent": "Customer asks how charges are calculated if they leave/cancel before the contract minimum term ends.",
+        "documents": [
+          {
+            "document_id": "d002",
+            "grade": 3,
+            "reason": "Directly explains early termination fees and how they are calculated when cancelling before the minimum term ends.",
+            "evidence": "calculated as the remaining monthly line rental for the rest of your contract, minus a small discount",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 1,
+            "reason": "Mentions early termination fees are provided when requesting a PAC, but does not explain Lumen’s calculation.",
+            "evidence": "send you the PAC within one minute, along with details of any early termination fees",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 1,
+            "reason": "Discusses minimum contract terms, but not leaving the contract or calculating what is owed.",
+            "evidence": "Downgrades to a less expensive plan are also possible, but only at the end of your minimum contract term",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Explains monthly bill components and pro-rata changes, not early cancellation fee calculation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers signal issues, not contract exit charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Covers customer service hours, not early termination costs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers phone insurance and stolen devices, not contract cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers temporary holiday pause, not leaving before a deal ends.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not early termination fee calculation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG with no minimum term, not contract early exit fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not cancellation charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers roaming outside the EU, not leaving a contract early.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Explains how to reach an agent, not how early-leaving charges are calculated.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers multi-line discounts and billing, not early contract termination.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plan prices and terms, but not fees for leaving before the term ends.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Covers plan allowances and included services, not cancellation fee calculations.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail, not contract exit fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not early termination charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data add-ons, not cancelling before minimum term.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not contract charges for leaving early.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 2,
+  "cost_estimate_usd": 0.350095,
+  "seconds": 91.66509183391463,
+  "usage": [
+    {
+      "input_tokens": 6009,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 5388,
+      "output_tokens_details": {
+        "reasoning_tokens": 1649
+      },
+      "total_tokens": 11397
+    },
+    {
+      "input_tokens": 6026,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4276,
+      "output_tokens_details": {
+        "reasoning_tokens": 516
+      },
+      "total_tokens": 10302
+    }
+  ]
+}

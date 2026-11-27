@@ -1,0 +1,86 @@
+{
+  "Qwen/Qwen3-Embedding-4B": {
+    "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
+    "download_validation": "LFS SHA-256 and byte size checked before completed download rename",
+    "files": [
+      {
+        "name": "model-00001-of-00002.safetensors",
+        "bytes": 4965826464,
+        "expected_sha256": "e70bfe3c970523fb7ef4eddffed2254ce3f1e7150c3de2af4342de129dd756f8"
+      },
+      {
+        "name": "model-00002-of-00002.safetensors",
+        "bytes": 3077765624,
+        "expected_sha256": "ed1b87c8e9eb7e535a1a155e4fd00d9f4dba80e58a6db48a4c9f82cede7079c1"
+      }
+    ]
+  },
+  "jinaai/jina-embeddings-v5-text-small": {
+    "revision": "dd76d535f5447ca3897a9c893fb1e612ead98192",
+    "download_validation": "LFS SHA-256 and byte size checked before completed download rename",
+    "files": [
+      {
+        "name": "adapters/classification/adapter_model.safetensors",
+        "bytes": 40420208,
+        "expected_sha256": "4ff3d2222b6f48354bdcf51b4dee4540c0da948d06240c7e042308f79e46c2e7"
+      },
+      {
+        "name": "adapters/clustering/adapter_model.safetensors",
+        "bytes": 40420208,
+        "expected_sha256": "276e311513d8bdf3a2a099bf6b365b28d5c8e0b64cc4ac55b526f1ae76cc2b4a"
+      },
+      {
+        "name": "adapters/retrieval/adapter_model.safetensors",
+        "bytes": 40420176,
+        "expected_sha256": "2bc6ab71895eb04664e4d995ee29e1620603f3a3fc4dfc573bc2383dfc85bb94"
+      },
+      {
+        "name": "adapters/text-matching/adapter_model.safetensors",
+        "bytes": 40420208,
+        "expected_sha256": "c3a3051591b1c769eb9b0f87fc762b599aedf11094b5b3d7488e8007cc5cfa4d"
+      },
+      {
+        "name": "configuration_jina_embeddings_v5.py",
+        "bytes": 120,
+        "expected_sha256": null
+      },
+      {
+        "name": "custom_st.py",
+        "bytes": 4263,
+        "expected_sha256": null
+      },
+      {
+        "name": "model.safetensors",
+        "bytes": 1192133208,
+        "expected_sha256": "045fa75ff963a528cda2589fb1ca0a9ad848b53511780ed4f08f6fe10f6167c3"
+      },
+      {
+        "name": "modeling_jina_embeddings_v5.py",
+        "bytes": 4132,
+        "expected_sha256": null
+      }
+    ]
+  },
+  "Qwen/Qwen3-Reranker-0.6B": {
+    "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+    "download_validation": "LFS SHA-256 and byte size checked before completed download rename",
+    "files": [
+      {
+        "name": "model.safetensors",
+        "bytes": 1191588280,
+        "expected_sha256": "27cd75a405b9c1b46b59abfd88aaa209e6fed2a1972cde9b70e7659537c5e65b"
+      }
+    ]
+  },
+  "Qwen/Qwen3-Embedding-8B-GGUF": {
+    "revision": "69d0e58a13e463cd99a9b83e3f5fee7c10265fab",
+    "download_validation": "LFS SHA-256 and byte size checked before completed download rename",
+    "files": [
+      {
+        "name": "Qwen3-Embedding-8B-Q4_K_M.gguf",
+        "bytes": 4676804928,
+        "expected_sha256": "3fcd3febec8b3fd64435204db75bf0dd73b91e8d0661e0331acfe7e7c3120b85"
+      }
+    ]
+  }
+}

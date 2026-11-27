@@ -1,0 +1,4 @@
+query_id,document_id,human_grade,original_frozen_grade,gpt55_grade
+q010,d001,3,3,3
+q039,d017,0,0,0
+q018,d010,3,3,2

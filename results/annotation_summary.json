@@ -1,0 +1,16 @@
+{
+  "pairs": 2500,
+  "tokens": 1845140,
+  "cost_estimate_usd": 0.0774958799999999,
+  "estimated_cost_per_1000": 0.03099835199999996,
+  "elapsed_seconds": 112.90875333291478,
+  "judgments_per_second": 22.141773123901885,
+  "pair_p95_ms": 287.2121704684105,
+  "grades": {
+    "3": 89,
+    "1": 451,
+    "0": 1816,
+    "2": 144
+  },
+  "needs_review": 1252
+}

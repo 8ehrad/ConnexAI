@@ -1,0 +1,776 @@
+{
+  "batch": 11,
+  "request_hash": "9e55ad069fc1527510647eee44805905615a0075f3d60f9827b6d2005e80c6ab",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q055",
+        "intent": "Customer asks how the early termination fee is calculated if they cancel their Lumen contract.",
+        "documents": [
+          {
+            "document_id": "d002",
+            "grade": 3,
+            "reason": "Directly explains that an early termination fee applies and how it is calculated.",
+            "evidence": "This is calculated as the remaining monthly line rental for the rest of your contract, minus a small discount applied at cancellation.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 1,
+            "reason": "Mentions early termination fee details in the context of requesting a PAC from a current provider, but not Lumen cancellation calculation.",
+            "evidence": "Your current provider will send you the PAC within one minute, along with details of any early termination fees and any remaining balance owed.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 1,
+            "reason": "Related to minimum contract terms, but does not address cancellation fees.",
+            "evidence": "Downgrades to a less expensive plan are also possible, but only at the end of your minimum contract term unless your plan specifically allows mid-contract downgrades.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Gives possible contract lengths and prices, but not early termination fees.",
+            "evidence": "Lumen offers four core plan tiers, each available on 12-month, 18-month, and 24-month contracts.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Explains monthly bill sections, not cancellation or early termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers coverage and signal issues, not cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Provides customer service hours, not early termination fee rules.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers phone insurance and lost devices, not contract cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers temporary service suspension, not cancelling or early termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints handling, not cancellation fee calculation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG bundles and top-ups, not contract cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not cancellation charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers roaming outside Europe, not cancelling a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Explains how to speak to an agent, not the fee amount or calculation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers multi-line discounts, not early termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Explains plan inclusions, not cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not contract cancellation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not early termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data boosters, not cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not contract cancellation charges.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q089",
+        "intent": "Customer asks how long a 5GB Boost lasts after buying it by texting BOOST to 150.",
+        "documents": [
+          {
+            "document_id": "d016",
+            "grade": 3,
+            "reason": "Directly states the 5GB Boost duration and the BOOST text purchase method.",
+            "evidence": "5GB Boost at £8, valid until the end of your current billing cycle",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Mentions data boosters generally, but not the 5GB Boost duration.",
+            "evidence": "You can also purchase data boosters for additional high-speed data within the same billing cycle.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 1,
+            "reason": "Mentions data boosters only as bill items, not how long they last.",
+            "evidence": "If you've paid for any add-ons, such as international call bundles or data boosters, these will be itemised in their own section.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 1,
+            "reason": "Mentions add-ons or boosters as an alternative, but gives no duration.",
+            "evidence": "you may also want to consider add-ons or boosters as a more flexible alternative.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 1,
+            "reason": "Mentions a 5GB PAYG bundle duration, but not the 5GB Boost bought by texting BOOST.",
+            "evidence": "Bundle Standard at £10 for 500 minutes, unlimited texts, and 5GB of data, valid for 30 days",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers contract cancellation, not data boosts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not data boost duration.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers coverage and signal troubleshooting, not data add-ons.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Provides support hours, not booster validity.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers phone insurance and lost devices, not data boosts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers temporary service suspension, not data boost expiry.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not data booster validity.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited plan fair use, not paid 5GB Boost validity.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers international roaming passes, not domestic data boosts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Explains how to reach an agent, not boost duration.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plans, not data boosters.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plan tiers, not 5GB Boost expiry.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail, not data add-ons.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not 5GB Boost duration.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not data boosts.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q120",
+        "intent": "Ambiguous follow-up asking whether a female third party also needs an unspecified item or action; no history identifies what 'one' refers to.",
+        "documents": [
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; this article does not identify what she might need.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; this article cannot establish whether she needs the unspecified item.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; billing information does not resolve what 'one' means.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; signal guidance does not identify the requested item or action.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; support hours do not answer whether she needs something unspecified.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; insurance information does not resolve the referent of 'one'.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; holiday pause information does not identify what she needs.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; complaints guidance does not answer the unspecified need.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; PAYG bundle information does not establish what 'one' refers to.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; fair use policy does not identify the unspecified item.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; roaming information does not answer whether she needs one.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; agent contact guidance does not establish the missing context.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; plan-switching rules do not identify what she might need.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; family plan information cannot answer without knowing what 'one' is.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; plan listings do not resolve the unspecified need.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; plan inclusions do not identify what she needs.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; voicemail setup does not resolve the pronoun or object.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; EU roaming policy does not identify the missing item.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; data boost information does not establish whether she needs one.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Ambiguous follow-up; account security information does not resolve what 'one' refers to.",
+            "evidence": "",
+            "uncertain": true
+          }
+        ]
+      },
+      {
+        "query_id": "q080",
+        "intent": "Customer has received a PAC from their old provider and asks how to give it to Lumen to keep their mobile number.",
+        "documents": [
+          {
+            "document_id": "d013",
+            "grade": 3,
+            "reason": "Directly explains that the customer should provide the PAC to Lumen during setup or by calling.",
+            "evidence": "Once you have your PAC, contact Lumen and provide it during your new account setup or by calling customer service.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 1,
+            "reason": "Mentions PACs for transferring a number, but in the reverse switching-away context and not how to give it to Lumen.",
+            "evidence": "you may want to request a PAC (Porting Authorisation Code) before cancelling, so your number can be transferred.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Gives a way to reach a human agent, but does not mention PACs or number porting.",
+            "evidence": "During the automated phone menu, you can say \"speak to an agent\" or press 0 at any point to request a human representative.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Provides a Lumen contact channel, but not the PAC submission process.",
+            "evidence": "Live chat support is available through the Lumen app from 8:00 AM to 10:00 PM every day.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Covers bill breakdowns, not keeping a number or submitting a PAC.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers network coverage and signal issues, not number porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers lost or stolen devices, not porting a number to Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers holiday pause, not PAC submission.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not transferring a mobile number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups and bundles, not PACs or number porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not keeping a mobile number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers roaming outside Europe, not number transfer.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers switching between Lumen plans, not switching providers with a PAC.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers adding family lines, not porting an existing number to Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists Lumen plans, not PAC submission or number transfer.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Explains plan inclusions, not keeping a mobile number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not number porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not PACs or porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data boosters, not transferring a phone number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account PINs and passwords, not PAC submission.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q090",
+        "intent": "Customer asks when their 5GB Boost expires or runs out.",
+        "documents": [
+          {
+            "document_id": "d016",
+            "grade": 3,
+            "reason": "Directly states the validity period for the 5GB Boost.",
+            "evidence": "5GB Boost at £8, valid until the end of your current billing cycle",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 1,
+            "reason": "Mentions a 5GB PAYG bundle duration, but the query appears to be about a 5GB Boost.",
+            "evidence": "Bundle Standard at £10 for 500 minutes, unlimited texts, and 5GB of data, valid for 30 days",
+            "uncertain": true
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Mentions data boosters generally, but not when a 5GB Boost expires.",
+            "evidence": "You can also purchase data boosters for additional high-speed data within the same billing cycle.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 1,
+            "reason": "Mentions data boosters on bills, but not their expiry.",
+            "evidence": "If you've paid for any add-ons, such as international call bundles or data boosters, these will be itemised in their own section.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 1,
+            "reason": "Mentions boosters as an option, but not boost duration or expiry.",
+            "evidence": "you may also want to consider add-ons or boosters as a more flexible alternative.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers contract cancellation, not data boost expiry.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not data boosts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers signal issues, not data add-on expiry.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Provides support hours, not boost validity.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers phone insurance and lost devices, not boosters.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers service suspension, not data bundle or boost expiry.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not data boost expiration.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not a 5GB Boost.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers roaming passes, not 5GB Boost expiry.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Explains contacting an agent, not when a boost runs out.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plans, not data boosts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plan allowances, not data boost expiry.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail, not data boosts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not domestic 5GB Boost expiry.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not data add-ons.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 2,
+  "cost_estimate_usd": 0.430975,
+  "seconds": 113.94372862495948,
+  "usage": [
+    {
+      "input_tokens": 6002,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 6366,
+      "output_tokens_details": {
+        "reasoning_tokens": 2700
+      },
+      "total_tokens": 12368
+    },
+    {
+      "input_tokens": 6015,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 5997,
+      "output_tokens_details": {
+        "reasoning_tokens": 2070
+      },
+      "total_tokens": 12012
+    }
+  ]
+}

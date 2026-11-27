@@ -1,0 +1,16 @@
+query_id,document_id,sample,grade,reviewer
+q000,d000,prespecified,,
+q013,d019,prespecified,,
+q009,d005,prespecified,,
+q019,d001,prespecified,,
+q026,d007,prespecified,,
+q033,d016,prespecified,,
+q040,d015,prespecified,,
+q030,d002,prespecified,,
+q004,d003,prespecified,,
+q007,d003,prespecified,,
+q036,d003,prespecified,,
+q038,d017,prespecified,,
+q010,d001,previous_blinded_review,3,Project owner (previous blinded review)
+q039,d017,previous_blinded_review,0,Project owner (previous blinded review)
+q018,d010,previous_blinded_review,3,Project owner (previous blinded review)

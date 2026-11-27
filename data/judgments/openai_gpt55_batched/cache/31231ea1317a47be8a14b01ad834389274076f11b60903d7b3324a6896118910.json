@@ -1,0 +1,760 @@
+{
+  "batch": 2,
+  "request_hash": "31231ea1317a47be8a14b01ad834389274076f11b60903d7b3324a6896118910",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q003",
+        "intent": "Customer wants to cancel their contract and know whether/how an early termination fee applies.",
+        "documents": [
+          {
+            "document_id": "d002",
+            "grade": 3,
+            "reason": "Directly explains cancellation routes, notice, and early termination fee calculation.",
+            "evidence": "If you cancel before the end of your minimum term, an early termination fee will apply.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 2,
+            "reason": "Helps if the cancellation is part of switching/porting, including how to receive fee details, but does not cover ordinary cancellation or fee calculation.",
+            "evidence": "Your current provider will send you the PAC within one minute, along with details of any early termination fees",
+            "uncertain": true
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Gives a way to reach an agent for account-specific cancellation help, but gives no cancellation or fee policy.",
+            "evidence": "you can say \"speak to an agent\" or press 0 at any point",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not explain cancellation or early termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing breakdown does not address cancelling a contract or termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions are unrelated to cancellation and early termination charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use is unrelated to contract cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to cancelling a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not address cancellation or early termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming charges do not address cancelling a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Temporary suspension is different from cancelling and does not cover termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost/stolen device insurance is unrelated to cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not explain cancellation or early termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Changing plans is not the same as cancelling the contract and gives no termination fee details.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage troubleshooting is unrelated to cancellation or contract fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address contract cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data boosters are unrelated to cancellation or early termination charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts do not address cancelling a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints process does not answer how to cancel or whether a termination fee applies.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security information is unrelated to contract cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q011",
+        "intent": "Ambiguous acknowledgement with no actionable support request.",
+        "documents": [
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "The utterance contains no specific request that customer service hours could answer.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "The utterance contains no specific request to speak with an agent.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "The utterance contains no cancellation request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "The utterance contains no billing question.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "The utterance contains no question about plan inclusions.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "The utterance contains no question about unlimited data or fair use.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "The utterance contains no voicemail request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "The utterance contains no EU roaming request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "The utterance contains no international roaming request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "The utterance contains no request to suspend service.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "The utterance contains no lost/stolen phone or insurance issue.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "The utterance contains no plan comparison request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "The utterance contains no plan-switching request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "The utterance contains no number porting request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "The utterance contains no coverage or signal issue.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "The utterance contains no PAYG top-up or bundle request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "The utterance contains no data add-on request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "The utterance contains no family plan request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "The utterance contains no complaint request.",
+            "evidence": "",
+            "uncertain": true
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "The utterance contains no account security request.",
+            "evidence": "",
+            "uncertain": true
+          }
+        ]
+      },
+      {
+        "query_id": "q010",
+        "intent": "Customer is frustrated by a long hold time and likely needs an alternative way to reach support or avoid waiting.",
+        "documents": [
+          {
+            "document_id": "d001",
+            "grade": 3,
+            "reason": "Directly addresses hold queues, callback options, and better times to call.",
+            "evidence": "If you'd rather not wait on hold, you can request a callback.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 2,
+            "reason": "Provides alternative contact channels and hours, but not specific hold-time/callback advice.",
+            "evidence": "Live chat support is available through the Lumen app from 8:00 AM to 10:00 PM every day.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 1,
+            "reason": "Related if the customer wants to complain about waiting, but it does not solve being on hold now.",
+            "evidence": "If you're unhappy with any aspect of your service, please raise a complaint",
+            "uncertain": true
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation policy does not address long hold times or alternative support access.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Bill explanation is unrelated to being on hold.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address support wait times.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair use policy is unrelated to hold times.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to customer service hold time.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy is unrelated to support queues.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming is unrelated to being on hold.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not address contacting support or wait times.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost/stolen phone process is unrelated unless the hold concerns that issue, which is not stated.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview is unrelated to customer service hold times.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not address hold queues.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address being on hold.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage troubleshooting is unrelated to waiting on hold.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups are unrelated to support hold time.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons are unrelated to being on hold.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plans are unrelated to contact centre wait times.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security does not address hold times or callbacks.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q063",
+        "intent": "Customer will be travelling, not using their UK phone, wants to keep their number, and asks the maximum service suspension period.",
+        "documents": [
+          {
+            "document_id": "d009",
+            "grade": 3,
+            "reason": "Directly explains Holiday Pause, keeping the number, and the maximum suspension duration.",
+            "evidence": "Holiday Pause can be activated for a minimum of one month and a maximum of three months in any 12-month period.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 1,
+            "reason": "Mentions longer-term travel points to Holiday Pause but does not state the suspension limit.",
+            "evidence": "For longer-term travel, see our Holiday Pause policy.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 1,
+            "reason": "Related to travel abroad, but discusses roaming rather than suspending service or keeping the number.",
+            "evidence": "Using your Lumen service outside the UK and Europe is possible in over 200 destinations",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation would end service rather than temporarily suspend it while keeping the number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support hours do not state suspension options or maximum duration.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Agent contact instructions do not answer the suspension duration.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing breakdown does not cover temporary service suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address suspending service while travelling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use is unrelated to suspending service.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to keeping a number during suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost/stolen device suspension is a different issue and gives no holiday suspension duration.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan tiers do not explain temporary suspension limits.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Switching plans is different from suspending service for travel.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting concerns moving a number to another provider, not retaining it during suspension.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal issues do not answer holiday suspension duration.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG inactivity is not the requested contract suspension policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not cover suspending service.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan information is unrelated to travel suspension duration.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint handling does not address suspending service.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to temporary suspension while travelling.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q053",
+        "intent": "Customer asks what it will cost if they end/cancel their contract early.",
+        "documents": [
+          {
+            "document_id": "d002",
+            "grade": 3,
+            "reason": "Directly explains that early cancellation incurs a fee and how it is calculated.",
+            "evidence": "This is calculated as the remaining monthly line rental for the rest of your contract, minus a small discount applied at cancellation.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 2,
+            "reason": "Provides an important way to obtain early termination fee details when switching, but not the calculation or general cancellation policy.",
+            "evidence": "Your current provider will send you the PAC within one minute, along with details of any early termination fees",
+            "uncertain": true
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Contacting an agent may be possible but the article gives no evidence about early termination cost.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not explain early contract exit costs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Monthly bill charges do not explain early termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address the cost of ending a contract early.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Fair use policy is unrelated to contract exit fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to early contract cancellation costs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy does not discuss early termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming charges are unrelated to ending a contract early.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause is a temporary suspension option, not early contract termination cost.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance does not answer contract termination fee costs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan prices and allowances do not explain early exit penalties.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching conditions do not explain the cost of cancelling early.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage troubleshooting is unrelated to early termination cost.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG has no minimum term and does not answer contract early exit charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data boosters are unrelated to early contract termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts do not address ending a contract early.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint process does not state early termination cost policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to early contract exit costs.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 1,
+  "cost_estimate_usd": 0.16786,
+  "seconds": 44.02642866701353,
+  "usage": [
+    {
+      "input_tokens": 6002,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4595,
+      "output_tokens_details": {
+        "reasoning_tokens": 1034
+      },
+      "total_tokens": 10597
+    }
+  ]
+}

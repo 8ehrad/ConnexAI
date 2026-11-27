@@ -1,0 +1,6 @@
+{
+  "applied_after_annotation": true,
+  "affects_saved_labels": false,
+  "rule": "A balanced outer quote delimiter can be removed only if its inner text is a literal article span. Raw provider responses remain preserved.",
+  "no_additional_requests": true
+}

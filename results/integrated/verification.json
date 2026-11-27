@@ -1,0 +1,41 @@
+{
+  "unit_tests": {
+    "passed": 30,
+    "failed": 0
+  },
+  "protected_original_files": {
+    "checked": 36,
+    "changed": 0
+  },
+  "analysis_notebook": {
+    "cells": 30,
+    "executed_code_cells": 14,
+    "errors": 0
+  },
+  "presentation": {
+    "slides": 3,
+    "package_integrity": "pass",
+    "layout_findings": 0,
+    "layout_warnings": 0,
+    "first_party_import_passed": true,
+    "native_powerpoint_inspection": false,
+    "sha256": "b3fcc14b91e22ad5e0ac19b0c98be7d455c2fe5bf3c03cbe454b0c51bdac3069",
+    "native_tables": 0,
+    "sectioning": [
+      "Evaluation data",
+      "Quality scores versus measured latency",
+      "Model choice and limitations"
+    ],
+    "judge": "Jev only",
+    "test_queries": 89,
+    "ndcg_queries": 87,
+    "recall_queries": 80,
+    "native_charts": 1
+  },
+  "paid_judge_calls_in_extension": 0,
+  "frozen_annotation_sets": [
+    "Jev + existing human overrides",
+    "Independent GPT-5.5 110-query subset"
+  ],
+  "presentation_restructure_preserved_data_files": 2660
+}

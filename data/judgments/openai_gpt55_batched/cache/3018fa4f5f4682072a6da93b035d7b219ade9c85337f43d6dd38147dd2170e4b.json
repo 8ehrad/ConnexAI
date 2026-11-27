@@ -1,0 +1,776 @@
+{
+  "batch": 13,
+  "request_hash": "3018fa4f5f4682072a6da93b035d7b219ade9c85337f43d6dd38147dd2170e4b",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q004",
+        "intent": "The customer greets in Swahili and asks for help with their bill.",
+        "documents": [
+          {
+            "document_id": "d003",
+            "grade": 3,
+            "reason": "Directly explains bill sections and how to get help with unrecognised charges.",
+            "evidence": "You can view detailed itemised billing through the Lumen app or website.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 2,
+            "reason": "Useful if the bill help involves a billing complaint or dispute, but not general bill explanation.",
+            "evidence": "For complaints relating to billing, please continue to pay any undisputed amounts on your bill while the complaint is being investigated, to avoid service interruption.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 2,
+            "reason": "Gives a way to reach a human for account-specific billing help, but does not explain bills.",
+            "evidence": "For account-specific issues, please have your account number, registered phone number, and security PIN ready before connecting with an agent.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 2,
+            "reason": "Provides customer service availability and channels for getting help, but not bill-specific guidance.",
+            "evidence": "Our customer service team is available to help you seven days a week.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Related because it explains plan inclusions and separately charged items, but it is not a bill support article.",
+            "evidence": "International calls, premium-rate numbers (such as those starting 09), and directory enquiries are charged separately unless you've added an international bundle.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Related to possible billed add-ons, but only covers data boosters rather than bill help generally.",
+            "evidence": "Data add-ons come in three sizes: 1GB Boost at £3, valid for 24 hours; 5GB Boost at £8, valid until the end of your current billing cycle; and Unlimited Day Boost at £6 for unlimited high-speed data for 24 hours.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation does not help with a general billing support request.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting is unrelated to getting help with a bill.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Network coverage and signal troubleshooting are unrelated to billing help.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost phone insurance is unrelated to a general bill help request.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause is unrelated unless the customer asks about suspending service charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address help with a monthly bill.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use is unrelated to a general billing help request.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming outside the EU is not bill help unless roaming charges are specified.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching is not enough to address a general bill support request.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family and multi-line plans are unrelated to the stated bill help request.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan prices alone do not provide billing support guidance.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to billing help.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy is not relevant without a roaming billing issue.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security does not address billing help.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q027",
+        "intent": "The customer asks the maximum duration for pausing their contract while going abroad.",
+        "documents": [
+          {
+            "document_id": "d009",
+            "grade": 3,
+            "reason": "Directly states the Holiday Pause duration limits for going abroad.",
+            "evidence": "Holiday Pause can be activated for a minimum of one month and a maximum of three months in any 12-month period.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 1,
+            "reason": "Related to travel and points to Holiday Pause, but does not state the pause duration.",
+            "evidence": "For roaming outside Europe, see our International Roaming Outside the EU guide. For longer-term travel, see our Holiday Pause policy.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 1,
+            "reason": "Covers using service outside Europe while abroad, but not pausing a contract.",
+            "evidence": "Using your Lumen service outside the UK and Europe is possible in over 200 destinations, but charges and arrangements vary by country.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancelling a contract is different from temporarily pausing it.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address pausing service while abroad.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing breakdown does not state contract pause duration.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal issues are unrelated to pausing a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not answer how long a contract can be paused.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Lost or stolen device cover abroad is unrelated to Holiday Pause duration.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint handling does not address contract pausing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG top-ups and bundles do not address contract pause limits.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use is unrelated to pausing a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Speaking to an agent is not needed to answer the duration policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Switching plans is different from pausing a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Multi-line plan discounts do not address pausing service.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Plan overview does not state Holiday Pause limits.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address pausing a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to contract pausing.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data boosters do not address pausing a contract.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to Holiday Pause duration.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q007",
+        "intent": "The customer wants to understand why their last bill was £47 when their plan price is supposed to be £30.",
+        "documents": [
+          {
+            "document_id": "d003",
+            "grade": 3,
+            "reason": "Directly explains monthly bill components that can make the total exceed the plan fee and advises investigation for unrecognised charges.",
+            "evidence": "These can include premium-rate calls, picture messaging, calls to non-included international numbers, and data used after your inclusive allowance has been exceeded.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 2,
+            "reason": "Explains important categories of out-of-plan charges, but cannot identify the customer's actual £47 charge.",
+            "evidence": "International calls, premium-rate numbers (such as those starting 09), and directory enquiries are charged separately unless you've added an international bundle.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Could explain extra charges if data boosters were bought, but it is only one possible cause.",
+            "evidence": "Data add-ons come in three sizes: 1GB Boost at £3, valid for 24 hours; 5GB Boost at £8, valid until the end of your current billing cycle; and Unlimited Day Boost at £6 for unlimited high-speed data for 24 hours.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 1,
+            "reason": "Plan changes can cause pro-rated bills, but the query gives no evidence of a plan change.",
+            "evidence": "The new plan takes effect immediately, and your bill is pro-rated for the remainder of the current billing cycle.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 1,
+            "reason": "Roaming charges could affect a bill, but the customer has not mentioned roaming.",
+            "evidence": "Without a roaming bundle, calls, texts, and data are charged on a per-use basis at the rates listed in our international price guide.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 1,
+            "reason": "Useful if disputing a bill, but does not explain why the amount was £47.",
+            "evidence": "For complaints relating to billing, please continue to pay any undisputed amounts on your bill while the complaint is being investigated, to avoid service interruption.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Confirms a £30 plan tier exists, but does not explain the higher billed amount.",
+            "evidence": "Lumen Plus (£30/month) includes unlimited minutes and texts, plus 100GB of data.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 1,
+            "reason": "Related to roaming charges under specific EU conditions, but does not explain this bill.",
+            "evidence": "However, calls made from the EU to non-UK, non-EU numbers are charged at international rates.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Cancellation fees do not explain an ordinary last-month plan bill without cancellation context.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Porting information and PAC fees are not enough to explain the bill discrepancy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Network coverage issues are unrelated to a higher bill amount.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Support hours do not explain the billing discrepancy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance and lost device cover do not explain the specific bill unless insurance is mentioned.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause charges are not relevant without a service suspension context.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG has no monthly bills, so it does not explain a £30 plan bill discrepancy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use affects speeds and tethering, not a stated £17 bill increase.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Contacting an agent may be generally possible, but the article gives no billing explanation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Multi-line discounts do not explain a higher-than-plan bill without family-plan context.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to monthly bill amounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security does not explain a billing discrepancy.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q099",
+        "intent": "The customer asks whether adding a standalone PAYG SIM qualifies for the same multi-line discount as adding another contract line.",
+        "documents": [
+          {
+            "document_id": "d017",
+            "grade": 2,
+            "reason": "Gives multi-line discount rules for additional lines, but does not say whether standalone PAYG SIMs qualify.",
+            "evidence": "Adding additional lines to your account can save you money compared to having separate contracts for each family member.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d015",
+            "grade": 1,
+            "reason": "Explains PAYG is not a monthly contract, but does not address multi-line discount eligibility.",
+            "evidence": "There's no minimum term, no monthly bills, and you only pay for what you use.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Mentions PAYG and points separately to multi-line discounts, but does not connect them.",
+            "evidence": "Pay-as-you-go and SIM-only options are also available — see separate guides for these.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation fees do not address PAYG multi-line discount eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting does not address multi-line discounts or PAYG eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing breakdown does not answer discount eligibility for PAYG SIMs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage information is unrelated to PAYG discount eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not state the discount policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance is unrelated to multi-line PAYG discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause is unrelated to PAYG or multi-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaint handling does not state discount eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Unlimited data fair use is unrelated to multi-line PAYG discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming outside the EU is unrelated to multi-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Speaking to an agent does not provide the policy answer in the article.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Switching plans is different from adding a PAYG SIM for a discount.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Plan inclusions do not address PAYG multi-line discount eligibility.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming policy is unrelated to PAYG multi-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Data add-ons do not address multi-line discounts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to discount eligibility.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q025",
+        "intent": "The customer asks whether the unlimited data plan has any cap or limit.",
+        "documents": [
+          {
+            "document_id": "d005",
+            "grade": 3,
+            "reason": "Directly explains the unlimited plan fair use threshold and tethering limit.",
+            "evidence": "Under the fair use policy, customers using extremely high amounts of data — typically more than 650GB in a single month — may experience reduced speeds during peak hours (5:00 PM to 10:00 PM).",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 2,
+            "reason": "Confirms the unlimited plan is subject to fair use, but lacks the actual cap details.",
+            "evidence": "Lumen Unlimited (£40/month) includes unlimited minutes, texts, and data, subject to fair use.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 1,
+            "reason": "Discusses data allowances and speed reduction generally, but not the unlimited plan cap.",
+            "evidence": "Mobile data is included up to your plan's allowance.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 1,
+            "reason": "Mentions an unlimited data add-on, but not the unlimited plan's cap or fair use policy.",
+            "evidence": "Data add-ons come in three sizes: 1GB Boost at £3, valid for 24 hours; 5GB Boost at £8, valid until the end of your current billing cycle; and Unlimited Day Boost at £6 for unlimited high-speed data for 24 hours.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Contract cancellation has no bearing on unlimited data caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Number porting is unrelated to unlimited data caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Billing explanation does not state the unlimited data fair use cap.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Coverage and signal issues are unrelated to data plan caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 0,
+            "reason": "Customer service hours do not answer the cap question.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Phone insurance is unrelated to unlimited data limits.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Holiday Pause does not address unlimited data caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Complaints process is unrelated to data cap policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "PAYG bundles are separate from the unlimited contract data plan.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "International roaming passes are unrelated to the domestic unlimited data cap.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Speaking to an agent does not provide the cap policy in this article.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Plan switching does not state unlimited data limits.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Family plan discounts are unrelated to unlimited data caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail setup is unrelated to data caps.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "EU roaming fair use is not the unlimited plan data cap being asked about.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Account security is unrelated to unlimited data limits.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 2,
+  "cost_estimate_usd": 0.420855,
+  "seconds": 129.30799749994185,
+  "usage": [
+    {
+      "input_tokens": 5995,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 5953,
+      "output_tokens_details": {
+        "reasoning_tokens": 1552
+      },
+      "total_tokens": 11948
+    },
+    {
+      "input_tokens": 6008,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 6075,
+      "output_tokens_details": {
+        "reasoning_tokens": 1915
+      },
+      "total_tokens": 12083
+    }
+  ]
+}

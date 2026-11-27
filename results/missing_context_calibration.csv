@@ -1,0 +1,49 @@
+model,query_id,text,top_document,top_grade,accepted,split
+starter,q008,Is that included in my plan?,d004,2,True,calibration
+starter,q015,It's not working.,d018,2,False,calibration
+starter,q019,"Can you just tell me the answer, I don't want to be transferred again.",d002,0,True,calibration
+starter,q020,I've already explained this twice to two different people and nobody seems to have written anything down.,d017,0,False,calibration
+starter,q119,Can I still do it after that date?,d009,2,True,calibration
+starter,q120,And does she need one too?,d017,1,False,calibration
+minilm,q008,Is that included in my plan?,d004,2,True,calibration
+minilm,q015,It's not working.,d006,1,False,calibration
+minilm,q019,"Can you just tell me the answer, I don't want to be transferred again.",d013,0,True,calibration
+minilm,q020,I've already explained this twice to two different people and nobody seems to have written anything down.,d011,0,False,calibration
+minilm,q119,Can I still do it after that date?,d012,2,True,calibration
+minilm,q120,And does she need one too?,d019,0,False,calibration
+bge-small,q008,Is that included in my plan?,d004,2,True,calibration
+bge-small,q015,It's not working.,d014,2,False,calibration
+bge-small,q019,"Can you just tell me the answer, I don't want to be transferred again.",d002,0,True,calibration
+bge-small,q020,I've already explained this twice to two different people and nobody seems to have written anything down.,d003,0,False,calibration
+bge-small,q119,Can I still do it after that date?,d009,2,True,calibration
+bge-small,q120,And does she need one too?,d017,1,False,calibration
+bge-base,q008,Is that included in my plan?,d004,2,True,calibration
+bge-base,q015,It's not working.,d014,2,False,calibration
+bge-base,q019,"Can you just tell me the answer, I don't want to be transferred again.",d002,0,True,calibration
+bge-base,q020,I've already explained this twice to two different people and nobody seems to have written anything down.,d018,1,False,calibration
+bge-base,q119,Can I still do it after that date?,d001,0,True,calibration
+bge-base,q120,And does she need one too?,d010,0,False,calibration
+qwen,q008,Is that included in my plan?,d003,1,True,calibration
+qwen,q015,It's not working.,d014,2,False,calibration
+qwen,q019,"Can you just tell me the answer, I don't want to be transferred again.",d013,0,True,calibration
+qwen,q020,I've already explained this twice to two different people and nobody seems to have written anything down.,d019,0,False,calibration
+qwen,q119,Can I still do it after that date?,d012,2,True,calibration
+qwen,q120,And does she need one too?,d017,1,False,calibration
+bm25,q008,Is that included in my plan?,d004,2,True,calibration
+bm25,q015,It's not working.,d018,2,False,calibration
+bm25,q019,"Can you just tell me the answer, I don't want to be transferred again.",d006,0,True,calibration
+bm25,q020,I've already explained this twice to two different people and nobody seems to have written anything down.,d003,0,True,calibration
+bm25,q119,Can I still do it after that date?,d018,0,True,calibration
+bm25,q120,And does she need one too?,d013,0,False,calibration
+starter_int8,q008,Is that included in my plan?,d004,2,True,calibration
+starter_int8,q015,It's not working.,d014,2,False,calibration
+starter_int8,q019,"Can you just tell me the answer, I don't want to be transferred again.",d002,0,True,calibration
+starter_int8,q020,I've already explained this twice to two different people and nobody seems to have written anything down.,d003,0,False,calibration
+starter_int8,q119,Can I still do it after that date?,d009,2,True,calibration
+starter_int8,q120,And does she need one too?,d019,0,False,calibration
+hybrid,q008,Is that included in my plan?,d004,2,True,calibration
+hybrid,q015,It's not working.,d018,2,False,calibration
+hybrid,q019,"Can you just tell me the answer, I don't want to be transferred again.",d002,0,True,calibration
+hybrid,q020,I've already explained this twice to two different people and nobody seems to have written anything down.,d003,0,False,calibration
+hybrid,q119,Can I still do it after that date?,d009,2,True,calibration
+hybrid,q120,And does she need one too?,d019,0,False,calibration

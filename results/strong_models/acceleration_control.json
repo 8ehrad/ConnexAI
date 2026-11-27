@@ -1,0 +1,9 @@
+{
+  "test_queries": 89,
+  "same_top5": 89,
+  "cpu_p95_ms": 270.8195088,
+  "gpu_p95_ms": 85.14601679999998,
+  "p95_speedup": 3.180648008891944,
+  "configurations": "Original FP32 CPU versus FP16 MPS; same checkpoint and instructions",
+  "caveat": "Separate serial runs on the same Mac; validates this measured execution configuration, not production load"
+}

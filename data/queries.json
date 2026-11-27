@@ -1,0 +1,1549 @@
+[
+  {
+    "query_id": "q000",
+    "query": "What are your customer service opening hours?",
+    "source": "original",
+    "intent_id": "hours_general",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q001",
+    "query": "Can I speak to a human please?",
+    "source": "original",
+    "intent_id": "agent",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q002",
+    "query": "Hmm, let me think about that for a second.",
+    "source": "original",
+    "intent_id": "filler",
+    "categories": [
+      "short"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q003",
+    "query": "I want to cancel my contract and find out if there's an early termination fee.",
+    "source": "original",
+    "intent_id": "cancel_fee",
+    "categories": [
+      "multi_intent"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q004",
+    "query": "Habari, ninahitaji msaada na bili yangu.",
+    "source": "original",
+    "intent_id": "billing_help",
+    "categories": [
+      "multilingual"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q005",
+    "query": "Naomba msaada, ninawezaje kuweka voicemail kwenye simu yangu mpya?",
+    "source": "original",
+    "intent_id": "voicemail",
+    "categories": [
+      "multilingual"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q006",
+    "query": "Nataka kusitisha mkataba wangu, je nitalipa ada ya ziada?",
+    "source": "original",
+    "intent_id": "cancel_fee",
+    "categories": [
+      "multilingual"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q007",
+    "query": "Why was I charged £47 last month when my plan is supposed to be £30?",
+    "source": "original",
+    "intent_id": "bill_specific",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "partial",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q008",
+    "query": "Is that included in my plan?",
+    "source": "original",
+    "intent_id": "context",
+    "categories": [
+      "short"
+    ],
+    "answerability": "context",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q009",
+    "query": "Does the unlimited data plan actually have a fair use cap?",
+    "source": "original",
+    "intent_id": "fair_use",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q010",
+    "query": "I've been on hold for forty minutes already and I'm losing my mind.",
+    "source": "original",
+    "intent_id": "wait",
+    "categories": [
+      "colloquial"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q011",
+    "query": "Okay.",
+    "source": "original",
+    "intent_id": "filler",
+    "categories": [
+      "short"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q012",
+    "query": "What's the weather like where you are?",
+    "source": "original",
+    "intent_id": "weather",
+    "categories": [
+      "unanswerable"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q013",
+    "query": "How do I set up voicemail on my new handset?",
+    "source": "original",
+    "intent_id": "voicemail",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q014",
+    "query": "Right, and what about international roaming — does that work the same way in the EU after Brexit?",
+    "source": "original",
+    "intent_id": "eu_roam",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q015",
+    "query": "It's not working.",
+    "source": "original",
+    "intent_id": "context",
+    "categories": [
+      "short"
+    ],
+    "answerability": "context",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q016",
+    "query": "Do you do that thing where you can pause your contract while you're abroad for a few months?",
+    "source": "original",
+    "intent_id": "pause",
+    "categories": [
+      "paraphrase"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q017",
+    "query": "Sorry, my dog's barking, hold on.",
+    "source": "original",
+    "intent_id": "filler",
+    "categories": [
+      "colloquial"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q018",
+    "query": "Am I covered if my phone gets stolen abroad?",
+    "source": "original",
+    "intent_id": "insurance_abroad",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q019",
+    "query": "Can you just tell me the answer, I don't want to be transferred again.",
+    "source": "original",
+    "intent_id": "context",
+    "categories": [
+      "negation"
+    ],
+    "answerability": "context",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q020",
+    "query": "I've already explained this twice to two different people and nobody seems to have written anything down.",
+    "source": "original",
+    "intent_id": "context",
+    "categories": [
+      "verbose"
+    ],
+    "answerability": "context",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q021",
+    "query": "What's the cheapest plan you do for someone who basically only uses WhatsApp and email?",
+    "source": "original",
+    "intent_id": "plan_cheapest",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q022",
+    "query": "What time do you close on Sundays?",
+    "source": "original",
+    "intent_id": "hours_sunday",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q023",
+    "query": "How do I set up my voicemail?",
+    "source": "original",
+    "intent_id": "voicemail",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q024",
+    "query": "I want to cancel my contract, what's the fee going to be?",
+    "source": "original",
+    "intent_id": "cancel_fee",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q025",
+    "query": "Is there a cap on the unlimited data plan?",
+    "source": "original",
+    "intent_id": "fair_use",
+    "categories": [
+      "paraphrase"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q026",
+    "query": "Can I use my phone in Spain without extra charges?",
+    "source": "original",
+    "intent_id": "eu_roam",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q027",
+    "query": "How long can I pause my contract for if I'm going abroad?",
+    "source": "original",
+    "intent_id": "pause",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q028",
+    "query": "What do I do if my phone gets stolen?",
+    "source": "original",
+    "intent_id": "lost_phone",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q029",
+    "query": "How much does Lumen Protect cost?",
+    "source": "original",
+    "intent_id": "insurance_price",
+    "categories": [
+      "exact_identifier"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q030",
+    "query": "How do I get my number transferred from my old provider?",
+    "source": "original",
+    "intent_id": "port_in",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q031",
+    "query": "Can I add my daughter's phone to my account?",
+    "source": "original",
+    "intent_id": "family",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q032",
+    "query": "Can I keep my number if I leave Lumen?",
+    "source": "original",
+    "intent_id": "port_out",
+    "categories": [
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q033",
+    "query": "Will my unused data roll over to next month?",
+    "source": "original",
+    "intent_id": "rollover",
+    "categories": [
+      "ambiguous"
+    ],
+    "answerability": "ambiguous",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q034",
+    "query": "Do I get a discount if I've been with you for years?",
+    "source": "original",
+    "intent_id": "loyalty",
+    "categories": [
+      "unanswerable"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q035",
+    "query": "Can I change my plan in the middle of the month?",
+    "source": "original",
+    "intent_id": "switch_plan",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q036",
+    "query": "What happens if I miss a payment?",
+    "source": "original",
+    "intent_id": "missed_payment",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q037",
+    "query": "Is 5G included on the Lite plan?",
+    "source": "original",
+    "intent_id": "lite_5g",
+    "categories": [
+      "exact_identifier"
+    ],
+    "answerability": "partial",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q038",
+    "query": "Does the family discount work if my kids are on PAYG?",
+    "source": "original",
+    "intent_id": "family_payg",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q039",
+    "query": "Can I take my contract with me if I move abroad?",
+    "source": "original",
+    "intent_id": "move_abroad",
+    "categories": [
+      "unanswerable"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q040",
+    "query": "How do I top up my contract phone?",
+    "source": "original",
+    "intent_id": "contract_topup",
+    "categories": [
+      "ambiguous"
+    ],
+    "answerability": "ambiguous",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q041",
+    "query": "What's the signal like at my address?",
+    "source": "original",
+    "intent_id": "signal_address",
+    "categories": [
+      "partial"
+    ],
+    "answerability": "partial",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q042",
+    "query": "What number do I dial to activate voicemail for the first time?",
+    "source": "synthetic",
+    "intent_id": "voicemail",
+    "categories": [
+      "direct",
+      "canonical"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q043",
+    "query": "How can I let callers leave recorded messages on my new mobile?",
+    "source": "synthetic",
+    "intent_id": "voicemail",
+    "categories": [
+      "paraphrase"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q044",
+    "query": "How d'you get the answerphone going on this thing?",
+    "source": "synthetic",
+    "intent_id": "voicemail",
+    "categories": [
+      "colloquial"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q045",
+    "query": "Activate voicemail?",
+    "source": "synthetic",
+    "intent_id": "voicemail",
+    "categories": [
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q046",
+    "query": "How do I set up voicmeail on my new moblie?",
+    "source": "synthetic",
+    "intent_id": "voicemail",
+    "categories": [
+      "typo"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q047",
+    "query": "My new phone finally arrived, I moved everything over last night and the calls work now. How do I get voicemail set up on it?",
+    "source": "synthetic",
+    "intent_id": "voicemail",
+    "categories": [
+      "verbose"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q048",
+    "query": "I need to set up voice male. What do I dial first?",
+    "source": "synthetic",
+    "intent_id": "voicemail",
+    "categories": [
+      "asr"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q049",
+    "query": "I don't mean my Lumen account PIN. How do I change the PIN I use when calling 121?",
+    "source": "synthetic",
+    "intent_id": "voicemail_pin",
+    "categories": [
+      "negation",
+      "hard_negative",
+      "exact_identifier"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q050",
+    "query": "My bill says I need a security PIN. I mean the one that lets me change my account, not my voicemail code. How many digits is it?",
+    "source": "synthetic",
+    "intent_id": "account_pin",
+    "categories": [
+      "negation",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q051",
+    "query": "How is the early termination fee worked out if I cancel before my minimum term ends?",
+    "source": "synthetic",
+    "intent_id": "cancel_fee",
+    "categories": [
+      "direct",
+      "canonical"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q052",
+    "query": "If I leave before the deal runs out, how do you figure out what I owe?",
+    "source": "synthetic",
+    "intent_id": "cancel_fee",
+    "categories": [
+      "paraphrase"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q053",
+    "query": "What's the damage if I jack in my contract early?",
+    "source": "synthetic",
+    "intent_id": "cancel_fee",
+    "categories": [
+      "colloquial"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q054",
+    "query": "Leaving early charge?",
+    "source": "synthetic",
+    "intent_id": "cancel_fee",
+    "categories": [
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q055",
+    "query": "How much is the early termiantion fee if I cancle?",
+    "source": "synthetic",
+    "intent_id": "cancel_fee",
+    "categories": [
+      "typo"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q056",
+    "query": "I signed up a few months back, my circumstances have changed, and I'm having a look at other providers. How do you calculate what I'd pay to leave early?",
+    "source": "synthetic",
+    "intent_id": "cancel_fee",
+    "categories": [
+      "verbose"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q057",
+    "query": "I'm six months from the end of my minimum term. How do you calculate the fee to leave now?",
+    "source": "synthetic",
+    "intent_id": "cancel_fee",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q058",
+    "query": "What is the maximum length of a Holiday Pause?",
+    "source": "synthetic",
+    "intent_id": "pause",
+    "categories": [
+      "direct",
+      "canonical"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q059",
+    "query": "For how long can I put my subscription on hold while keeping my number?",
+    "source": "synthetic",
+    "intent_id": "pause",
+    "categories": [
+      "paraphrase"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q060",
+    "query": "How long can I put my mobile on ice?",
+    "source": "synthetic",
+    "intent_id": "pause",
+    "categories": [
+      "colloquial"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q061",
+    "query": "Maximum Holiday Pause?",
+    "source": "synthetic",
+    "intent_id": "pause",
+    "categories": [
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q062",
+    "query": "How long can my Holidy Paus last?",
+    "source": "synthetic",
+    "intent_id": "pause",
+    "categories": [
+      "typo"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q063",
+    "query": "I'm arranging travel and won't be using my UK phone. I had a chat with my family and want to keep the number. What's the longest I can suspend service?",
+    "source": "synthetic",
+    "intent_id": "pause",
+    "categories": [
+      "verbose"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q064",
+    "query": "I'm not leaving Lumen permanently. What's the longest I can pause the contract and keep my number?",
+    "source": "synthetic",
+    "intent_id": "pause",
+    "categories": [
+      "negation",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q065",
+    "query": "I've been with Lumen for two months. Can I start a Holiday Pause now?",
+    "source": "synthetic",
+    "intent_id": "pause_eligibility",
+    "categories": [
+      "complex",
+      "exact_identifier"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q066",
+    "query": "What is the monthly fair use threshold on Unlimited data?",
+    "source": "synthetic",
+    "intent_id": "fair_use",
+    "categories": [
+      "direct",
+      "canonical"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q067",
+    "query": "At what point could you slow down my unlimited connection?",
+    "source": "synthetic",
+    "intent_id": "fair_use",
+    "categories": [
+      "paraphrase"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q068",
+    "query": "How much can I hammer the data before you put the brakes on?",
+    "source": "synthetic",
+    "intent_id": "fair_use",
+    "categories": [
+      "colloquial"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q069",
+    "query": "Unlimited fair use cap?",
+    "source": "synthetic",
+    "intent_id": "fair_use",
+    "categories": [
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q070",
+    "query": "Does unlimted data have a far use limt?",
+    "source": "synthetic",
+    "intent_id": "fair_use",
+    "categories": [
+      "typo"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q071",
+    "query": "I do a lot of work over my mobile connection and have been seeing slow video. Can you tell me the monthly data usage level at which Unlimited may be slowed?",
+    "source": "synthetic",
+    "intent_id": "fair_use",
+    "categories": [
+      "verbose"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q072",
+    "query": "I mean my Unlimited allowance at home, not the cap when roaming. What's the fair use threshold?",
+    "source": "synthetic",
+    "intent_id": "fair_use",
+    "categories": [
+      "hard_negative",
+      "negation"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q073",
+    "query": "Switzerland isn't in the EU. Is it covered by your European roaming allowance anyway?",
+    "source": "synthetic",
+    "intent_id": "eu_roam",
+    "categories": [
+      "complex",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q074",
+    "query": "¿Puedo usar mi tarifa del Reino Unido en España sin pagar un extra?",
+    "source": "synthetic",
+    "intent_id": "eu_roam",
+    "categories": [
+      "multilingual"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q075",
+    "query": "Does my plan cover you ee roaming when I'm in France?",
+    "source": "synthetic",
+    "intent_id": "eu_roam",
+    "categories": [
+      "asr"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q076",
+    "query": "How much data comes with the World Day Pass?",
+    "source": "synthetic",
+    "intent_id": "world_pass",
+    "categories": [
+      "exact_identifier",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q077",
+    "query": "I need the roaming pass for a week outside Europe. What's the World Week Pass, not the day one?",
+    "source": "synthetic",
+    "intent_id": "world_pass",
+    "categories": [
+      "hard_negative",
+      "negation"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q078",
+    "query": "What is the EU data cap, and how much does a World Day Pass cost outside Europe?",
+    "source": "synthetic",
+    "intent_id": "eu_and_world",
+    "categories": [
+      "multi_intent",
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q079",
+    "query": "How do I give Lumen my PAC to bring my number across?",
+    "source": "synthetic",
+    "intent_id": "port_in",
+    "categories": [
+      "acronym",
+      "canonical"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q080",
+    "query": "My old lot texted me a pack. How do I pass it to you to keep my mobile number?",
+    "source": "synthetic",
+    "intent_id": "port_in",
+    "categories": [
+      "asr"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q081",
+    "query": "I've got the transfer code from the provider I'm leaving. Where do I enter it with you?",
+    "source": "synthetic",
+    "intent_id": "port_in",
+    "categories": [
+      "paraphrase"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q082",
+    "query": "I'm going away from Lumen, not joining it. How do I keep my number?",
+    "source": "synthetic",
+    "intent_id": "port_out",
+    "categories": [
+      "negation",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q083",
+    "query": "The 121 mailbox works now, thanks. I also got a PAC by texting 65075. Where do I give that code to Lumen?",
+    "source": "synthetic",
+    "intent_id": "port_in",
+    "categories": [
+      "distractor",
+      "exact_identifier"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q084",
+    "query": "I'm not making an insurance claim right now. My phone was nicked and I need the SIM blocked.",
+    "source": "synthetic",
+    "intent_id": "lost_phone",
+    "categories": [
+      "negation",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q085",
+    "query": "Nimepoteza simu yangu. Naomba mniambie jinsi ya kuzuia SIM isipigiwe au kutumika.",
+    "source": "synthetic",
+    "intent_id": "lost_phone",
+    "categories": [
+      "multilingual"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q086",
+    "query": "My phone went missing overseas and I have Lumen Protect. Can I still suspend it from abroad?",
+    "source": "synthetic",
+    "intent_id": "insurance_abroad",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q087",
+    "query": "Lumen Protect starting price?",
+    "source": "synthetic",
+    "intent_id": "insurance_price",
+    "categories": [
+      "exact_identifier",
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q088",
+    "query": "Is it too late to add Lumen Protect if I bought my phone two months ago?",
+    "source": "synthetic",
+    "intent_id": "insurance_window",
+    "categories": [
+      "complex",
+      "exact_identifier"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q089",
+    "query": "How long does the 5GB Boost last after I text BOOST to 150?",
+    "source": "synthetic",
+    "intent_id": "data_addon",
+    "categories": [
+      "exact_identifier",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q090",
+    "query": "My 5GB bost hasn't expired yet. When does the bundle run out?",
+    "source": "synthetic",
+    "intent_id": "data_addon",
+    "categories": [
+      "typo",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q091",
+    "query": "How do I top up PAYG?",
+    "source": "synthetic",
+    "intent_id": "payg_topup",
+    "categories": [
+      "acronym",
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q092",
+    "query": "I have a pay-as-you-go SIM, not a monthly contract. Where do I add credit?",
+    "source": "synthetic",
+    "intent_id": "payg_topup",
+    "categories": [
+      "negation",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q093",
+    "query": "What comes with the £5 Bundle Lite on PAYG?",
+    "source": "synthetic",
+    "intent_id": "payg_bundle",
+    "categories": [
+      "exact_identifier",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q094",
+    "query": "Is Lumen Lite the cheapest monthly contract you offer?",
+    "source": "synthetic",
+    "intent_id": "plan_cheapest",
+    "categories": [
+      "exact_identifier",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q095",
+    "query": "I want a cheaper plan, not an upgrade. Can I move down before my minimum term ends?",
+    "source": "synthetic",
+    "intent_id": "switch_plan",
+    "categories": [
+      "complex",
+      "negation"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q096",
+    "query": "If I go up a tier today, when does the price change kick in?",
+    "source": "synthetic",
+    "intent_id": "switch_plan",
+    "categories": [
+      "paraphrase",
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q097",
+    "query": "Can two people on the same family account be on different tiers?",
+    "source": "synthetic",
+    "intent_id": "family",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q098",
+    "query": "Third line discount?",
+    "source": "synthetic",
+    "intent_id": "family",
+    "categories": [
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q099",
+    "query": "Does adding a standalone PAYG SIM earn the same multi-line discount as another contract?",
+    "source": "synthetic",
+    "intent_id": "family_payg",
+    "categories": [
+      "complex",
+      "hard_negative",
+      "unanswerable"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q100",
+    "query": "Bill breakdown?",
+    "source": "synthetic",
+    "intent_id": "billing_help",
+    "categories": [
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q101",
+    "query": "My bill's all over the place. Where can I see what the extra bits are?",
+    "source": "synthetic",
+    "intent_id": "billing_help",
+    "categories": [
+      "colloquial"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q102",
+    "query": "What caused the £9.28 adjustment on my actual bill yesterday, and where can I check itemised charges?",
+    "source": "synthetic",
+    "intent_id": "bill_specific",
+    "categories": [
+      "exact_identifier",
+      "partial"
+    ],
+    "answerability": "partial",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q103",
+    "query": "How much data is left on my line this minute, and where can I check it myself?",
+    "source": "synthetic",
+    "intent_id": "data_remaining",
+    "categories": [
+      "partial",
+      "complex"
+    ],
+    "answerability": "partial",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q104",
+    "query": "My neighbour says the mast's fine. Can you tell me the exact indoor signal at my flat?",
+    "source": "synthetic",
+    "intent_id": "signal_address",
+    "categories": [
+      "partial",
+      "distractor"
+    ],
+    "answerability": "partial",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q105",
+    "query": "The bars disappear indoors. Can I make calls over why fi instead?",
+    "source": "synthetic",
+    "intent_id": "signal_fix",
+    "categories": [
+      "acronym",
+      "asr"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q106",
+    "query": "What should I try if the service status page shows no outage but my phone has no signal?",
+    "source": "synthetic",
+    "intent_id": "signal_fix",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q107",
+    "query": "I've received a deadlock letter. Who can review my complaint now?",
+    "source": "synthetic",
+    "intent_id": "complaint",
+    "categories": [
+      "exact_identifier"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q108",
+    "query": "How do I formally tell you I'm unhappy with the service?",
+    "source": "synthetic",
+    "intent_id": "complaint",
+    "categories": [
+      "paraphrase"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q109",
+    "query": "How do I raise an official complaint, and what are your Sunday phone hours?",
+    "source": "synthetic",
+    "intent_id": "complaint_hours",
+    "categories": [
+      "multi_intent"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q110",
+    "query": "Please tell me how to block the SIM on a stolen phone and whether I can downgrade my plan mid-contract.",
+    "source": "synthetic",
+    "intent_id": "theft_and_switch",
+    "categories": [
+      "multi_intent",
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q111",
+    "query": "Can you put me through to a real person? The bot keeps looping.",
+    "source": "synthetic",
+    "intent_id": "agent",
+    "categories": [
+      "colloquial",
+      "asr"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q112",
+    "query": "Can I keep my place on hold and get a callback?",
+    "source": "synthetic",
+    "intent_id": "wait",
+    "categories": [
+      "complex",
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q113",
+    "query": "When do your phone lines shut on a Sunday?",
+    "source": "synthetic",
+    "intent_id": "hours_sunday",
+    "categories": [
+      "direct",
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q114",
+    "query": "The automated menu answered earlier, but I need an actual person and can call back later. What hours are your phone lines open during the week?",
+    "source": "synthetic",
+    "intent_id": "hours_general",
+    "categories": [
+      "verbose"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q115",
+    "query": "Can you look up the tracking location of replacement order LM-83910 right now?",
+    "source": "synthetic",
+    "intent_id": "delivery",
+    "categories": [
+      "unanswerable",
+      "exact_identifier"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q116",
+    "query": "Does Lumen support transferring an eSIM straight from my old watch to my new watch?",
+    "source": "synthetic",
+    "intent_id": "esim",
+    "categories": [
+      "unanswerable",
+      "hard_negative"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q117",
+    "query": "Where is the closest Lumen shop to Bristol Temple Meads?",
+    "source": "synthetic",
+    "intent_id": "stores",
+    "categories": [
+      "unanswerable"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q118",
+    "query": "Can you tell me if voucher LUM-742 is still active?",
+    "source": "synthetic",
+    "intent_id": "voucher",
+    "categories": [
+      "unanswerable",
+      "exact_identifier"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q119",
+    "query": "Can I still do it after that date?",
+    "source": "synthetic",
+    "intent_id": "context",
+    "categories": [
+      "context",
+      "short"
+    ],
+    "answerability": "context",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q120",
+    "query": "And does she need one too?",
+    "source": "synthetic",
+    "intent_id": "context",
+    "categories": [
+      "context",
+      "short"
+    ],
+    "answerability": "context",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q121",
+    "query": "Can I change my code?",
+    "source": "synthetic",
+    "intent_id": "ambiguous",
+    "categories": [
+      "ambiguous",
+      "short"
+    ],
+    "answerability": "ambiguous",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q122",
+    "query": "Can I switch it?",
+    "source": "synthetic",
+    "intent_id": "ambiguous",
+    "categories": [
+      "ambiguous",
+      "short"
+    ],
+    "answerability": "ambiguous",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q123",
+    "query": "What are your Saturday phone hours, and can I collect a replacement SIM in the Manchester store today?",
+    "source": "synthetic",
+    "intent_id": "partial_mixed",
+    "categories": [
+      "multi_intent",
+      "partial"
+    ],
+    "answerability": "partial",
+    "conversation_history": [],
+    "split": "test"
+  },
+  {
+    "query_id": "q124",
+    "query": "Can I transfer my UK mobile contract to a new permanent billing address in Canada?",
+    "source": "synthetic",
+    "intent_id": "move_abroad",
+    "categories": [
+      "unanswerable",
+      "hard_negative"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "test"
+  }
+]

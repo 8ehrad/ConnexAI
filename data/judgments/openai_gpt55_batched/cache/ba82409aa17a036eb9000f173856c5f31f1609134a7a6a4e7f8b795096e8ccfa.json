@@ -1,0 +1,776 @@
+{
+  "batch": 14,
+  "request_hash": "ba82409aa17a036eb9000f173856c5f31f1609134a7a6a4e7f8b795096e8ccfa",
+  "model": "gpt-5.5-2026-04-23",
+  "labels": {
+    "queries": [
+      {
+        "query_id": "q083",
+        "intent": "Customer has obtained a PAC by texting 65075 and wants to know where/how to give that code to Lumen to port their number in.",
+        "documents": [
+          {
+            "document_id": "d013",
+            "grade": 3,
+            "reason": "Directly explains where to provide the PAC to Lumen for porting in.",
+            "evidence": "Once you have your PAC, contact Lumen and provide it during your new account setup or by calling customer service.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 2,
+            "reason": "Gives a way to reach a human agent if they need to provide the PAC by phone, but does not mention PACs.",
+            "evidence": "During the automated phone menu, you can say \"speak to an agent\" or press 0 at any point to request a human representative.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Provides support channel availability, but not PAC handling specifically.",
+            "evidence": "Live chat support is available through the Lumen app from 8:00 AM to 10:00 PM every day.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 1,
+            "reason": "Mentions requesting a PAC when switching providers, but not where to give a PAC to Lumen.",
+            "evidence": "If you're switching to another provider, you may want to request a PAC (Porting Authorisation Code) before cancelling, so your number can be transferred.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Voicemail is mentioned by the user as resolved; the actual request is about giving a PAC to Lumen.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Explains bills and charges, not number porting or PAC submission.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers coverage and signal issues, not PAC submission.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers phone insurance and lost devices, not porting a number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers temporary service suspension, not PAC use.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not where to provide a PAC.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups and bundles, not number porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not PACs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers roaming outside the EU, not porting a number.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers changing Lumen plans, not number porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers multi-line accounts, not PAC submission.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Summarises plans, not PAC submission.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Covers plan inclusions, not number porting.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not PACs.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data add-ons, not PAC submission.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account PINs and passwords, not porting codes.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q036",
+        "intent": "Customer asks what the consequences are if they miss a payment.",
+        "documents": [
+          {
+            "document_id": "d018",
+            "grade": 1,
+            "reason": "Related to bill payment and mentions avoiding interruption, but only in the context of billing complaints and not missed payments generally.",
+            "evidence": "please continue to pay any undisputed amounts on your bill while the complaint is being investigated, to avoid service interruption.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Mentions bill payments as an automated-assistant topic, but gives no consequences for missing one.",
+            "evidence": "Outside of these hours, our automated assistant is available 24/7 and can help with most common queries including bill payments, plan changes, voicemail setup, and basic technical troubleshooting.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 1,
+            "reason": "Explains monthly bills and charges, but not what happens after a missed payment.",
+            "evidence": "Your monthly bill includes your plan's line rental, plus any additional charges for services used outside your plan's allowance.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers cancellation and early termination fees, not missed payments.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting and PACs, not missed payment consequences.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers signal and coverage issues, not payment defaults.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers insurance and lost/stolen devices, not missed payments.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers voluntary holiday pause fees, not missing a bill payment.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups and bundles, not contract missed-payment consequences.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not payments.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers roaming charges, not missed payment policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 0,
+            "reason": "Explains reaching an agent, but not what happens after a missed payment.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers switching plans, not payment arrears.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers multi-line billing responsibility, not missed payment consequences.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plans and prices, not missed payment policy.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Covers plan allowances and out-of-plan charges, not missed payments.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not payments.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not payments.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data boosters, not bill payment defaults.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not missed payment consequences.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q020",
+        "intent": "Customer is frustrated that prior contacts were not recorded and likely wants the issue handled or escalated as a complaint.",
+        "documents": [
+          {
+            "document_id": "d018",
+            "grade": 3,
+            "reason": "Directly addresses dissatisfaction with service and explains how to raise and track a complaint.",
+            "evidence": "If you're unhappy with any aspect of your service, please raise a complaint and we'll do our best to put it right.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Gives a route to speak with an agent and prepare account details, but does not address missing notes or complaints.",
+            "evidence": "For account-specific issues, please have your account number, registered phone number, and security PIN ready before connecting with an agent.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Provides support contact availability, but not how to address repeated failed contacts or missing records.",
+            "evidence": "Our customer service team is available to help you seven days a week.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Covers bill contents and charge investigations, not repeated unsupported contacts or missing notes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers contract cancellation, not service complaints or contact records.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not complaint handling for poor support records.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers signal troubleshooting, not complaint escalation or note-taking failures.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers insurance and lost devices, not complaint handling about prior conversations.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers temporary suspension, not complaint handling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups, not complaints or support records.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers fair use limits, not customer service record issues.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers international roaming, not complaint handling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers plan switching, not support complaints or missing notes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plans, not complaint escalation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plans, not handling poor customer service.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Covers plan inclusions, not complaint escalation.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not customer-service complaints.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not complaints about repeated explanations.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data boosters, not complaint handling.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not missing customer-service notes.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q118",
+        "intent": "Customer wants to know whether a specific voucher code, LUM-742, is still active.",
+        "documents": [
+          {
+            "document_id": "d001",
+            "grade": 2,
+            "reason": "Checking a specific voucher status requires an account/system lookup; this gives the route and preparation for account-specific help but cannot confirm the voucher.",
+            "evidence": "For account-specific issues, please have your account number, registered phone number, and security PIN ready before connecting with an agent.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d000",
+            "grade": 2,
+            "reason": "Provides customer-service contact availability for getting the voucher checked, but does not establish whether the voucher is active.",
+            "evidence": "Our customer service team is available to help you seven days a week.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d011",
+            "grade": 1,
+            "reason": "Mentions prices may change, but says nothing about voucher-code validity.",
+            "evidence": "Plan prices and allowances are subject to change.",
+            "uncertain": true
+          },
+          {
+            "document_id": "d002",
+            "grade": 0,
+            "reason": "Covers contract cancellation, not voucher-code validity.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 0,
+            "reason": "Covers number porting, not vouchers.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 0,
+            "reason": "Covers monthly bills and charges, not voucher status.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers network coverage, not vouchers.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers insurance, not voucher-code status.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers holiday pause, not vouchers.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not checking whether a voucher is active.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG top-ups and bundles, not voucher validity.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers unlimited data fair use, not vouchers.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers international roaming, not voucher codes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 0,
+            "reason": "Covers switching plans, not voucher status.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers multi-line discounts, not voucher-code validity.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Covers plan inclusions, not vouchers.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail, not vouchers.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming, not voucher codes.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data add-ons, not voucher validity.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers PINs and passwords, not voucher status.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      },
+      {
+        "query_id": "q054",
+        "intent": "Customer is asking about the charge or fee for leaving/cancelling a contract early.",
+        "documents": [
+          {
+            "document_id": "d002",
+            "grade": 3,
+            "reason": "Directly explains early cancellation fees and how they are calculated.",
+            "evidence": "If you cancel before the end of your minimum term, an early termination fee will apply.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d013",
+            "grade": 2,
+            "reason": "Explains that requesting a PAC provides early termination fee details, useful if leaving/switching, but not the fee calculation itself.",
+            "evidence": "Your current provider will send you the PAC within one minute, along with details of any early termination fees and any remaining balance owed.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d012",
+            "grade": 1,
+            "reason": "Related to minimum contract terms, but it is about plan changes rather than leaving charges.",
+            "evidence": "Downgrades to a less expensive plan are also possible, but only at the end of your minimum contract term unless your plan specifically allows mid-contract downgrades.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d003",
+            "grade": 1,
+            "reason": "Related to charges on bills, but not early termination or leaving fees.",
+            "evidence": "Below this, you'll find a breakdown of any additional charges.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d001",
+            "grade": 1,
+            "reason": "Can help reach an agent for account-specific cancellation details, but does not explain leaving charges.",
+            "evidence": "For account-specific issues, please have your account number, registered phone number, and security PIN ready before connecting with an agent.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d000",
+            "grade": 1,
+            "reason": "Provides customer service availability for asking about fees, but not the fee policy itself.",
+            "evidence": "Our customer service team is available to help you seven days a week.",
+            "uncertain": false
+          },
+          {
+            "document_id": "d014",
+            "grade": 0,
+            "reason": "Covers coverage and signal issues, not early termination charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d010",
+            "grade": 0,
+            "reason": "Covers insurance fees and lost devices, not leaving a contract early.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d009",
+            "grade": 0,
+            "reason": "Covers temporary holiday pause, not cancellation or early termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d018",
+            "grade": 0,
+            "reason": "Covers complaints, not early leaving charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d015",
+            "grade": 0,
+            "reason": "Covers PAYG with no minimum term, not early termination charges for contracts.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d005",
+            "grade": 0,
+            "reason": "Covers data fair use restrictions, not cancellation fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d008",
+            "grade": 0,
+            "reason": "Covers roaming passes and charges, not early leaving fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d017",
+            "grade": 0,
+            "reason": "Covers family plan discounts and caps, not cancellation charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d011",
+            "grade": 0,
+            "reason": "Lists plan tiers and contract lengths, but not charges for leaving early.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d004",
+            "grade": 0,
+            "reason": "Covers plan allowances and out-of-plan charges, not early termination fees.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d006",
+            "grade": 0,
+            "reason": "Covers voicemail setup, not contract leaving charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d007",
+            "grade": 0,
+            "reason": "Covers EU roaming charges, not leaving a contract early.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d016",
+            "grade": 0,
+            "reason": "Covers data add-on prices, not cancellation charges.",
+            "evidence": "",
+            "uncertain": false
+          },
+          {
+            "document_id": "d019",
+            "grade": 0,
+            "reason": "Covers account security, not early termination charges.",
+            "evidence": "",
+            "uncertain": false
+          }
+        ]
+      }
+    ]
+  },
+  "attempts": 2,
+  "cost_estimate_usd": 0.377765,
+  "seconds": 102.76547662599478,
+  "usage": [
+    {
+      "input_tokens": 6000,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 5832,
+      "output_tokens_details": {
+        "reasoning_tokens": 2059
+      },
+      "total_tokens": 11832
+    },
+    {
+      "input_tokens": 6013,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 4758,
+      "output_tokens_details": {
+        "reasoning_tokens": 883
+      },
+      "total_tokens": 10771
+    }
+  ]
+}

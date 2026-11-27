@@ -1,0 +1,23 @@
+[
+  {
+    "query_id": "q010",
+    "document_id": "d001",
+    "grade": 3,
+    "reviewer": "Project owner (previous blinded review)",
+    "reason": "The article supplies a callback for callers already waiting on hold."
+  },
+  {
+    "query_id": "q039",
+    "document_id": "d017",
+    "grade": 0,
+    "reviewer": "Project owner (previous blinded review)",
+    "reason": "Family-line discounts do not address using the contract after moving abroad."
+  },
+  {
+    "query_id": "q018",
+    "document_id": "d010",
+    "grade": 3,
+    "reviewer": "Project owner (previous blinded review)",
+    "reason": "The article describes cover and steps for theft abroad."
+  }
+]

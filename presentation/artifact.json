@@ -1,0 +1,17 @@
+{
+  "page_id": "page_22699d0bf9588191abbb7bcffee12292",
+  "page_uri": "page://page_22699d0bf9588191abbb7bcffee12292",
+  "title": "Retrieval evaluation — Jev results",
+  "slides": 3,
+  "input": "source/input.json",
+  "authoring": "source/author.mjs",
+  "local_copy": "findings.pptx",
+  "note": "Packaged copy uses the same authoring callbacks, data and layout as the reviewed saved presentation.",
+  "sectioning": [
+    "Evaluation data",
+    "Quality scores versus measured latency",
+    "Model choice and limitations"
+  ],
+  "judge": "Jev only",
+  "test_queries": 89
+}

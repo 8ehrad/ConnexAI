@@ -1,0 +1,2193 @@
+[
+  {
+    "scenario": "lexical_advantage",
+    "query_id": "q034",
+    "query": "Do I get a discount if I've been with you for years?",
+    "source": "original",
+    "intent_id": "loyalty",
+    "categories": [
+      "unanswerable"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "test",
+    "relevant": {},
+    "rankings": {
+      "starter": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.618932843208313,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.6070092916488647,
+          "grade": 0
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.6028377413749695,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.5946840047836304,
+          "grade": 0
+        },
+        {
+          "document_id": "d017",
+          "title": "Multi-line and Family Plans",
+          "score": 0.5881707072257996,
+          "grade": 1
+        }
+      ],
+      "minilm": [
+        {
+          "document_id": "d017",
+          "title": "Multi-line and Family Plans",
+          "score": 0.26838377118110657,
+          "grade": 1
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.2607297897338867,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.2466791421175003,
+          "grade": 0
+        },
+        {
+          "document_id": "d011",
+          "title": "Our Plans at a Glance",
+          "score": 0.2345530390739441,
+          "grade": 1
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.21762476861476898,
+          "grade": 0
+        }
+      ],
+      "bge-small": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.5886625051498413,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.5838456153869629,
+          "grade": 0
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.583281934261322,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.5775332450866699,
+          "grade": 0
+        },
+        {
+          "document_id": "d008",
+          "title": "International Roaming Outside the EU",
+          "score": 0.5710792541503906,
+          "grade": 0
+        }
+      ],
+      "bge-base": [
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.4805050492286682,
+          "grade": 0
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.47120401263237,
+          "grade": 0
+        },
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 0.46446436643600464,
+          "grade": 0
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 0.4633718729019165,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.4587036073207855,
+          "grade": 0
+        }
+      ],
+      "qwen": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.3468589186668396,
+          "grade": 0
+        },
+        {
+          "document_id": "d017",
+          "title": "Multi-line and Family Plans",
+          "score": 0.3462218642234802,
+          "grade": 1
+        },
+        {
+          "document_id": "d016",
+          "title": "Data Add-ons and Boosters",
+          "score": 0.3381635248661041,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.3120355010032654,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.3063177466392517,
+          "grade": 0
+        }
+      ],
+      "bm25": [
+        {
+          "document_id": "d017",
+          "title": "Multi-line and Family Plans",
+          "score": 5.3685316037366295,
+          "grade": 1
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 4.64566488283549,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 3.852745165820805,
+          "grade": 0
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 3.409634920737034,
+          "grade": 0
+        },
+        {
+          "document_id": "d018",
+          "title": "Making a Complaint",
+          "score": 3.0012886322332384,
+          "grade": 0
+        }
+      ],
+      "starter_int8": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6336132287979126,
+          "grade": 0
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.6315414905548096,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.6166160106658936,
+          "grade": 0
+        },
+        {
+          "document_id": "d008",
+          "title": "International Roaming Outside the EU",
+          "score": 0.5970293879508972,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.5904377102851868,
+          "grade": 0
+        }
+      ],
+      "hybrid": [
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.2777777777777778,
+          "grade": 0
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 0.25396825396825395,
+          "grade": 0
+        },
+        {
+          "document_id": "d017",
+          "title": "Multi-line and Family Plans",
+          "score": 0.25,
+          "grade": 1
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.19047619047619047,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.18382352941176472,
+          "grade": 0
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "small_over_large",
+    "query_id": "q034",
+    "query": "Do I get a discount if I've been with you for years?",
+    "source": "original",
+    "intent_id": "loyalty",
+    "categories": [
+      "unanswerable"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "test",
+    "relevant": {},
+    "rankings": {
+      "starter": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.618932843208313,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.6070092916488647,
+          "grade": 0
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.6028377413749695,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.5946840047836304,
+          "grade": 0
+        },
+        {
+          "document_id": "d017",
+          "title": "Multi-line and Family Plans",
+          "score": 0.5881707072257996,
+          "grade": 1
+        }
+      ],
+      "minilm": [
+        {
+          "document_id": "d017",
+          "title": "Multi-line and Family Plans",
+          "score": 0.26838377118110657,
+          "grade": 1
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.2607297897338867,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.2466791421175003,
+          "grade": 0
+        },
+        {
+          "document_id": "d011",
+          "title": "Our Plans at a Glance",
+          "score": 0.2345530390739441,
+          "grade": 1
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.21762476861476898,
+          "grade": 0
+        }
+      ],
+      "bge-small": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.5886625051498413,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.5838456153869629,
+          "grade": 0
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.583281934261322,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.5775332450866699,
+          "grade": 0
+        },
+        {
+          "document_id": "d008",
+          "title": "International Roaming Outside the EU",
+          "score": 0.5710792541503906,
+          "grade": 0
+        }
+      ],
+      "bge-base": [
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.4805050492286682,
+          "grade": 0
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.47120401263237,
+          "grade": 0
+        },
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 0.46446436643600464,
+          "grade": 0
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 0.4633718729019165,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.4587036073207855,
+          "grade": 0
+        }
+      ],
+      "qwen": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.3468589186668396,
+          "grade": 0
+        },
+        {
+          "document_id": "d017",
+          "title": "Multi-line and Family Plans",
+          "score": 0.3462218642234802,
+          "grade": 1
+        },
+        {
+          "document_id": "d016",
+          "title": "Data Add-ons and Boosters",
+          "score": 0.3381635248661041,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.3120355010032654,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.3063177466392517,
+          "grade": 0
+        }
+      ],
+      "bm25": [
+        {
+          "document_id": "d017",
+          "title": "Multi-line and Family Plans",
+          "score": 5.3685316037366295,
+          "grade": 1
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 4.64566488283549,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 3.852745165820805,
+          "grade": 0
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 3.409634920737034,
+          "grade": 0
+        },
+        {
+          "document_id": "d018",
+          "title": "Making a Complaint",
+          "score": 3.0012886322332384,
+          "grade": 0
+        }
+      ],
+      "starter_int8": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6336132287979126,
+          "grade": 0
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.6315414905548096,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.6166160106658936,
+          "grade": 0
+        },
+        {
+          "document_id": "d008",
+          "title": "International Roaming Outside the EU",
+          "score": 0.5970293879508972,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.5904377102851868,
+          "grade": 0
+        }
+      ],
+      "hybrid": [
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.2777777777777778,
+          "grade": 0
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 0.25396825396825395,
+          "grade": 0
+        },
+        {
+          "document_id": "d017",
+          "title": "Multi-line and Family Plans",
+          "score": 0.25,
+          "grade": 1
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.19047619047619047,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.18382352941176472,
+          "grade": 0
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "dense_advantage",
+    "query_id": "q118",
+    "query": "Can you tell me if voucher LUM-742 is still active?",
+    "source": "synthetic",
+    "intent_id": "voucher",
+    "categories": [
+      "unanswerable",
+      "exact_identifier"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "test",
+    "relevant": {},
+    "rankings": {
+      "starter": [
+        {
+          "document_id": "d016",
+          "title": "Data Add-ons and Boosters",
+          "score": 0.6725508570671082,
+          "grade": 0
+        },
+        {
+          "document_id": "d011",
+          "title": "Our Plans at a Glance",
+          "score": 0.6594527363777161,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.658667802810669,
+          "grade": 1
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.6573160886764526,
+          "grade": 0
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.6474580764770508,
+          "grade": 0
+        }
+      ],
+      "minilm": [
+        {
+          "document_id": "d000",
+          "title": "Customer Service Opening Hours",
+          "score": 0.36719685792922974,
+          "grade": 0
+        },
+        {
+          "document_id": "d011",
+          "title": "Our Plans at a Glance",
+          "score": 0.33030015230178833,
+          "grade": 0
+        },
+        {
+          "document_id": "d018",
+          "title": "Making a Complaint",
+          "score": 0.31988683342933655,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.31609222292900085,
+          "grade": 0
+        },
+        {
+          "document_id": "d017",
+          "title": "Multi-line and Family Plans",
+          "score": 0.31358078122138977,
+          "grade": 0
+        }
+      ],
+      "bge-small": [
+        {
+          "document_id": "d016",
+          "title": "Data Add-ons and Boosters",
+          "score": 0.633232831954956,
+          "grade": 0
+        },
+        {
+          "document_id": "d011",
+          "title": "Our Plans at a Glance",
+          "score": 0.6314477920532227,
+          "grade": 0
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.6304714679718018,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.6169499158859253,
+          "grade": 1
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.6151138544082642,
+          "grade": 0
+        }
+      ],
+      "bge-base": [
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.5256571769714355,
+          "grade": 1
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.5182921886444092,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.5139896273612976,
+          "grade": 0
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.5016160011291504,
+          "grade": 0
+        },
+        {
+          "document_id": "d016",
+          "title": "Data Add-ons and Boosters",
+          "score": 0.5011029243469238,
+          "grade": 0
+        }
+      ],
+      "qwen": [
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.39327767491340637,
+          "grade": 0
+        },
+        {
+          "document_id": "d011",
+          "title": "Our Plans at a Glance",
+          "score": 0.3876543343067169,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.38391363620758057,
+          "grade": 1
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.37877869606018066,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.36241209506988525,
+          "grade": 0
+        }
+      ],
+      "bm25": [
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 4.605526780759064,
+          "grade": 0
+        },
+        {
+          "document_id": "d016",
+          "title": "Data Add-ons and Boosters",
+          "score": 2.746743358063833,
+          "grade": 0
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 2.5976985619352018,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 2.487348481964597,
+          "grade": 0
+        },
+        {
+          "document_id": "d018",
+          "title": "Making a Complaint",
+          "score": 0.8312741912035629,
+          "grade": 0
+        }
+      ],
+      "starter_int8": [
+        {
+          "document_id": "d016",
+          "title": "Data Add-ons and Boosters",
+          "score": 0.6733922958374023,
+          "grade": 0
+        },
+        {
+          "document_id": "d011",
+          "title": "Our Plans at a Glance",
+          "score": 0.6660482883453369,
+          "grade": 0
+        },
+        {
+          "document_id": "d014",
+          "title": "Network Coverage and Signal Issues",
+          "score": 0.6536277532577515,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.650324821472168,
+          "grade": 1
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.6477527022361755,
+          "grade": 0
+        }
+      ],
+      "hybrid": [
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.30952380952380953,
+          "grade": 0
+        },
+        {
+          "document_id": "d016",
+          "title": "Data Add-ons and Boosters",
+          "score": 0.24285714285714285,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.21929824561403508,
+          "grade": 1
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.20192307692307693,
+          "grade": 0
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.18253968253968253,
+          "grade": 0
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "no_substantial_article",
+    "query_id": "q124",
+    "query": "Can I transfer my UK mobile contract to a new permanent billing address in Canada?",
+    "source": "synthetic",
+    "intent_id": "move_abroad",
+    "categories": [
+      "unanswerable",
+      "hard_negative"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "test",
+    "relevant": {},
+    "rankings": {
+      "starter": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6813398599624634,
+          "grade": 0
+        },
+        {
+          "document_id": "d005",
+          "title": "Unlimited Data Fair Use Policy",
+          "score": 0.6790755987167358,
+          "grade": 0
+        },
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 0.6631479263305664,
+          "grade": 0
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.6579973697662354,
+          "grade": 1
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.6498647928237915,
+          "grade": 0
+        }
+      ],
+      "minilm": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.3724037706851959,
+          "grade": 1
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.3334088921546936,
+          "grade": 0
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 0.3255425691604614,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.30054187774658203,
+          "grade": 1
+        },
+        {
+          "document_id": "d005",
+          "title": "Unlimited Data Fair Use Policy",
+          "score": 0.2976684272289276,
+          "grade": 0
+        }
+      ],
+      "bge-small": [
+        {
+          "document_id": "d005",
+          "title": "Unlimited Data Fair Use Policy",
+          "score": 0.6571228504180908,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6497681736946106,
+          "grade": 0
+        },
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 0.640498161315918,
+          "grade": 0
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 0.6247583627700806,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.6218859553337097,
+          "grade": 0
+        }
+      ],
+      "bge-base": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6217871904373169,
+          "grade": 0
+        },
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 0.6059090495109558,
+          "grade": 0
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.5981429815292358,
+          "grade": 1
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 0.5674730539321899,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.5626312494277954,
+          "grade": 1
+        }
+      ],
+      "qwen": [
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 0.4624359607696533,
+          "grade": 0
+        },
+        {
+          "document_id": "d008",
+          "title": "International Roaming Outside the EU",
+          "score": 0.4308035373687744,
+          "grade": 0
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.4242507517337799,
+          "grade": 1
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.3812355101108551,
+          "grade": 0
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.37668338418006897,
+          "grade": 0
+        }
+      ],
+      "bm25": [
+        {
+          "document_id": "d005",
+          "title": "Unlimited Data Fair Use Policy",
+          "score": 6.774295697808061,
+          "grade": 0
+        },
+        {
+          "document_id": "d014",
+          "title": "Network Coverage and Signal Issues",
+          "score": 6.276405286001171,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 5.8225732016801635,
+          "grade": 0
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 5.219320320031698,
+          "grade": 0
+        },
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 4.1108430918141385,
+          "grade": 0
+        }
+      ],
+      "starter_int8": [
+        {
+          "document_id": "d005",
+          "title": "Unlimited Data Fair Use Policy",
+          "score": 0.6816648244857788,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6610366106033325,
+          "grade": 0
+        },
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 0.6608903408050537,
+          "grade": 0
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.6509157419204712,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.6427327394485474,
+          "grade": 0
+        }
+      ],
+      "hybrid": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.29166666666666663,
+          "grade": 0
+        },
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 0.24285714285714285,
+          "grade": 0
+        },
+        {
+          "document_id": "d005",
+          "title": "Unlimited Data Fair Use Policy",
+          "score": 0.23809523809523808,
+          "grade": 0
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.19642857142857142,
+          "grade": 1
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.19444444444444442,
+          "grade": 0
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "missing_article_evidence",
+    "query_id": "q116",
+    "query": "Does Lumen support transferring an eSIM straight from my old watch to my new watch?",
+    "source": "synthetic",
+    "intent_id": "esim",
+    "categories": [
+      "unanswerable",
+      "hard_negative"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "test",
+    "relevant": {},
+    "rankings": {
+      "starter": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.655358076095581,
+          "grade": 0
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.6472761631011963,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6391546130180359,
+          "grade": 0
+        },
+        {
+          "document_id": "d016",
+          "title": "Data Add-ons and Boosters",
+          "score": 0.6219518184661865,
+          "grade": 0
+        },
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 0.6006561517715454,
+          "grade": 0
+        }
+      ],
+      "minilm": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.36379486322402954,
+          "grade": 0
+        },
+        {
+          "document_id": "d011",
+          "title": "Our Plans at a Glance",
+          "score": 0.356090784072876,
+          "grade": 0
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.3275863528251648,
+          "grade": 0
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.3206450939178467,
+          "grade": 0
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.3192523121833801,
+          "grade": 0
+        }
+      ],
+      "bge-small": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.6455502510070801,
+          "grade": 0
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.6367834210395813,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6323086023330688,
+          "grade": 0
+        },
+        {
+          "document_id": "d016",
+          "title": "Data Add-ons and Boosters",
+          "score": 0.6072848439216614,
+          "grade": 0
+        },
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 0.5972057580947876,
+          "grade": 0
+        }
+      ],
+      "bge-base": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.6590043306350708,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6330021619796753,
+          "grade": 0
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.6170222163200378,
+          "grade": 0
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.6123514175415039,
+          "grade": 0
+        },
+        {
+          "document_id": "d016",
+          "title": "Data Add-ons and Boosters",
+          "score": 0.6036200523376465,
+          "grade": 0
+        }
+      ],
+      "qwen": [
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.6083658933639526,
+          "grade": 0
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.590194821357727,
+          "grade": 0
+        },
+        {
+          "document_id": "d011",
+          "title": "Our Plans at a Glance",
+          "score": 0.5163794159889221,
+          "grade": 0
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.48416030406951904,
+          "grade": 0
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.4816144108772278,
+          "grade": 0
+        }
+      ],
+      "bm25": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 4.254434235462854,
+          "grade": 0
+        },
+        {
+          "document_id": "d000",
+          "title": "Customer Service Opening Hours",
+          "score": 3.859504610183891,
+          "grade": 0
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 3.7929411163148945,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 3.6948314142845358,
+          "grade": 0
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 3.507223517228275,
+          "grade": 0
+        }
+      ],
+      "starter_int8": [
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.655872642993927,
+          "grade": 0
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.6506028175354004,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.638239860534668,
+          "grade": 0
+        },
+        {
+          "document_id": "d016",
+          "title": "Data Add-ons and Boosters",
+          "score": 0.6240904331207275,
+          "grade": 0
+        },
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 0.6065346002578735,
+          "grade": 0
+        }
+      ],
+      "hybrid": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.3333333333333333,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.25396825396825395,
+          "grade": 0
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.2111111111111111,
+          "grade": 0
+        },
+        {
+          "document_id": "d000",
+          "title": "Customer Service Opening Hours",
+          "score": 0.1984126984126984,
+          "grade": 0
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.18055555555555555,
+          "grade": 0
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "hybrid_gain",
+    "query_id": "q079",
+    "query": "How do I give Lumen my PAC to bring my number across?",
+    "source": "synthetic",
+    "intent_id": "port_in",
+    "categories": [
+      "acronym",
+      "canonical"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test",
+    "relevant": {
+      "d002": 2,
+      "d013": 3
+    },
+    "rankings": {
+      "starter": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.825727105140686,
+          "grade": 3
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.7203611135482788,
+          "grade": 0
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.7057965993881226,
+          "grade": 0
+        },
+        {
+          "document_id": "d014",
+          "title": "Network Coverage and Signal Issues",
+          "score": 0.6880114674568176,
+          "grade": 0
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.6797871589660645,
+          "grade": 0
+        }
+      ],
+      "minilm": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.527222216129303,
+          "grade": 3
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.45522502064704895,
+          "grade": 0
+        },
+        {
+          "document_id": "d000",
+          "title": "Customer Service Opening Hours",
+          "score": 0.35425418615341187,
+          "grade": 1
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.3404516577720642,
+          "grade": 0
+        },
+        {
+          "document_id": "d018",
+          "title": "Making a Complaint",
+          "score": 0.3133644461631775,
+          "grade": 0
+        }
+      ],
+      "bge-small": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.8434317708015442,
+          "grade": 3
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.7233850955963135,
+          "grade": 0
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.7210824489593506,
+          "grade": 0
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.6846194267272949,
+          "grade": 0
+        },
+        {
+          "document_id": "d014",
+          "title": "Network Coverage and Signal Issues",
+          "score": 0.6771486401557922,
+          "grade": 0
+        }
+      ],
+      "bge-base": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.7919738292694092,
+          "grade": 3
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.6395543217658997,
+          "grade": 0
+        },
+        {
+          "document_id": "d001",
+          "title": "Speaking to a Customer Service Agent",
+          "score": 0.6033773422241211,
+          "grade": 1
+        },
+        {
+          "document_id": "d014",
+          "title": "Network Coverage and Signal Issues",
+          "score": 0.6027399301528931,
+          "grade": 0
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.5998606085777283,
+          "grade": 0
+        }
+      ],
+      "qwen": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.8217078447341919,
+          "grade": 3
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.5739840269088745,
+          "grade": 0
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.5483782291412354,
+          "grade": 0
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.529653787612915,
+          "grade": 0
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.5221649408340454,
+          "grade": 0
+        }
+      ],
+      "bm25": [
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 6.277169678519405,
+          "grade": 2
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 5.985526892048155,
+          "grade": 3
+        },
+        {
+          "document_id": "d018",
+          "title": "Making a Complaint",
+          "score": 2.898128274257933,
+          "grade": 0
+        },
+        {
+          "document_id": "d008",
+          "title": "International Roaming Outside the EU",
+          "score": 2.7487552317653106,
+          "grade": 0
+        },
+        {
+          "document_id": "d005",
+          "title": "Unlimited Data Fair Use Policy",
+          "score": 2.703538270053143,
+          "grade": 0
+        }
+      ],
+      "starter_int8": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.825236976146698,
+          "grade": 3
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.7537442445755005,
+          "grade": 0
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.7310683727264404,
+          "grade": 0
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.7059091329574585,
+          "grade": 0
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.6766160726547241,
+          "grade": 0
+        }
+      ],
+      "hybrid": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.30952380952380953,
+          "grade": 3
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.22916666666666666,
+          "grade": 2
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.20535714285714285,
+          "grade": 0
+        },
+        {
+          "document_id": "d001",
+          "title": "Speaking to a Customer Service Agent",
+          "score": 0.20192307692307693,
+          "grade": 1
+        },
+        {
+          "document_id": "d018",
+          "title": "Making a Complaint",
+          "score": 0.19166666666666665,
+          "grade": 0
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "ambiguous_turn",
+    "query_id": "q122",
+    "query": "Can I switch it?",
+    "source": "synthetic",
+    "intent_id": "ambiguous",
+    "categories": [
+      "ambiguous",
+      "short"
+    ],
+    "answerability": "ambiguous",
+    "conversation_history": [],
+    "split": "test",
+    "relevant": {
+      "d001": 3,
+      "d002": 2,
+      "d012": 3,
+      "d013": 2
+    },
+    "rankings": {
+      "starter": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6645082831382751,
+          "grade": 3
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.601272702217102,
+          "grade": 2
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.5628235936164856,
+          "grade": 2
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.5444650650024414,
+          "grade": 1
+        },
+        {
+          "document_id": "d005",
+          "title": "Unlimited Data Fair Use Policy",
+          "score": 0.5408285856246948,
+          "grade": 0
+        }
+      ],
+      "minilm": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.39651599526405334,
+          "grade": 3
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.2769065499305725,
+          "grade": 2
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.24980978667736053,
+          "grade": 1
+        },
+        {
+          "document_id": "d010",
+          "title": "Phone Insurance and Lost or Stolen Devices Cover",
+          "score": 0.2333316206932068,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.22337505221366882,
+          "grade": 2
+        }
+      ],
+      "bge-small": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6553418040275574,
+          "grade": 3
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.5747900605201721,
+          "grade": 2
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.5534006953239441,
+          "grade": 2
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.5432283878326416,
+          "grade": 1
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.5400629639625549,
+          "grade": 1
+        }
+      ],
+      "bge-base": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6538492441177368,
+          "grade": 3
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.533306896686554,
+          "grade": 2
+        },
+        {
+          "document_id": "d000",
+          "title": "Customer Service Opening Hours",
+          "score": 0.4912230968475342,
+          "grade": 0
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.4877753257751465,
+          "grade": 1
+        },
+        {
+          "document_id": "d001",
+          "title": "Speaking to a Customer Service Agent",
+          "score": 0.4834701120853424,
+          "grade": 3
+        }
+      ],
+      "qwen": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.5067530274391174,
+          "grade": 3
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.36075112223625183,
+          "grade": 2
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.3178202509880066,
+          "grade": 1
+        },
+        {
+          "document_id": "d009",
+          "title": "Holiday Pause: Suspending Your Service Temporarily",
+          "score": 0.31712520122528076,
+          "grade": 1
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.31384050846099854,
+          "grade": 2
+        }
+      ],
+      "bm25": [
+        {
+          "document_id": "d014",
+          "title": "Network Coverage and Signal Issues",
+          "score": 2.4380322607163167,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 2.402448768354143,
+          "grade": 3
+        },
+        {
+          "document_id": "d018",
+          "title": "Making a Complaint",
+          "score": 2.394405521287688,
+          "grade": 0
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 2.1075517114565345,
+          "grade": 2
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 1.6455231931256513,
+          "grade": 1
+        }
+      ],
+      "starter_int8": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.6605679988861084,
+          "grade": 3
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.5727220773696899,
+          "grade": 2
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.5712820291519165,
+          "grade": 2
+        },
+        {
+          "document_id": "d005",
+          "title": "Unlimited Data Fair Use Policy",
+          "score": 0.5440906286239624,
+          "grade": 0
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.5394824147224426,
+          "grade": 1
+        }
+      ],
+      "hybrid": [
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.30952380952380953,
+          "grade": 3
+        },
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.25396825396825395,
+          "grade": 2
+        },
+        {
+          "document_id": "d014",
+          "title": "Network Coverage and Signal Issues",
+          "score": 0.23333333333333334,
+          "grade": 0
+        },
+        {
+          "document_id": "d018",
+          "title": "Making a Complaint",
+          "score": 0.19642857142857142,
+          "grade": 0
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.18181818181818182,
+          "grade": 1
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "hybrid_loss",
+    "query_id": "q081",
+    "query": "I've got the transfer code from the provider I'm leaving. Where do I enter it with you?",
+    "source": "synthetic",
+    "intent_id": "port_in",
+    "categories": [
+      "paraphrase"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "test",
+    "relevant": {
+      "d013": 2
+    },
+    "rankings": {
+      "starter": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.6815213561058044,
+          "grade": 2
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.6087406873703003,
+          "grade": 0
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 0.6085334420204163,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.5985813140869141,
+          "grade": 1
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.5978769659996033,
+          "grade": 0
+        }
+      ],
+      "minilm": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.4029346704483032,
+          "grade": 2
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.3245390057563782,
+          "grade": 0
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.2956737279891968,
+          "grade": 0
+        },
+        {
+          "document_id": "d008",
+          "title": "International Roaming Outside the EU",
+          "score": 0.2716670036315918,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.26768267154693604,
+          "grade": 0
+        }
+      ],
+      "bge-small": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.6662492156028748,
+          "grade": 2
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 0.5972756147384644,
+          "grade": 0
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.584151566028595,
+          "grade": 0
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.5685956478118896,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.5678808093070984,
+          "grade": 1
+        }
+      ],
+      "bge-base": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.5766282081604004,
+          "grade": 2
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.5267924070358276,
+          "grade": 1
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 0.5256869196891785,
+          "grade": 0
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.5155815482139587,
+          "grade": 0
+        },
+        {
+          "document_id": "d007",
+          "title": "EU Roaming: What's Changed Since Brexit",
+          "score": 0.5153706073760986,
+          "grade": 0
+        }
+      ],
+      "qwen": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.49304988980293274,
+          "grade": 2
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.34934303164482117,
+          "grade": 0
+        },
+        {
+          "document_id": "d006",
+          "title": "Setting Up Your Voicemail",
+          "score": 0.3431869447231293,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.2863956093788147,
+          "grade": 1
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.2786116302013397,
+          "grade": 0
+        }
+      ],
+      "bm25": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 9.921144170236815,
+          "grade": 2
+        },
+        {
+          "document_id": "d018",
+          "title": "Making a Complaint",
+          "score": 6.888771688932082,
+          "grade": 0
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 6.363590754888168,
+          "grade": 0
+        },
+        {
+          "document_id": "d000",
+          "title": "Customer Service Opening Hours",
+          "score": 5.923054996626857,
+          "grade": 1
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 4.553626427985969,
+          "grade": 1
+        }
+      ],
+      "starter_int8": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.6833333373069763,
+          "grade": 2
+        },
+        {
+          "document_id": "d015",
+          "title": "Pay-As-You-Go: Top-ups and Bundles",
+          "score": 0.6044716238975525,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.6039475202560425,
+          "grade": 1
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.6013778448104858,
+          "grade": 0
+        },
+        {
+          "document_id": "d012",
+          "title": "Switching Between Plans",
+          "score": 0.5924645066261292,
+          "grade": 1
+        }
+      ],
+      "hybrid": [
+        {
+          "document_id": "d013",
+          "title": "Number Porting: Moving Your Number to Lumen",
+          "score": 0.3333333333333333,
+          "grade": 2
+        },
+        {
+          "document_id": "d003",
+          "title": "Understanding Your Monthly Bill",
+          "score": 0.2159090909090909,
+          "grade": 0
+        },
+        {
+          "document_id": "d019",
+          "title": "Account Security: PINs and Passwords",
+          "score": 0.19642857142857142,
+          "grade": 0
+        },
+        {
+          "document_id": "d002",
+          "title": "Cancelling Your Contract: Process and Fees",
+          "score": 0.19090909090909092,
+          "grade": 1
+        },
+        {
+          "document_id": "d004",
+          "title": "What's Included in Your Plan",
+          "score": 0.18803418803418803,
+          "grade": 0
+        }
+      ]
+    }
+  }
+]

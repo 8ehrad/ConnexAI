@@ -1,0 +1,22 @@
+[project]
+name = "lumen-embedding-evaluation"
+version = "1.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy==1.26.4",
+    "torch==2.8.0",
+    "sentence-transformers==5.1.0",
+    "transformers==4.55.0",
+    "huggingface-hub==0.34.4",
+    "safetensors==0.6.2",
+    "scipy==1.13.1",
+    "scikit-learn==1.7.1",
+    "pandas==2.3.1",
+    "matplotlib==3.10.5",
+    "ipykernel==6.30.1",
+    "nbformat==5.10.4",
+    "nbclient==0.10.2",
+]
+
+[tool.uv]
+package = false

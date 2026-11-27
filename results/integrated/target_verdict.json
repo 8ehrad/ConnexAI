@@ -1,0 +1,41 @@
+{
+  "primary_k": 5,
+  "target": 0.9,
+  "judges": {
+    "jev_frozen": {
+      "best_model": "qwen06_reranker",
+      "ndcg": 0.8775481412105135,
+      "recall": 0.8850490196078431,
+      "p95_ms": 2488.0176794,
+      "target_met": false,
+      "ndcg_ci95": [
+        0.8254762688627013,
+        0.9190773197622786
+      ]
+    },
+    "secondary_llm": {
+      "best_model": "qwen06_reranker",
+      "ndcg": 0.9008360760926384,
+      "recall": 0.9345238095238094,
+      "p95_ms": 2488.0176794,
+      "target_met": true,
+      "ndcg_ci95": [
+        0.8473413242430564,
+        0.940567048925313
+      ]
+    }
+  },
+  "annotation_scope": "Frozen 110-query subset; 76 held-out queries",
+  "experiment_scope": "Expanded candidate comparison after prior test results were observed; exploratory",
+  "full_original_jev_test": {
+    "judge": "jev_full_test",
+    "model": "qwen06_reranker",
+    "k": 5,
+    "metric": "ndcg",
+    "estimate": 0.8772990595751062,
+    "lower95": 0.8321102439093666,
+    "upper95": 0.9158010583517427,
+    "queries": 87,
+    "intents": 31
+  }
+}

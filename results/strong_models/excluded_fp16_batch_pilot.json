@@ -1,0 +1,43 @@
+{
+  "scope": "first four calibration queries; latency only",
+  "candidates": [
+    {
+      "pair_batch_size": 4,
+      "samples_ms": [
+        2377.161833,
+        2401.501958,
+        2572.181167,
+        2653.13075
+      ],
+      "median_ms": 2486.8415625
+    },
+    {
+      "pair_batch_size": 10,
+      "samples_ms": [
+        2686.447625,
+        2390.851708,
+        2416.149292,
+        2436.246584
+      ],
+      "median_ms": 2426.1979380000002
+    },
+    {
+      "pair_batch_size": 20,
+      "samples_ms": [
+        2532.140959,
+        2525.997542,
+        2585.070666,
+        2743.691917
+      ],
+      "median_ms": 2558.6058125
+    }
+  ],
+  "selected_pair_batch_size": 10,
+  "selection_policy": "minimum median latency on first four calibration queries, without using relevance labels",
+  "query_ids": [
+    "q000",
+    "q002",
+    "q004",
+    "q007"
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "model": "Qwen/Qwen3-Reranker-0.6B",
+    "device": "mps",
+    "precision": "float16",
+    "status": "excluded",
+    "reason": "Non-finite logits/scores. No valid ranking metrics or online latency results accepted. BF16 retry uses immediate finite-score validation."
+  },
+  {
+    "model": "Qwen/Qwen3-Reranker-0.6B",
+    "device": "mps",
+    "precision": "bfloat16",
+    "padding": "left",
+    "attention": "sdpa",
+    "status": "excluded during warmup",
+    "reason": "Non-finite yes/no scores; no quality or latency results accepted. Retrying with right padding, last-valid-token pooling and FP32 two-token scoring."
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "held_out_queries": 76,
+  "jev_relevant_pairs": 150,
+  "gpt55_relevant_pairs": 105,
+  "jev_queries_without_relevant": 8,
+  "gpt55_queries_without_relevant": 6,
+  "newly_unsupported_ids": [],
+  "newly_supported_ids": [
+    "q060",
+    "q118"
+  ]
+}

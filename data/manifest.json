@@ -1,0 +1,8 @@
+{
+  "documents": 20,
+  "original": 42,
+  "synthetic": 83,
+  "fingerprint": "104ad5a6b9b1ce341673444ce966ac94a99921d3cdefdbf0f0f8db95f30211f7",
+  "calibration": 36,
+  "test": 89
+}

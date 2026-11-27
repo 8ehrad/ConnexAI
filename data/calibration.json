@@ -1,0 +1,452 @@
+[
+  {
+    "query_id": "q000",
+    "query": "What are your customer service opening hours?",
+    "source": "original",
+    "intent_id": "hours_general",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q002",
+    "query": "Hmm, let me think about that for a second.",
+    "source": "original",
+    "intent_id": "filler",
+    "categories": [
+      "short"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q004",
+    "query": "Habari, ninahitaji msaada na bili yangu.",
+    "source": "original",
+    "intent_id": "billing_help",
+    "categories": [
+      "multilingual"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q007",
+    "query": "Why was I charged £47 last month when my plan is supposed to be £30?",
+    "source": "original",
+    "intent_id": "bill_specific",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "partial",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q008",
+    "query": "Is that included in my plan?",
+    "source": "original",
+    "intent_id": "context",
+    "categories": [
+      "short"
+    ],
+    "answerability": "context",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q011",
+    "query": "Okay.",
+    "source": "original",
+    "intent_id": "filler",
+    "categories": [
+      "short"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q015",
+    "query": "It's not working.",
+    "source": "original",
+    "intent_id": "context",
+    "categories": [
+      "short"
+    ],
+    "answerability": "context",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q017",
+    "query": "Sorry, my dog's barking, hold on.",
+    "source": "original",
+    "intent_id": "filler",
+    "categories": [
+      "colloquial"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q019",
+    "query": "Can you just tell me the answer, I don't want to be transferred again.",
+    "source": "original",
+    "intent_id": "context",
+    "categories": [
+      "negation"
+    ],
+    "answerability": "context",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q020",
+    "query": "I've already explained this twice to two different people and nobody seems to have written anything down.",
+    "source": "original",
+    "intent_id": "context",
+    "categories": [
+      "verbose"
+    ],
+    "answerability": "context",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q022",
+    "query": "What time do you close on Sundays?",
+    "source": "original",
+    "intent_id": "hours_sunday",
+    "categories": [
+      "direct"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q029",
+    "query": "How much does Lumen Protect cost?",
+    "source": "original",
+    "intent_id": "insurance_price",
+    "categories": [
+      "exact_identifier"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q032",
+    "query": "Can I keep my number if I leave Lumen?",
+    "source": "original",
+    "intent_id": "port_out",
+    "categories": [
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q033",
+    "query": "Will my unused data roll over to next month?",
+    "source": "original",
+    "intent_id": "rollover",
+    "categories": [
+      "ambiguous"
+    ],
+    "answerability": "ambiguous",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q035",
+    "query": "Can I change my plan in the middle of the month?",
+    "source": "original",
+    "intent_id": "switch_plan",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q038",
+    "query": "Does the family discount work if my kids are on PAYG?",
+    "source": "original",
+    "intent_id": "family_payg",
+    "categories": [
+      "complex"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q049",
+    "query": "I don't mean my Lumen account PIN. How do I change the PIN I use when calling 121?",
+    "source": "synthetic",
+    "intent_id": "voicemail_pin",
+    "categories": [
+      "negation",
+      "hard_negative",
+      "exact_identifier"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q065",
+    "query": "I've been with Lumen for two months. Can I start a Holiday Pause now?",
+    "source": "synthetic",
+    "intent_id": "pause_eligibility",
+    "categories": [
+      "complex",
+      "exact_identifier"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q076",
+    "query": "How much data comes with the World Day Pass?",
+    "source": "synthetic",
+    "intent_id": "world_pass",
+    "categories": [
+      "exact_identifier",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q077",
+    "query": "I need the roaming pass for a week outside Europe. What's the World Week Pass, not the day one?",
+    "source": "synthetic",
+    "intent_id": "world_pass",
+    "categories": [
+      "hard_negative",
+      "negation"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q082",
+    "query": "I'm going away from Lumen, not joining it. How do I keep my number?",
+    "source": "synthetic",
+    "intent_id": "port_out",
+    "categories": [
+      "negation",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q087",
+    "query": "Lumen Protect starting price?",
+    "source": "synthetic",
+    "intent_id": "insurance_price",
+    "categories": [
+      "exact_identifier",
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q089",
+    "query": "How long does the 5GB Boost last after I text BOOST to 150?",
+    "source": "synthetic",
+    "intent_id": "data_addon",
+    "categories": [
+      "exact_identifier",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q090",
+    "query": "My 5GB bost hasn't expired yet. When does the bundle run out?",
+    "source": "synthetic",
+    "intent_id": "data_addon",
+    "categories": [
+      "typo",
+      "hard_negative"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q095",
+    "query": "I want a cheaper plan, not an upgrade. Can I move down before my minimum term ends?",
+    "source": "synthetic",
+    "intent_id": "switch_plan",
+    "categories": [
+      "complex",
+      "negation"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q096",
+    "query": "If I go up a tier today, when does the price change kick in?",
+    "source": "synthetic",
+    "intent_id": "switch_plan",
+    "categories": [
+      "paraphrase",
+      "complex"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q099",
+    "query": "Does adding a standalone PAYG SIM earn the same multi-line discount as another contract?",
+    "source": "synthetic",
+    "intent_id": "family_payg",
+    "categories": [
+      "complex",
+      "hard_negative",
+      "unanswerable"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q100",
+    "query": "Bill breakdown?",
+    "source": "synthetic",
+    "intent_id": "billing_help",
+    "categories": [
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q101",
+    "query": "My bill's all over the place. Where can I see what the extra bits are?",
+    "source": "synthetic",
+    "intent_id": "billing_help",
+    "categories": [
+      "colloquial"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q102",
+    "query": "What caused the £9.28 adjustment on my actual bill yesterday, and where can I check itemised charges?",
+    "source": "synthetic",
+    "intent_id": "bill_specific",
+    "categories": [
+      "exact_identifier",
+      "partial"
+    ],
+    "answerability": "partial",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q113",
+    "query": "When do your phone lines shut on a Sunday?",
+    "source": "synthetic",
+    "intent_id": "hours_sunday",
+    "categories": [
+      "direct",
+      "short"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q114",
+    "query": "The automated menu answered earlier, but I need an actual person and can call back later. What hours are your phone lines open during the week?",
+    "source": "synthetic",
+    "intent_id": "hours_general",
+    "categories": [
+      "verbose"
+    ],
+    "answerability": "full",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q115",
+    "query": "Can you look up the tracking location of replacement order LM-83910 right now?",
+    "source": "synthetic",
+    "intent_id": "delivery",
+    "categories": [
+      "unanswerable",
+      "exact_identifier"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q117",
+    "query": "Where is the closest Lumen shop to Bristol Temple Meads?",
+    "source": "synthetic",
+    "intent_id": "stores",
+    "categories": [
+      "unanswerable"
+    ],
+    "answerability": "unanswerable",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q119",
+    "query": "Can I still do it after that date?",
+    "source": "synthetic",
+    "intent_id": "context",
+    "categories": [
+      "context",
+      "short"
+    ],
+    "answerability": "context",
+    "conversation_history": [],
+    "split": "calibration"
+  },
+  {
+    "query_id": "q120",
+    "query": "And does she need one too?",
+    "source": "synthetic",
+    "intent_id": "context",
+    "categories": [
+      "context",
+      "short"
+    ],
+    "answerability": "context",
+    "conversation_history": [],
+    "split": "calibration"
+  }
+]

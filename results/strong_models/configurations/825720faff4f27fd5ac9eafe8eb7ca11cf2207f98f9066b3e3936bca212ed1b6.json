@@ -1,0 +1,105 @@
+{
+  "seed": 271126,
+  "results": "results/strong_models",
+  "k": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "primary_k": 5,
+  "bootstrap": 5000,
+  "threads": 4,
+  "warmup": 12,
+  "repeats": 3,
+  "budgets_ms": [
+    1,
+    10,
+    25,
+    50,
+    100,
+    200,
+    350
+  ],
+  "hybrid_budget_ms": 50,
+  "rrf": [
+    60,
+    20,
+    5
+  ],
+  "bm25": {
+    "k1": 1.2,
+    "b": 0.75
+  },
+  "rejection": {
+    "min_useful_acceptance": 0.9
+  },
+  "jev": {
+    "model": "jev-1.14.0",
+    "rubric_version": "lumen-relevance-v1",
+    "concurrency": 5,
+    "retries": 4,
+    "timeout": 40,
+    "cost_per_million": 0.042
+  },
+  "secondary": {
+    "model": "llama3.2:latest",
+    "port": 11438,
+    "timeout": 120,
+    "random": 24,
+    "targeted": 24
+  },
+  "models": {
+    "qwen06_mps": {
+      "repo": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "query_prefix": "Instruct: Given a customer support utterance, retrieve articles that provide evidence for the requested intent.\nQuery: ",
+      "document_prefix": "",
+      "normalize": true,
+      "device": "mps",
+      "dtype": "float16",
+      "document_batch_size": 1,
+      "measure_serialized_state": false,
+      "model_kwargs": {
+        "attn_implementation": "sdpa"
+      }
+    },
+    "qwen4_mps": {
+      "query_prefix": "Instruct: Given a customer support utterance, retrieve articles that provide evidence for the requested intent.\nQuery: ",
+      "document_prefix": "",
+      "normalize": true,
+      "device": "mps",
+      "dtype": "float16",
+      "document_batch_size": 1,
+      "measure_serialized_state": false,
+      "model_kwargs": {
+        "attn_implementation": "sdpa"
+      },
+      "repo": "Qwen/Qwen3-Embedding-4B",
+      "revision": "5cf2132abc99cad020ac570b19d031efec650f2b"
+    },
+    "jina5_mps": {
+      "query_prefix": "",
+      "document_prefix": "",
+      "normalize": true,
+      "device": "mps",
+      "dtype": "float16",
+      "document_batch_size": 1,
+      "measure_serialized_state": false,
+      "model_kwargs": {
+        "attn_implementation": "sdpa"
+      },
+      "repo": "jinaai/jina-embeddings-v5-text-small",
+      "revision": "dd76d535f5447ca3897a9c893fb1e612ead98192",
+      "trust_remote_code": true,
+      "query_encode": {
+        "task": "retrieval",
+        "prompt_name": "query"
+      },
+      "document_encode": {
+        "task": "retrieval",
+        "prompt_name": "document"
+      }
+    }
+  }
+}
